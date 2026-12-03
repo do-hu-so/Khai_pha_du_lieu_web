@@ -1,137 +1,137 @@
 {
-  "k": 8,
+  "k": 11,
   "silhouette_by_k": {
-    "2": 0.0311,
+    "2": 0.0291,
     "3": 0.0378,
-    "4": 0.0476,
-    "5": 0.0557,
-    "6": 0.0534,
-    "7": 0.0604,
-    "8": 0.0651,
-    "9": 0.0731,
-    "10": 0.0745,
-    "11": 0.0846,
-    "12": 0.085,
-    "13": 0.0961,
-    "14": 0.0956
+    "4": 0.0486,
+    "5": 0.0494,
+    "6": 0.0598,
+    "7": 0.0674,
+    "8": 0.0697,
+    "9": 0.0723,
+    "10": 0.0756,
+    "11": 0.0802,
+    "12": 0.0869,
+    "13": 0.083,
+    "14": 0.0879
   },
-  "silhouette": 0.0651,
-  "ari_vs_category": 0.0905,
-  "nmi_vs_category": 0.207,
+  "silhouette": 0.0802,
+  "ari_vs_category": 0.1619,
+  "nmi_vs_category": 0.3859,
   "clusters": [
     {
       "cluster": 0,
-      "size": 91,
+      "size": 43,
       "top_terms": [
-        "phạm tội",
-        "tâm",
-        "đưa",
-        "bậc",
+        "bụt",
+        "khất sĩ",
         "thầy",
         "kinh",
-        "tỳ khưu",
-        "kẻ",
-        "video",
-        "hỏi"
+        "ccc",
+        "tạng",
+        "xin",
+        "mọi",
+        "nguyện",
+        "loài"
       ],
-      "main_category": "Kinh điển",
+      "main_category": "Kinh Nguyên thủy",
       "examples": [
-        "Huyền thoại Duy-ma-cật hóa giải mọi băn khoăn của tôi",
-        "Hại Người Thành Hại Mình",
-        "Kinh Nghĩa Túc: Cái Biết Qua Bờ"
+        "Kinh A Nậu La Độ",
+        "Kinh An trú Thanh tịnh trong Thời gian Đi khất thực",
+        "Kinh Ba Cửa Giải Thoát"
       ]
     },
     {
       "cluster": 1,
-      "size": 49,
+      "size": 30,
       "top_terms": [
-        "phật giáo",
-        "tài liệu",
-        "việt nam",
-        "truyền thống",
-        "hỗ trợ",
-        "giáo dục",
-        "khả năng",
-        "mở rộng",
-        "phụ thuộc",
-        "hữu ích"
+        "chi",
+        "mẹ",
+        "ngô tằng giao",
+        "đầu",
+        "thôi",
+        "tâm minh",
+        "chàng",
+        "thay",
+        "sư",
+        "lá"
       ],
-      "main_category": "Phật học và triết học",
+      "main_category": "Lịch sử và văn hóa",
       "examples": [
-        "Long Thọ với Vô thường tánh không và Trung quán luận",
-        "50 Năm Phật Giáo Việt Nam: Bài Học Trải Nghiệm",
-        "Chùa Làng, Chùa Thị"
+        "Hại Người Thành Hại Mình",
+        "Tổ Truyền Ăn Mau",
+        "Đánh Cuộc"
       ]
     },
     {
       "cluster": 2,
-      "size": 33,
+      "size": 29,
       "top_terms": [
-        "ngài",
-        "duy thức",
-        "thức",
-        "dịch",
-        "bộ luận",
-        "thành",
-        "đại thừa",
-        "ngã",
-        "nhân",
-        "gọi"
+        "chúng sanh",
+        "tướng",
+        "sanh",
+        "sắc",
+        "đáp",
+        "thế gian",
+        "bồ tát",
+        "phật",
+        "diệt",
+        "ví như"
       ],
-      "main_category": "Kinh điển",
+      "main_category": "Luận tạng",
       "examples": [
-        "Giá Trị To Lớn Của Giáo Huấn Này",
-        "Giác Ngộ Đạo Đăng Luận Của Atisha",
-        "Giới thiệu tạng Thắng Pháp"
+        "Luận Tỳ Bà Sa",
+        "Kinh Bát Nhã Hành",
+        "Kinh Hoa Nghiêm: Phẩm Như Lai Tùy Hảo Quang Minh Công Ðức Thứ ba mươi lăm (tập 3)"
       ]
     },
     {
       "cluster": 3,
-      "size": 73,
+      "size": 33,
       "top_terms": [
-        "bụt",
-        "thực tập",
-        "có mặt",
-        "thầy",
-        "thở",
-        "xin",
-        "hạnh phúc",
-        "mẹ",
-        "chánh niệm",
-        "giúp"
+        "phật giáo",
+        "tài liệu",
+        "việt nam",
+        "giáo hội",
+        "truyền thống",
+        "hỗ trợ",
+        "giáo dục",
+        "cung cấp",
+        "khả năng",
+        "mở rộng"
       ],
-      "main_category": "Phật học và triết học",
+      "main_category": "Giáo lý căn bản",
       "examples": [
-        "Mất Mẹ",
-        "Chương 03: Hạnh phúc chân thật",
-        "Living Gems – Kho tàng pháp thoại Sư Ông Làng Mai"
+        "50 Năm Phật Giáo Việt Nam: Bài Học Trải Nghiệm",
+        "Chùa Làng, Chùa Thị",
+        "Chùa làng chùa thị"
       ]
     },
     {
       "cluster": 4,
-      "size": 51,
+      "size": 12,
       "top_terms": [
-        "đức phật",
-        "ngài",
-        "vua",
-        "kể",
-        "câu chuyện",
         "nhà vua",
-        "sư",
+        "benares",
+        "câu chuyện",
+        "vua",
+        "vương quốc",
+        "tóm tắt",
         "trai",
-        "nhà",
-        "rừng"
+        "đức hạnh",
+        "hoàng gia",
+        "sakka"
       ],
-      "main_category": "Kinh điển",
+      "main_category": "Kinh Nguyên thủy",
       "examples": [
-        "Angulimala: từ kẻ sát nhân hàng loạt trờ thành vị thánh",
         "Bản Sanh: truyện 431 tới 440 / Jataka Tales: Stories 431–440",
-        "Bản Sanh: truyện 441 tới 450 / Jataka Tales: Stories 441–450"
+        "Bản Sanh: truyện 441 tới 450 / Jataka Tales: Stories 441–450",
+        "Bản Sanh: truyện 451 tới 460 / Jataka Tales: Stories 451–460"
       ]
     },
     {
       "cluster": 5,
-      "size": 29,
+      "size": 28,
       "top_terms": [
         "phổ môn",
         "kinh bốn",
@@ -140,59 +140,125 @@
         "khiếp",
         "sợ hãi",
         "thức ăn",
-        "kinh",
         "nuôi dưỡng",
+        "kinh",
         "bình an"
       ],
-      "main_category": "Kinh điển",
+      "main_category": "Kinh Nguyên thủy",
       "examples": [
+        "Kinh Phật là báu vật",
         "Bài kinh công đức xuất gia",
-        "Bài kinh: Cách niệm giới để sống bình thản giữa đời",
-        "Bài kinh: Quả báo đời sau của việc sát sinh"
+        "Bài kinh: Cách niệm giới để sống bình thản giữa đời"
       ]
     },
     {
       "cluster": 6,
-      "size": 37,
+      "size": 46,
       "top_terms": [
-        "chúng sanh",
-        "bồ tát",
-        "sanh",
-        "phật",
-        "vô lượng",
-        "tướng",
-        "ba la mật",
-        "thế gian",
-        "bồ đề",
-        "công đức"
+        "thực tập",
+        "bụt",
+        "có mặt",
+        "hạnh phúc",
+        "thở",
+        "giúp",
+        "niềm",
+        "chánh niệm",
+        "đạo bụt",
+        "nhìn"
       ],
-      "main_category": "Kinh điển",
+      "main_category": "Giáo lý căn bản",
       "examples": [
-        "Kinh Pháp Hoa Yếu Lược",
-        "Luận Tỳ Bà Sa",
-        "Quy Sơn Cảnh Sách thi hóa"
+        "Viết để mời gọi tỉnh thức",
+        "Đạo Phật cuối thế kỷ 20",
+        "Tượng Đức Phật cao gần 8 mét của Tuấn Nguyễn ra mắt giữa New York."
       ]
     },
     {
       "cluster": 7,
-      "size": 21,
+      "size": 41,
       "top_terms": [
-        "kiến thức",
-        "phong điều",
-        "vũ thuận",
+        "video",
+        "đức phật",
+        "tỳ khưu",
+        "ngươi",
+        "nhà sư",
+        "in",
+        "kệ",
+        "bản",
+        "lượt",
+        "kinh"
+      ],
+      "main_category": "Kinh Nguyên thủy",
+      "examples": [
+        "Con Đường Tới Phật Giáo",
+        "Hãy Thường Trực Thấy Vô Ngã",
+        "Ưng vô sở trụ nhi sinh kỳ tâm"
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 72,
+      "top_terms": [
+        "phật",
+        "ngài",
+        "thành",
+        "tăng",
+        "đức phật",
+        "dùng",
+        "thầy",
+        "tự",
+        "chỗ",
+        "dịch"
+      ],
+      "main_category": "Luận tạng",
+      "examples": [
+        "Bátnhã bala mậtđa",
+        "Cộng Nghiệp & Biệt Nghiệp",
+        "Một vài vấn đề về Phật giáo, Kitô giáo và khoa học"
+      ]
+    },
+    {
+      "cluster": 9,
+      "size": 30,
+      "top_terms": [
         "tứ",
-        "công án",
-        "trạo cử",
         "tầm",
         "thuật ngữ",
-        "sử dụng",
-        "mưa thuận gió"
+        "kiến thức",
+        "trạo cử",
+        "phong điều",
+        "vũ thuận",
+        "phật giáo",
+        "công án",
+        "tài liệu"
       ],
-      "main_category": "Phật học và triết học",
+      "main_category": "Giáo lý căn bản",
       "examples": [
-        "Ngày thập trai tụng kinh được phước",
-        "Tại sao kinh điển Phật giáo Nguyên thủy và kinh điển Đại thừa khác nhau?",
-        "Bài văn phát nguyện sám hối với tất cả oan gia trái chủ"
+        "Ba ngôi báu và ý nghĩa của sự nương tựa",
+        "Cầu an có thay đổi nghiệp không?",
+        "Hiểu thế nào về câu “gặp Phật giết Phật, gặp ma giết ma”?"
+      ]
+    },
+    {
+      "cluster": 10,
+      "size": 20,
+      "top_terms": [
+        "thế tôn",
+        "sanh khởi",
+        "sung mãn",
+        "chánh",
+        "bất lợi",
+        "như tâm",
+        "phạm hạnh",
+        "sàvatthi",
+        "tri kiến",
+        "iii"
+      ],
+      "main_category": "Kinh Nguyên thủy",
+      "examples": [
+        "Video Books Kinh Tăng Chi Bộ",
+        "Kinh Trung Bộ 2 - 76. Kinh Sandaka",
+        "Kinh Trung Bộ 2 - 77. Đại Kinh Sakuludāyi"
       ]
     }
   ],

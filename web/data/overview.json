@@ -1,0 +1,2992 @@
+{
+  "generated_at": "2026-12-03T14:18:57",
+  "index_created_at": "2026-12-03T07:18:00+00:00",
+  "totals": {
+    "docs": 384,
+    "chunks": 8698,
+    "chars": 6006364,
+    "sources": 4,
+    "topics": 11,
+    "questions": 88
+  },
+  "sources": [
+    {
+      "id": "langmai",
+      "name": "Làng Mai (langmai.org)",
+      "docs": 100,
+      "chars": 1068981
+    },
+    {
+      "id": "phatgiao",
+      "name": "Cổng thông tin Phật giáo Việt Nam (phatgiao.org.vn)",
+      "docs": 99,
+      "chars": 976090
+    },
+    {
+      "id": "daophatngaynay",
+      "name": "Đạo Phật Ngày Nay (daophatngaynay.com)",
+      "docs": 94,
+      "chars": 1837209
+    },
+    {
+      "id": "vbeta",
+      "name": "Thư viện số hóa kinh sách Phật giáo (vbeta.vn)",
+      "docs": 91,
+      "chars": 2124084
+    }
+  ],
+  "groups": [
+    "Kinh – Luật – Luận",
+    "Giáo lý và thực hành",
+    "Lịch sử – Văn hóa – Đời sống"
+  ],
+  "assigned_by": {
+    "path": 171,
+    "fallback": 69,
+    "title": 90,
+    "manual": 54
+  },
+  "topics": [
+    {
+      "label": "Kinh Nguyên thủy",
+      "group": "Kinh – Luật – Luận",
+      "description": "Kinh tạng Pāli (Nikāya) và A-hàm: Kinh Trung Bộ, Trường Bộ, Tăng Chi, Tương Ưng, Kinh Pháp Cú, truyện Bản Sanh (Jātaka), Kinh Bách Dụ và các bài kinh ngắn Làng Mai dịch từ Pāli/Hán tạng.",
+      "docs": 94,
+      "chunks": 2035,
+      "chars": 1369741,
+      "by_source": {
+        "daophatngaynay": 33,
+        "langmai": 22,
+        "phatgiao": 20,
+        "vbeta": 19
+      },
+      "questions": [
+        {
+          "question": "Kinh Pháp Cú là gì?",
+          "relevant": [
+            "Kinh Pháp Cú: Nguồn gốc"
+          ],
+          "doc_title": "Kinh Pháp Cú: Nguồn gốc, ý nghĩa và cách trì tụng",
+          "rank": 1
+        },
+        {
+          "question": "Ví dụ chiếc bè trong Kinh Người Bắt Rắn dạy điều gì?",
+          "relevant": [
+            "Kinh Người Bắt Rắn"
+          ],
+          "doc_title": "Kinh Người Bắt Rắn",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao tổ chức kết tập kinh điển lần thứ nhất?",
+          "relevant": [
+            "Kết tập Kinh điển lần thứ nhất"
+          ],
+          "doc_title": "Kết tập Kinh điển lần thứ nhất",
+          "rank": 1
+        },
+        {
+          "question": "Phép quán niệm hơi thở mang lại lợi ích gì?",
+          "relevant": [
+            "Kinh Quán Niệm Hơi Thở"
+          ],
+          "doc_title": "Kinh Quán Niệm Hơi Thở",
+          "rank": 1
+        },
+        {
+          "question": "Angulimala là ai?",
+          "relevant": [
+            "Angulimala"
+          ],
+          "doc_title": "Angulimala: từ kẻ sát nhân hàng loạt trờ thành vị thánh",
+          "rank": 1
+        },
+        {
+          "question": "Truyện Trộm trâu trong Kinh Bách Dụ muốn nói điều gì?",
+          "relevant": [
+            "Kinh Bách Dụ: Trộm trâu"
+          ],
+          "doc_title": "Kinh Bách Dụ: Trộm trâu",
+          "rank": 1
+        },
+        {
+          "question": "Hải đảo tự thân nghĩa là gì?",
+          "relevant": [
+            "Kinh Hải Đảo Tự Thân"
+          ],
+          "doc_title": "Kinh Hải Đảo Tự Thân",
+          "rank": 1
+        },
+        {
+          "question": "Chuyện tiền thân con voi hiếu thảo với mẹ kể về điều gì?",
+          "relevant": [
+            "Bản Sanh: truyện 451"
+          ],
+          "doc_title": "Bản Sanh: truyện 451 tới 460 / Jataka Tales: Stories 451–460",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Angulimala: từ kẻ sát nhân hàng loạt trờ thành vị thánh",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33996-angulimala-tu-ke-sat-nhan-hang-loat-tro-thanh-vi-thanh.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 431 tới 440 / Jataka Tales: Stories 431–440",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34476-ban-sanh-truyen-431-toi-440-jataka-tales-stories-431-440.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 441 tới 450 / Jataka Tales: Stories 441–450",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34484-ban-sanh-truyen-441-toi-450-jataka-tales-stories-441-450.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 451 tới 460 / Jataka Tales: Stories 451–460",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34485-ban-sanh-truyen-451-toi-460-jataka-tales-stories-451-460.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 461 tới 470 / Jataka Tales: Stories 461–470",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34490-ban-sanh-truyen-461-toi-470-jataka-tales-stories-461-470.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 471 tới 480 / Jataka Tales: Stories 471–480",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34491-ban-sanh-truyen-471-toi-480-jataka-tales-stories-471-480.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 481 tới 490 / Jataka Tales: Stories 481–490",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34504-ban-sanh-truyen-481-toi-490-jataka-tales-stories-481-490.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 491 tới 500 / Jataka Tales: Stories 491–500",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34510-ban-sanh-truyen-491-toi-500-jataka-tales-stories-491-500.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 501 tới 510 / Jataka Tales: Stories 501–510",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34519-ban-sanh-truyen-501-toi-510-jataka-tales-stories-501-510.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 511 tới 520 / Jataka Tales: Stories 511–520",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34525-ban-sanh-truyen-511-toi-520-jataka-tales-stories-511-520.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 521 tới 530 / Jataka Tales: Stories 521–530",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34531-ban-sanh-truyen-521-toi-530-jataka-tales-stories-521-530.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 531 tới 540 / Jataka Tales: Stories 531–540",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34538-ban-sanh-truyen-531-toi-540-jataka-tales-stories-531-540.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bản Sanh: truyện 541 tới 547 / Jataka Tales: Stories 541–547",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34546-ban-sanh-truyen-541-toi-547-jataka-tales-stories-541-547.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Chuyện Rắn Trong Pháp Cú",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/34063-chuyen-ran-trong-phap-cu.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Hại Người Thành Hại Mình",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33776-hai-nguoi-thanh-hai-minh.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "KINH PHÁP CÚ - Kệ số 1 Dhammapada Verse 1",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33940-kinh-phap-cu-ke-so-1-dhammapada-verse-1.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "KINH PHÁP CÚ - Kệ số 2 Dhammapada Verse 2",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33941-kinh-phap-cu-ke-so-2-dhammapada-verse-2.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh Nghĩa Túc: Cái Biết Qua Bờ",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/34125-kinh-nghia-tuc-cai-biet-qua-bo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh Pháp Cú - Kệ số 6, và Kinh Pháp Cú - Kệ số 7 và 8",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33959-kinh-phap-cu-ke-so-6-va-kinh-phap-cu-ke-so-7-va-8.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh Pháp Cú - Kệ số 9 và 10",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33970-kinh-phap-cu-ke-so-9-va-10.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh Pháp Cú 13, 14 và 15",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33974-kinh-phap-cu-13-14-va-15.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh Pháp Cú kệ số 3, 4 và 5 (Dhammapada Verses 3, 4 and 5)",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33949-kinh-phap-cu-ke-so-3-4-va-5-dhammapada-verses-3-4-and-5.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh SN 22.63: Khi bám víu là sẽ bị Ma trói buộc",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/34001-kinh-sn-2263-khi-bam-viu-la-se-bi-ma-troi-buoc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kết tập Kinh điển lần thứ nhất",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34557-ket-tap-kinh-dien-lan-thu-nhat.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Người Trí và kẻ kém Trí",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33947-nguoi-tri-va-ke-kem-tri.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Pháp Vắn Tắt, Tu Cuối Đời",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34495-phap-van-tat-tu-cuoi-doi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Tổ Truyền Ăn Mau",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33777-to-truyen-an-mau.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Video Books Kinh Trung Bộ",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34323-video-books-kinh-trung-bo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Video Books Kinh Trường Bộ",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34306-video-books-kinh-truong-bo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Video Books Kinh Tăng Chi Bộ",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34349-video-books-kinh-tang-chi-bo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Video Books Kinh Tương ưng Bộ",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/34333-video-books-kinh-tuong-ung-bo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Video books Kinh Tiểu Bộ_Tập (4,5)/10",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-pali/35088-video-books-kinh-tieu-botap-4510.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Đánh Cuộc",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33775-danh-cuoc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh A Nậu La Độ",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-a-nau-la-do/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh An trú Thanh tịnh trong Thời gian Đi khất thực",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-moi-dich/kinh-an-tru-thanh-tinh-trong-thoi-gian-di-khat-thuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Ba Cửa Giải Thoát",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-ba-cua-giai-thoat/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Bốn Loại Thức Ăn",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-bon-loai-thuc-an/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Bốn Lĩnh Vực Quán Niệm",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-bon-linh-vuc-quan-niem/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Chanda (Chiên Đà)",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-moi-dich/kinh-chanda-chien-da/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Diệt Trừ Phiền Giận",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-diet-tru-phien-gian/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Hoa Hương",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-moi-dich/kinh-hoa-huong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Hải Đảo Tự Thân",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-hai-dao-tu-than/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Nghĩa Lý Siêu Việt về Không",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-nghia-ly-sieu-viet-ve-khong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Người Biết Sống Một Mình",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-nguoi-biet-song-mot-minh/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Người Bắt Rắn",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-nguoi-bat-ran/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Người Áo Trắng",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-nguoi-ao-trang/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Phước Đức",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-phuoc-duc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Quán Niệm Hơi Thở",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-quan-niem-hoi-tho/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Soi Gương",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-soi-guong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Sự Thật Ðích Thực",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-su-that-dich-thuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Thương Yêu",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-thuong-yeu/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Trung Đạo Nhân Duyên",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-trung-dao-nhan-duyen/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Tuổi Trẻ và Hạnh Phúc",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-tuoi-tre-va-hanh-phuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Tám Điều Giác Ngộ Của Các Bậc Đại Nhân",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-tam-dieu-giac-ngo-cua-cac-bac-dai-nhan/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Độ Người Hấp Hối",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-do-nguoi-hap-hoi/",
+          "source": "langmai"
+        },
+        {
+          "title": "Bài kinh công đức xuất gia",
+          "url": "https://phatgiao.org.vn/bai-kinh-cong-duc-xuat-gia-d74467.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Bài kinh: Cách niệm giới để sống bình thản giữa đời",
+          "url": "https://phatgiao.org.vn/bai-kinh-cach-niem-gioi-de-song-binh-than-giua-doi-d77449.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Bài kinh: Quả báo đời sau của việc sát sinh",
+          "url": "https://phatgiao.org.vn/bai-kinh-qua-bao-doi-sau-cua-viec-sat-sinh-d73546.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Chưa từng khinh mạn là hy hữu",
+          "url": "https://phatgiao.org.vn/chua-tung-khinh-man-la-hy-huu-d49951.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Chết thì ngũ uẩn diệt và thức cũng diệt theo",
+          "url": "https://phatgiao.org.vn/chet-thi-ngu-uan-diet-va-thuc-cung-diet-theo-d79683.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Cúng dường trân bảo",
+          "url": "https://phatgiao.org.vn/cung-duong-tran-bao-d50635.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bách Dụ: Bắt chước vua nheo mắt",
+          "url": "https://phatgiao.org.vn/kinh-bach-du-bat-chuoc-vua-nheo-mat-d51017.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bách Dụ: Thay mũi cho vợ",
+          "url": "https://phatgiao.org.vn/kinh-bach-du-thay-mui-cho-vo-d51032.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bách Dụ: Trộm trâu",
+          "url": "https://phatgiao.org.vn/kinh-bach-du-trom-trau-d51346.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bách Dụ: Vợ chồng đánh cuộc để ăn bánh",
+          "url": "https://phatgiao.org.vn/kinh-bach-du-vo-chong-danh-cuoc-de-an-banh-d51584.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bách Dụ: Đạp miệng ông trưởng giả",
+          "url": "https://phatgiao.org.vn/kinh-bach-du-dap-mieng-ong-truong-gia-d51456.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bách Dụ: Đốn cây hái trái",
+          "url": "https://phatgiao.org.vn/kinh-bach-du-don-cay-hai-trai-d51070.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bốn địa ngục",
+          "url": "https://phatgiao.org.vn/kinh-bon-dia-nguc-d73391.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Pháp Cú: Nguồn gốc, ý nghĩa và cách trì tụng",
+          "url": "https://phatgiao.org.vn/kinh-phap-cu-nguon-goc-y-nghia-va-cach-tri-tung-d48863.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh làm giàu",
+          "url": "https://phatgiao.org.vn/kinh-lam-giau-d100638.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh nói về tám thói xấu của ngựa",
+          "url": "https://phatgiao.org.vn/kinh-noi-ve-tam-thoi-xau-cua-ngua-d50505.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh phân biệt bố thí (tiếng Việt, dễ đọc dễ hiểu)",
+          "url": "https://phatgiao.org.vn/kinh-phan-biet-bo-thi-tieng-viet-de-doc-de-hieu-d70104.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh tuổi trẻ và hạnh phúc",
+          "url": "https://phatgiao.org.vn/kinh-tuoi-tre-va-hanh-phuc-d69577.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật dạy về bốn đạo hành",
+          "url": "https://phatgiao.org.vn/phat-day-ve-bon-dao-hanh-d93634.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tự nhiên sanh?",
+          "url": "https://phatgiao.org.vn/tu-nhien-sanh-d54994.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Trung Bộ 2 - 76. Kinh Sandaka",
+          "url": "https://vbeta.vn/phap-bao/76-kinh-sandaka/1/317/12466",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trung Bộ 2 - 77. Đại Kinh Sakuludāyi",
+          "url": "https://vbeta.vn/phap-bao/77-dai-kinh-sakuludayi/1/317/12465",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trung Bộ 2 - 78. Kinh Samaṇamaṇḍikā",
+          "url": "https://vbeta.vn/phap-bao/78-kinh-samanamandika/1/317/12471",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trung Bộ 2 - 79. Tiểu Kinh Thiện Sanh Ưu-Đà-Di",
+          "url": "https://vbeta.vn/phap-bao/79-tieu-kinh-thien-sanh-uu-da-di/1/317/12481",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trường Bộ 2 - 17. Kinh Đại Thiện Kiến Vương",
+          "url": "https://vbeta.vn/phap-bao/17-kinh-dai-thien-kien-vuong/1/319/12459",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trường Bộ 2 - 18. Kinh Xà-Ni-Sa",
+          "url": "https://vbeta.vn/phap-bao/18-kinh-xa-ni-sa/1/319/12458",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trường Bộ 2 - 19. Kinh Đại Điển Tôn",
+          "url": "https://vbeta.vn/phap-bao/19-kinh-dai-dien-ton/1/319/12457",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trường Bộ 2 - 20. Kinh Đại Hội",
+          "url": "https://vbeta.vn/phap-bao/20-kinh-dai-hoi/1/319/12456",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Trường Bộ 2 - 21. Kinh Đế Thích Sở Vấn",
+          "url": "https://vbeta.vn/phap-bao/21-kinh-de-thich-so-van/1/319/12455",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tăng Chi Bộ 1 - Chương I Một Pháp I. Phẩm Sắc",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-mot-phap-i-pham-sac/1/304/12662",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tăng Chi Bộ 1 - Chương I Một Pháp II. Phẩm Đoạn Triền Cái",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-mot-phap-ii-pham-doan-trien-cai/1/304/12663",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tăng Chi Bộ 1 - Chương I Một Pháp III. Phẩm Khó Sử Dụng",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-mot-phap-iii-pham-kho-su-dung/1/304/12664",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tăng Chi Bộ 1 - Chương I Một Pháp IV. Phẩm Không Điều Phục",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-mot-phap-iv-pham-khong-dieu-phuc/1/304/12679",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tăng Chi Bộ 1 - Chương I Một Pháp V. Phẩm Đặt Hướng Và Trong Sáng",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-mot-phap-v-pham-dat-huong-va-trong-sang/1/304/12678",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tương Ưng 5 Đại Phẩm - Chương I Tương Ưng Đạo I. Phẩm Vô Minh",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-tuong-ung-dao-i-pham-vo-minh/1/310/12818",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tương Ưng 5 Đại Phẩm - Chương I Tương Ưng Đạo II. Phẩm Trú",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-tuong-ung-dao-ii-pham-tru/1/310/12817",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tương Ưng 5 Đại Phẩm - Chương I Tương Ưng Đạo III. Phẩm Tà Tánh",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-tuong-ung-dao-iii-pham-ta-tanh/1/310/12816",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tương Ưng 5 Đại Phẩm - Chương I Tương Ưng Đạo IV. Phẩm Về Hạnh (Patipattivagga)",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-tuong-ung-dao-iv-pham-ve-hanh-patipattivagga/1/310/12815",
+          "source": "vbeta"
+        },
+        {
+          "title": "Kinh Tương Ưng 5 Đại Phẩm - Chương I Tương Ưng Đạo V. Phẩm Không Phóng Giật",
+          "url": "https://vbeta.vn/phap-bao/chuong-i-tuong-ung-dao-v-pham-khong-phong-giat/1/310/12814",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Kinh Đại thừa",
+      "group": "Kinh – Luật – Luận",
+      "description": "Kinh A Di Đà, Kim Cương, Bát Nhã Tâm Kinh, Pháp Hoa, Hoa Nghiêm, Duy Ma Cật, Phổ Môn, Địa Tạng, Vu Lan, Lăng Già… cùng các bài lược giải những bộ kinh này.",
+      "docs": 35,
+      "chunks": 1056,
+      "chars": 738239,
+      "by_source": {
+        "phatgiao": 16,
+        "vbeta": 10,
+        "langmai": 8,
+        "daophatngaynay": 1
+      },
+      "questions": [
+        {
+          "question": "Bát Nhã Ba La Mật Đa nghĩa là gì?",
+          "relevant": [
+            "Kinh Bát Nhã (giải nghĩa"
+          ],
+          "doc_title": "Kinh Bát Nhã (giải nghĩa tiếng Việt từng câu, dễ hiểu nhất)",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao cõi nước của Phật A Di Đà gọi là Cực Lạc?",
+          "relevant": [
+            "Kinh A Di Đà"
+          ],
+          "doc_title": "Kinh A Di Đà",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao Bồ Tát có tên là Quán Thế Âm?",
+          "relevant": [
+            "Kinh Phổ Môn",
+            "Kinh Sức Mạnh Quan Âm"
+          ],
+          "doc_title": "Kinh Phổ Môn (tiếng Việt, dễ đọc dễ hiểu)",
+          "rank": 1
+        },
+        {
+          "question": "Kinh Kim Cương dạy Bồ Tát nên bố thí như thế nào?",
+          "relevant": [
+            "Kinh Kim Cương"
+          ],
+          "doc_title": "Kinh Kim Cương Gươm Báu Cắt Ðứt Phiền Não",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao Đức Phật nói kinh Vu Lan Bồn?",
+          "relevant": [
+            "kinh Vu Lan Bồn"
+          ],
+          "doc_title": "Lược giải Phật thuyết kinh Vu Lan Bồn (Việt dịch: Ns. Liên Nghiêm)",
+          "rank": 1
+        },
+        {
+          "question": "Kinh Địa Tạng dạy những điều cốt lõi nào?",
+          "relevant": [
+            "Tông chỉ kinh Địa Tạng"
+          ],
+          "doc_title": "Tông chỉ kinh Địa Tạng là gì?",
+          "rank": 2
+        },
+        {
+          "question": "Dụ đứa con bỏ nhà đi ăn xin trong kinh Pháp Hoa nói gì?",
+          "relevant": [
+            "Pháp hoa thất dụ"
+          ],
+          "doc_title": "Pháp hoa thất dụ - Dụ thứ hai: Đứa con bỏ nhà đi ăn xin",
+          "rank": 1
+        },
+        {
+          "question": "Mười hạnh nguyện của Bồ Tát Phổ Hiền gồm những gì?",
+          "relevant": [
+            "Kinh Mười Nguyện Phổ Hiền"
+          ],
+          "doc_title": "Kinh Mười Nguyện Phổ Hiền",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Kinh Pháp Hoa Yếu Lược",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/kinh-dien-dai-thua/33831-kinh-phap-hoa-yeu-luoc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Kinh A Di Đà",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-a-di-da/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Bát Nhã Hành",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-bat-nha-hanh/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Bảo Tích",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-moi-dich/kinh-bao-tich/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Duy Ma Cật",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-moi-dich/kinh-duy-ma-cat/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Kim Cương Gươm Báu Cắt Ðứt Phiền Não",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-kim-cuong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Mười Nguyện Phổ Hiền",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-muoi-nguyen-pho-hien/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kinh Sức Mạnh Quan Âm",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-van/kinh-suc-manh-quan-am/",
+          "source": "langmai"
+        },
+        {
+          "title": "Tâm kinh Tuệ Giác Qua Bờ",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/kinh-moi-dich/tam-kinh-tue-giac-qua-bo/",
+          "source": "langmai"
+        },
+        {
+          "title": "Cụm từ không dơ không sạch trong Kinh Bát Nhã có ý nghĩa gì?",
+          "url": "https://phatgiao.org.vn/cum-tu-khong-do-khong-sach-trong-kinh-bat-nha-co-y-nghia-gi-d57326.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Bát Nhã (giải nghĩa tiếng Việt từng câu, dễ hiểu nhất)",
+          "url": "https://phatgiao.org.vn/kinh-bat-nha-giai-nghia-tieng-viet-tung-cau-de-hieu-nhat-d106323.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Công đức tắm Phật",
+          "url": "https://phatgiao.org.vn/kinh-cong-duc-tam-phat-d32469.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Hoa Nghiêm: Phẩm Như Lai Tùy Hảo Quang Minh Công Ðức Thứ ba mươi lăm (tập 3)",
+          "url": "https://phatgiao.org.vn/kinh-hoa-nghiem-pham-nhu-lai-tuy-hao-quang-minh-cong-uc-thu-ba-muoi-lam-tap-3-d94103.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Hoa Nghiêm: Phẩm Nhập Pháp Giới Thứ ba mươi chín phần 2 (tập 4)",
+          "url": "https://phatgiao.org.vn/kinh-hoa-nghiem-pham-nhap-phap-gioi-thu-ba-muoi-chin-phan-2-tap-4-d94378.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Lương Hoàng Sám (Quyển 9)",
+          "url": "https://phatgiao.org.vn/kinh-luong-hoang-sam-quyen-9-d69475.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Phổ Môn (tiếng Việt, dễ đọc dễ hiểu)",
+          "url": "https://phatgiao.org.vn/kinh-pho-mon-tieng-viet-de-doc-de-hieu-d70981.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Lược giải Phật thuyết kinh Vu Lan Bồn (Việt dịch: Ns. Liên Nghiêm)",
+          "url": "https://phatgiao.org.vn/luoc-giai-phat-thuyet-kinh-vu-lan-bon-viet-dich-ns-lien-nghiem-d90740.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Ngón tay chỉ mặt trăng: Thông điệp kinh Lăng Già",
+          "url": "https://phatgiao.org.vn/ngon-tay-chi-mat-trang-thong-diep-kinh-lang-gia-d46031.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Nhờ lực của Bát-nhã",
+          "url": "https://phatgiao.org.vn/nho-luc-cua-bat-nha-d56852.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Nội dung kinh Bát Phật Danh Hiệu",
+          "url": "https://phatgiao.org.vn/noi-dung-kinh-bat-phat-danh-hieu-d75505.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Pháp hoa thất dụ - Dụ thứ hai: Đứa con bỏ nhà đi ăn xin",
+          "url": "https://phatgiao.org.vn/phap-hoa-that-du--du-thu-hai-dua-con-bo-nha-di-an-xin-d53388.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật dạy mười ân đức cha mẹ",
+          "url": "https://phatgiao.org.vn/phat-day-muoi-an-duc-cha-me-d54936.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tông chỉ kinh Địa Tạng là gì?",
+          "url": "https://phatgiao.org.vn/tong-chi-kinh-dia-tang-la-gi-d80342.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tại sao đức Địa Tạng chọn cứu độ những chúng sinh khó độ?",
+          "url": "https://phatgiao.org.vn/tai-sao-duc-dia-tang-chon-cuu-do-nhung-chung-sinh-kho-do-d104843.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Vì sao mão Quán Âm có hình Phật?",
+          "url": "https://phatgiao.org.vn/vi-sao-mao-quan-am-co-hinh-phat-d106165.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Lược giải Kinh Pháp Hoa - 1. Lời Tựa",
+          "url": "https://vbeta.vn/phap-bao/1-loi-tua/4/309/12586",
+          "source": "vbeta"
+        },
+        {
+          "title": "Lược giải Kinh Pháp Hoa - 2. Lịch Sử Kinh Pháp Hoa",
+          "url": "https://vbeta.vn/phap-bao/2-lich-su-kinh-phap-hoa/4/309/12585",
+          "source": "vbeta"
+        },
+        {
+          "title": "Lược giải Kinh Pháp Hoa - 3. Kinh Đại Thừa Vô Lượng Nghĩa",
+          "url": "https://vbeta.vn/phap-bao/3-kinh-dai-thua-vo-luong-nghia/4/309/12584",
+          "source": "vbeta"
+        },
+        {
+          "title": "Lược giải Kinh Pháp Hoa - 4. Phẩm 1 Tựa",
+          "url": "https://vbeta.vn/phap-bao/4-pham-1-tua/4/309/12583",
+          "source": "vbeta"
+        },
+        {
+          "title": "Lược giải Kinh Pháp Hoa - 5. Phẩm 2 Phương Tiện",
+          "url": "https://vbeta.vn/phap-bao/5-pham-2-phuong-tien/4/309/12582",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trí Tịnh Toàn Tập - Tập 3 - Kinh Đại Phương Quảng Phật Hoa Nghiêm - Phẩm A Tăng Kỳ Thứ Ba Mươi",
+          "url": "https://vbeta.vn/phap-bao/pham-a-tang-ky-thu-ba-muoi/1/429/18652",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trí Tịnh Toàn Tập - Tập 3 - Kinh Đại Phương Quảng Phật Hoa Nghiêm - Phẩm Chư Bồ Tát Trụ Xứ Thứ Ba Mươi Hai",
+          "url": "https://vbeta.vn/phap-bao/pham-chu-bo-tat-tru-xu-thu-ba-muoi-hai/1/429/18650",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trí Tịnh Toàn Tập - Tập 3 - Kinh Đại Phương Quảng Phật Hoa Nghiêm - Phẩm Thập Nhẫn Thứ Hai Mươi Chín",
+          "url": "https://vbeta.vn/phap-bao/pham-thap-nhan-thu-hai-muoi-chin/1/429/18653",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trí Tịnh Toàn Tập - Tập 3 - Kinh Đại Phương Quảng Phật Hoa Nghiêm - Phẩm Thập Thông Thứ Hai Mươi Tám",
+          "url": "https://vbeta.vn/phap-bao/pham-thap-thong-thu-hai-muoi-tam/1/429/18654",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trí Tịnh Toàn Tập - Tập 3 - Kinh Đại Phương Quảng Phật Hoa Nghiêm - Phẩm Thọ Lượng Thứ Ba Mươi Mốt",
+          "url": "https://vbeta.vn/phap-bao/pham-tho-luong-thu-ba-muoi-mot/1/429/18651",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Luật tạng",
+      "group": "Kinh – Luật – Luận",
+      "description": "Giới luật của người xuất gia: Luật Ma Ha Tăng Kỳ, Phân tích giới Tỳ khưu, Cương yếu giới luật.",
+      "docs": 27,
+      "chunks": 695,
+      "chars": 490081,
+      "by_source": {
+        "vbeta": 27
+      },
+      "questions": [
+        {
+          "question": "Vì sao giới luật giúp Phật pháp tồn tại lâu dài?",
+          "relevant": [
+            "CHƯƠNG VERAÑJĀ"
+          ],
+          "doc_title": "Phân tích giới Tỳ khưu (Tập 1) - 1. CHƯƠNG VERAÑJĀ",
+          "rank": 3
+        },
+        {
+          "question": "Vì sao Đức Phật không chế giới ngay từ đầu?",
+          "relevant": [
+            "Cương Yếu Giới Luật - Cương Yếu",
+            "CHƯƠNG VERAÑJĀ"
+          ],
+          "doc_title": "Cương Yếu Giới Luật - Cương Yếu Giới Luật",
+          "rank": 1
+        },
+        {
+          "question": "Đức Phật chế giới nhằm những lợi ích gì?",
+          "relevant": [
+            "2. CHƯƠNG PĀRĀJIKA",
+            "Chuyện Con Khỉ Cái",
+            "6.1. Phẩm Nói Dối"
+          ],
+          "doc_title": "Phân tích giới Tỳ khưu (Tập 1) - 2. CHƯƠNG PĀRĀJIKA",
+          "rank": null
+        },
+        {
+          "question": "Tội Ba-la-di nghĩa là gì?",
+          "relevant": [
+            "Tập 1 - Quyển Thứ Ba",
+            "Tập 1 - Quyển Thứ Hai"
+          ],
+          "doc_title": "Luật Ma Ha Tăng Kỳ - Tập 1 - Quyển Thứ Ba : Phần Còn lại Của Giới Trộm Cắp",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao Đức Phật chế giới không trộm cắp?",
+          "relevant": [
+            "Tập 1 - 2. Giới : Trộm Cắp",
+            "Cương Yếu Giới Luật - Cương Yếu"
+          ],
+          "doc_title": "Luật Ma Ha Tăng Kỳ - Tập 1 - 2. Giới : Trộm Cắp",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao Đức Phật chế giới cấm cố ý nói dối?",
+          "relevant": [
+            "6.1. Phẩm Nói Dối"
+          ],
+          "doc_title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6. Chương Pàcittiya - 6.1. Phẩm Nói Dối",
+          "rank": 3
+        },
+        {
+          "question": "Vì sao người xuất gia không được nói lời mắng nhiếc?",
+          "relevant": [
+            "6.1.2. Điều Học Về Nói Lời Mắng Nhiếc"
+          ],
+          "doc_title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6.1.2. Điều Học Về Nói Lời Mắng Nhiếc",
+          "rank": 1
+        },
+        {
+          "question": "Giới, Định, Tuệ liên quan với nhau như thế nào?",
+          "relevant": [
+            "Cương Yếu Giới Luật - Lời Nói Đầu"
+          ],
+          "doc_title": "Cương Yếu Giới Luật - Lời Nói Đầu",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Cương Yếu Giới Luật - Cương Yếu Giới Luật",
+          "url": "https://vbeta.vn/phap-bao/cuong-yeu-gioi-luat/4/339/13883",
+          "source": "vbeta"
+        },
+        {
+          "title": "Cương Yếu Giới Luật - Lời Nói Đầu",
+          "url": "https://vbeta.vn/phap-bao/loi-noi-dau/4/339/13510",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 1 - 2. Giới : Trộm Cắp",
+          "url": "https://vbeta.vn/phap-bao/2-gioi-trom-cap/2/331/13106",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 1 - Lời Nói Đầu",
+          "url": "https://vbeta.vn/phap-bao/loi-noi-dau/2/331/13105",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 1 - Quyển Thứ Ba : Phần Còn lại Của Giới Trộm Cắp",
+          "url": "https://vbeta.vn/phap-bao/quyen-thu-ba-phan-con-lai-cua-gioi-trom-cap/2/331/13108",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 1 - Quyển Thứ Hai: Phần Cuối Của Giới Dâm Ô",
+          "url": "https://vbeta.vn/phap-bao/quyen-thu-hai-phan-cuoi-cua-gioi-dam-o/2/331/13107",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 1 - Quyển Thứ Nhất: Giới Pháp Của Tỳ Kheo. Giới Ba La Di. 1. Giới: Dâm dục",
+          "url": "https://vbeta.vn/phap-bao/quyen-thu-nhat-gioi-phap-cua-ty-kheo-gioi-ba-la-di-1-gioi-dam-duc/2/331/13104",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 2 - 25. Giới. Sắm Áo Mưa Trước Thời Hạn",
+          "url": "https://vbeta.vn/phap-bao/25-gioi-sam-ao-mua-truoc-thoi-han/2/330/12974",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 2 - 26. Giới : Xin Chỉ Sợi Về Dệt Vải",
+          "url": "https://vbeta.vn/phap-bao/26-gioi-xin-chi-soi-ve-det-vai/2/330/12973",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 2 - 27. Giới : Quỵt Tiền Của Thợ Dệt",
+          "url": "https://vbeta.vn/phap-bao/27-gioi-quyt-tien-cua-tho-det/2/330/12972",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 2 - 28. GIới: Cất Y Cúng Gấp Quá Hạn",
+          "url": "https://vbeta.vn/phap-bao/28-gioi-cat-y-cung-gap-qua-han/2/330/12971",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 2 - Quyển Thứ Mười Một Nói Rõ Phần Ba (Nguyên Văn Goi Phần Bốn) Của Ba Mươi Pháp Ni Tát Kỳ Ba Dạ Đề. 24. Giới: Cho Y Rồi Lấy Lại",
+          "url": "https://vbeta.vn/phap-bao/quyen-thu-muoi-mot-noi-ro-phan-ba-nguyen-van-goi-phan-bon-cua-ba-muoi-phap-ni-tat-ky-ba-da-de-24-gioi-cho-y-roi-lay-lai/2/330/13066",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 3 - 2. Giới: Nhận Thức Ăn Của Tỳ-Kheo-Ni",
+          "url": "https://vbeta.vn/phap-bao/2-gioi-nhan-thuc-an-cua-ty-kheo-ni/2/329/12966",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 3 - 90. Giới: Xoay Vật Của Tăng Về Người Khác",
+          "url": "https://vbeta.vn/phap-bao/90-gioi-xoay-vat-cua-tang-ve-nguoi-khac/2/329/12969",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 3 - 91. Giới: Cố Ý Nói Dối Để Chạy Tội",
+          "url": "https://vbeta.vn/phap-bao/91-gioi-co-y-noi-doi-de-chay-toi/2/329/12968",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 3 - Bốn Pháp Đề Xá Ni. 1. Giới: Nhận Thức Ăn Tại A-Luyện-Nhã",
+          "url": "https://vbeta.vn/phap-bao/bon-phap-de-xa-ni-1-gioi-nhan-thuc-an-tai-a-luyen-nha/2/329/12967",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luật Ma Ha Tăng Kỳ - Tập 3 - Quyển Thứ Hai Mươi Mốt: Nói Rõ Phần Thứ Mười Của Chín Mươi Hai Pháp Đơn Đề. 89. Giới: Vô Cớ Vu Khống Người Khác",
+          "url": "https://vbeta.vn/phap-bao/quyen-thu-hai-muoi-mot-noi-ro-phan-thu-muoi-cua-chin-muoi-hai-phap-don-de-89-gioi-vo-co-vu-khong-nguoi-khac/2/329/12970",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6. Chương Pàcittiya - 6.1. Phẩm Nói Dối",
+          "url": "https://vbeta.vn/phap-bao/6-chuong-pacittiya-61-pham-noi-doi/2/401/16169",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6.1.2. Điều Học Về Nói Lời Mắng Nhiếc",
+          "url": "https://vbeta.vn/phap-bao/612-dieu-hoc-ve-noi-loi-mang-nhiec/2/401/16124",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6.1.3. Điều Học Về Nói Đâm Thọc",
+          "url": "https://vbeta.vn/phap-bao/613-dieu-hoc-ve-noi-dam-thoc/2/401/16123",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6.1.4. Điều Học Về Pháp Theo Từng Câu",
+          "url": "https://vbeta.vn/phap-bao/614-dieu-hoc-ve-phap-theo-tung-cau/2/401/16116",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân Tích Giới Tỳ Khưu Tập 2 - 6.1.5. Điều Học Về Nằm Chung Chỗ Ngụ",
+          "url": "https://vbeta.vn/phap-bao/615-dieu-hoc-ve-nam-chung-cho-ngu/2/401/16115",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân tích giới Tỳ khưu (Tập 1) - 1. CHƯƠNG VERAÑJĀ",
+          "url": "https://vbeta.vn/phap-bao/1-chuong-veranja/2/442/15935",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân tích giới Tỳ khưu (Tập 1) - 2. CHƯƠNG PĀRĀJIKA",
+          "url": "https://vbeta.vn/phap-bao/2-chuong-parajika/2/442/15933",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân tích giới Tỳ khưu (Tập 1) - Chuyện Con Khỉ Cái",
+          "url": "https://vbeta.vn/phap-bao/chuyen-con-khi-cai/2/442/15932",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân tích giới Tỳ khưu (Tập 1) - Tụng Phẩm - Được Che Phủ",
+          "url": "https://vbeta.vn/phap-bao/tung-pham-duoc-che-phu/2/442/15931",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phân tích giới Tỳ khưu (Tập 1) - Điều Pārājika Thứ Nhất.",
+          "url": "https://vbeta.vn/phap-bao/dieu-parajika-thu-nhat/2/442/15930",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Luận tạng",
+      "group": "Kinh – Luật – Luận",
+      "description": "Các bộ luận và tác giả luận: Thành Duy Thức, Đại Trí Độ, Trung Luận, Câu Xá, Tỳ Bà Sa, Thành Thật, Thắng Pháp (Abhidhamma), ngài Long Thọ, Thế Thân, Atisha.",
+      "docs": 40,
+      "chunks": 2317,
+      "chars": 1634011,
+      "by_source": {
+        "vbeta": 25,
+        "daophatngaynay": 15
+      },
+      "questions": [
+        {
+          "question": "A-tỳ-đạt-ma (Abhidharma) nghĩa là gì?",
+          "relevant": [
+            "Đại cương về Luận Câu Xá"
+          ],
+          "doc_title": "Đại cương về Luận Câu Xá",
+          "rank": 1
+        },
+        {
+          "question": "Bồ Tát Long Thọ là ai?",
+          "relevant": [
+            "Luận Tỳ Bà Sa",
+            "Luận Đại Trí Độ Tập I - Lời Tựa",
+            "Dịch & Chú Thích 1. Lời Giới Thiệu"
+          ],
+          "doc_title": "Luận Tỳ Bà Sa",
+          "rank": 1
+        },
+        {
+          "question": "Trung Luận của ngài Long Thọ nói về điều gì?",
+          "relevant": [
+            "Dịch & Chú Thích 1. Lời Giới Thiệu"
+          ],
+          "doc_title": "Trung Luận - Phần 1: Dịch & Chú Thích 1. Lời Giới Thiệu",
+          "rank": 1
+        },
+        {
+          "question": "Ngài Thế Thân là ai?",
+          "relevant": [
+            "Ngài Thế Thân",
+            "Tác giả và tác phẩm Luận Câu Xá"
+          ],
+          "doc_title": "Tác giả và tác phẩm Luận Câu Xá",
+          "rank": 1
+        },
+        {
+          "question": "Duy thức nghĩa là gì?",
+          "relevant": [
+            "Luận Thành Duy Thức - 2. Nghĩa Chữ"
+          ],
+          "doc_title": "Luận Thành Duy Thức - 2. Nghĩa Chữ Thành Duy Thức",
+          "rank": 1
+        },
+        {
+          "question": "Ngài Atisha là ai?",
+          "relevant": [
+            "Giác Ngộ Đạo Đăng Luận"
+          ],
+          "doc_title": "Giác Ngộ Đạo Đăng Luận Của Atisha",
+          "rank": 1
+        },
+        {
+          "question": "Luận Đại Trí Độ giảng giải về điều gì?",
+          "relevant": [
+            "Luận Đại Trí Độ Tập I - Lời Tựa"
+          ],
+          "doc_title": "Luận Đại Trí Độ Tập I - Lời Tựa - Lời Nói Đầu",
+          "rank": 4
+        },
+        {
+          "question": "Pháp môn Tịnh độ dựa trên những kinh luận nào?",
+          "relevant": [
+            "Khảo cứu Tịnh Độ Luận"
+          ],
+          "doc_title": "Khảo cứu Tịnh Độ Luận của Thế Thân",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Giá Trị To Lớn Của Giáo Huấn Này",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/15307-gia-tri-to-lon-cua-giao-huan-nay.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Giác Ngộ Đạo Đăng Luận Của Atisha",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/31784-giac-ngo-dao-dang-luan-cua-atisha.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Giới thiệu tạng Thắng Pháp",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/13055-gioi-thieu-tang-thang-phap.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Huyền thoại Duy-ma-cật hóa giải mọi băn khoăn của tôi",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/32791-huyen-thoai-duy-ma-cat-hoa-giai-moi-ban-khoan-cua-toi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Khảo cứu Tịnh Độ Luận của Thế Thân",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/32335-khao-cuu-tinh-do-luan-cua-the-than.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Long Thọ với Vô thường tánh không và Trung quán luận",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/31485-long-tho-voi-vo-thuong-tanh-khong-va-trung-quan-luan.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Luận Giải Bài Ca Ngợi Bồ Tát Văn Thù Sư Lợi",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/31488-luan-giai-bai-ca-ngoi-bo-tat-van-thu-su-loi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Luận Giải Về Sự Rèn Luyện Như Tia Sáng",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/18784-luan-giai-ve-su-ren-luyen-nhu-tia-sang.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Luận Tỳ Bà Sa",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/12073-luan-ty-ba-sa.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Ngài Thế Thân: Cuộc đời, Tác phẩm, Duy Thức, và Những tranh luận",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/32908-ngai-the-than-cuoc-doi-tac-pham-duy-thuc-va-nhung-tranh-luan.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Quy Sơn Cảnh Sách thi hóa",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/8527-quy-son-canh-sach-thi-hoa.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Tác giả và tác phẩm Luận Câu Xá",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/8912-tac-gia-va-tac-pham-luan-cau-xa.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Tìm hiểu Thành Thật Luận",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/32790-tim-hieu-thanh-that-luan.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Đại Tỳ-bà-sa luận (大毗婆沙论 Abhidharma-mahavibhasa-sastra)",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/31828-dai-ty-ba-sa-luan-da-pi-po-sha-lun-abhidharma-mahavibhasa-sastra.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Đại cương về Luận Câu Xá",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/luan-tang/8925-dai-cuong-ve-luan-cau-xa.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Luận Thành Duy Thức - 1. Tựa",
+          "url": "https://vbeta.vn/phap-bao/1-tua/3/348/13547",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Thành Duy Thức - 2. Nghĩa Chữ Thành Duy Thức",
+          "url": "https://vbeta.vn/phap-bao/2-nghia-chu-thanh-duy-thuc/3/348/13546",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Thành Duy Thức - 3. Luận Thành Duy Thức",
+          "url": "https://vbeta.vn/phap-bao/3-luan-thanh-duy-thuc/3/348/13545",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Thành Duy Thức - 4. Chú Thích",
+          "url": "https://vbeta.vn/phap-bao/4-chu-thich/3/348/13544",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Thành Duy Thức - 5. Phụ Lục",
+          "url": "https://vbeta.vn/phap-bao/5-phu-luc/3/348/13543",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập I - Lời Tựa - Lời Nói Đầu",
+          "url": "https://vbeta.vn/phap-bao/loi-tua-loi-noi-dau/3/411/15982",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập I - Quyển 1. Phẩm mở đầu: Duyên Khởi. Phẩm Thứ Nhất: Phẩm Tự - Như Thị Ngã Văn: Nhất thời...(Như vậy tôi nghe: Một thời...)",
+          "url": "https://vbeta.vn/phap-bao/quyen-1-pham-mo-dau-duyen-khoi-pham-thu-nhat-pham-tu-nhu-thi-nga-van-nhat-thoinhu-vay-toi-nghe-mot-thoi/3/411/15994",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập I - Quyển 2. Phẩm thứ nhất tiếp theo: - Như Thị Ngã Văn ( Như vậy tôi nghe) - Bà Già Bà",
+          "url": "https://vbeta.vn/phap-bao/quyen-2-pham-thu-nhat-tiep-theo-nhu-thi-nga-van-nhu-vay-toi-nghe-ba-gia-ba/3/411/15993",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập I - Quyển 3. Phẩm thứ nhất tiếp theo: - Trụ Vương Xá Thành (Trú tại Thành Vương Xá) - Ma Ha Tỷ Kheo Tăng (Các Đại Tỳ Kheo Tăng) -Tam chúng (Ba chúng: Tỳ Kheo Ni - Ưu Bà Tắc - Ưu Bà - Di.",
+          "url": "https://vbeta.vn/phap-bao/quyen-3-pham-thu-nhat-tiep-theo-tru-vuong-xa-thanh-tru-tai-thanh-vuong-xa-ma-ha-ty-kheo-tang-cac-dai-ty-kheo-tang-tam-chung-ba-chung-ty-kheo-ni-uu-ba-tac-uu-ba-di/3/411/15798",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập I - Quyển 4. Phẩm thứ nhất tiếp theo:- Bồ tát.",
+          "url": "https://vbeta.vn/phap-bao/quyen-4-pham-thu-nhat-tiep-theo-bo-tat/3/411/15799",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập II - Quyển 21. Phẩm thứ nhất Tiếp theo - 8 Bối Xả - 8 Thắng Xứ - 10 Nhất Thiết Nhập- 9 Thứ Đệ Định. Phẩm thứ nhất Tiếp theo - Cửu Tưởng (9 Quán tưởng về thây người chết). Phẩm thứ nhất Tiếp theo - Bát Niệm Tiếp theo (8 Niệm)",
+          "url": "https://vbeta.vn/phap-bao/quyen-21-pham-thu-nhat-tiep-theo-8-boi-xa-8-thang-xu-10-nhat-thiet-nhap-9-thu-de-dinh-pham-thu-nhat-tiep-theo-cuu-tuong-9-quan-tuong-ve-thay-nguoi-chet-pham-thu-nhat-tiep-theo-bat-niem-tiep-theo-8-niem/3/377/15779",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập II - Quyển 22. Phẩm thứ nhất Tiếp theo - Bát Niệm Tiếp theo",
+          "url": "https://vbeta.vn/phap-bao/quyen-22-pham-thu-nhat-tiep-theo-bat-niem-tiep-theo/3/377/15761",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập II - Quyển 23. Phẩm thứ nhất Tiếp theo - Thập Tưởng (10 Quán tưởng thuộc nhóm vô thường). Phẩm thứ nhất Tiếp theo - Thập Nhất Trí (11 Trí). Phẩm thứ nhất Tiếp theo - Hữu Giác Hữu Quán Tam Muội - Vô Giác Hữu Quán Tam Muội - Vô Giác Vô Quán Tam Muội. Phẩm thứ nh",
+          "url": "https://vbeta.vn/phap-bao/quyen-23-pham-thu-nhat-tiep-theo-thap-tuong-10-quan-tuong-thuoc-nhom-vo-thuong-pham-thu-nhat-tiep-theo-thap-nhat-tri-11-tri-pham-thu-nhat-tiep-theo-huu-giac-huu-quan-tam-muoi-vo-giac-huu-quan-tam-muoi-vo-giac-vo-quan-tam-muoi-pham-thu-nh/3/377/15759",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập II - Quyển 24. Phẩm thứ nhất Tiếp theo - Thập Lực (10 Lực)",
+          "url": "https://vbeta.vn/phap-bao/quyen-24-pham-thu-nhat-tiep-theo-thap-luc-10-luc/3/377/15758",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập II - Quyển 25. Phẩm thứ nhất Tiếp theo - 4 Vô Sở Úy - 4 Vô Ngại Trí",
+          "url": "https://vbeta.vn/phap-bao/quyen-25-pham-thu-nhat-tiep-theo-4-vo-so-uy-4-vo-ngai-tri/3/377/15757",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập III - Quyển 41. Phẩm thứ bảy - Tam Giả (3 Thứ Giả Lập) Phẩm thứ tám - Khuyến học (Khuyên Học)",
+          "url": "https://vbeta.vn/phap-bao/quyen-41-pham-thu-bay-tam-gia-3-thu-gia-lap-pham-thu-tam-khuyen-hoc-khuyen-hoc/3/381/16074",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập III - Quyển 42. Phẩm thứ chín - Tập Tán ( Họp & Tan)",
+          "url": "https://vbeta.vn/phap-bao/quyen-42-pham-thu-chin-tap-tan-hop-tan/3/381/16080",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập III - Quyển 43. Phẩm thứ chín tiếp theo - Tập Tán Tiếp theo. Phẩm thứ mười - Hành Tướng ( Sự Vận Hành Của Tướng)",
+          "url": "https://vbeta.vn/phap-bao/quyen-43-pham-thu-chin-tiep-theo-tap-tan-tiep-theo-pham-thu-muoi-hanh-tuong-su-van-hanh-cua-tuong/3/381/16089",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập III - Quyển 44. Phẩm thứ mười một - Huyễn Nhơn ( Người Huyễn)",
+          "url": "https://vbeta.vn/phap-bao/quyen-44-pham-thu-muoi-mot-huyen-nhon-nguoi-huyen/3/381/16090",
+          "source": "vbeta"
+        },
+        {
+          "title": "Luận Đại Trí Độ Tập III - Quyển 45. Phẩm thứ mười hai - Cú Nghĩa. Phẩm thứ mười ba - Kim Cang. Phẩm thứ mười bốn - Đoạn Chư Kiến (Đoạn Trừ Các Kiến) Phẩm thứ mười lăm - Phú Lâu Na.",
+          "url": "https://vbeta.vn/phap-bao/quyen-45-pham-thu-muoi-hai-cu-nghia-pham-thu-muoi-ba-kim-cang-pham-thu-muoi-bon-doan-chu-kien-doan-tru-cac-kien-pham-thu-muoi-lam-phu-lau-na/3/381/16091",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trung Luận - Phần 1: Dịch & Chú Thích 1. Lời Giới Thiệu",
+          "url": "https://vbeta.vn/phap-bao/phan-1-dich-chu-thich-1-loi-gioi-thieu/3/308/13427",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trung Luận - Phần 1: Dịch & Chú Thích 2. Phẩm I Quán Về Nhân Duyên",
+          "url": "https://vbeta.vn/phap-bao/phan-1-dich-chu-thich-2-pham-i-quan-ve-nhan-duyen/3/308/13420",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trung Luận - Phần 1: Dịch & Chú Thích 3. Phẩm II Quán Về Đi Lại",
+          "url": "https://vbeta.vn/phap-bao/phan-1-dich-chu-thich-3-pham-ii-quan-ve-di-lai/3/308/13418",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trung Luận - Phần 1: Dịch & Chú Thích 4. Phẩm III Quán Về Sáu Tình",
+          "url": "https://vbeta.vn/phap-bao/phan-1-dich-chu-thich-4-pham-iii-quan-ve-sau-tinh/3/308/13417",
+          "source": "vbeta"
+        },
+        {
+          "title": "Trung Luận - Phần 1: Dịch & Chú Thích 5. Phẩm IV Quán Về Năm Ấm",
+          "url": "https://vbeta.vn/phap-bao/phan-1-dich-chu-thich-5-pham-iv-quan-ve-nam-am/3/308/13416",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Giáo lý căn bản",
+      "group": "Giáo lý và thực hành",
+      "description": "Khái niệm Phật học nền tảng: Tam bảo và quy y, nghiệp và nhân quả, vô thường – vô ngã, Phật tánh, Trung đạo, năm giới; các bài hỏi – đáp kiến thức Phật học.",
+      "docs": 46,
+      "chunks": 791,
+      "chars": 550035,
+      "by_source": {
+        "phatgiao": 25,
+        "langmai": 11,
+        "daophatngaynay": 6,
+        "vbeta": 4
+      },
+      "questions": [
+        {
+          "question": "Đạo Phật là gì?",
+          "relevant": [
+            "Phật học khái lược 1 - 1. Đạo Phật"
+          ],
+          "doc_title": "Phật học khái lược 1 - 1. Đạo Phật",
+          "rank": 1
+        },
+        {
+          "question": "Quy y Tam bảo là gì?",
+          "relevant": [
+            "Quy Y Tam Bảo",
+            "Ba ngôi báu và ý nghĩa của sự nương tựa"
+          ],
+          "doc_title": "Phật học khái lược 1 - 4. Quy Y Tam Bảo",
+          "rank": 1
+        },
+        {
+          "question": "Nghiệp là gì?",
+          "relevant": [
+            "Cầu an có thay đổi nghiệp không"
+          ],
+          "doc_title": "Cầu an có thay đổi nghiệp không?",
+          "rank": 4
+        },
+        {
+          "question": "Tứ diệu đế gồm những gì?",
+          "relevant": [
+            "Những lời dạy cốt lõi trong kinh Phước Đức",
+            "Con đường thánh thiện"
+          ],
+          "doc_title": "Những lời dạy cốt lõi trong kinh Phước Đức (Maṅgala Sutta)",
+          "rank": 7
+        },
+        {
+          "question": "Bát chánh đạo gồm những gì?",
+          "relevant": [
+            "Con đường thánh thiện"
+          ],
+          "doc_title": "Con đường thánh thiện",
+          "rank": 2
+        },
+        {
+          "question": "Năm giới của người Phật tử tại gia là gì?",
+          "relevant": [
+            "Những lời dạy cốt lõi trong kinh Phước Đức",
+            "Cơ Hội Lớn Cho Tất Cả Chúng Ta"
+          ],
+          "doc_title": "Những lời dạy cốt lõi trong kinh Phước Đức (Maṅgala Sutta)",
+          "rank": null
+        },
+        {
+          "question": "Phật tánh là gì?",
+          "relevant": [
+            "Chúng sinh nào cũng có Phật tánh"
+          ],
+          "doc_title": "Chúng sinh nào cũng có Phật tánh?",
+          "rank": 1
+        },
+        {
+          "question": "Phật giáo Nguyên thủy và Đại thừa khác nhau thế nào?",
+          "relevant": [
+            "Sự khác nhau giữa Phật giáo Nguyên thủy và Phật giáo Đại thừa"
+          ],
+          "doc_title": "Phật tử sơ cơ nên biết: Sự khác nhau giữa Phật giáo Nguyên thủy và Phật giáo Đại thừa",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Bátnhã bala mậtđa",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/tam-tanh/33957-batnha-bala-matda.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Con Đường Tới Phật Giáo",
+          "url": "https://daophatngaynay.com/vn/phat-phap/buoc-dau-hoc-phat/den-voi-dao-phat/35039-con-duong-toi-phat-giao.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Cộng Nghiệp & Biệt Nghiệp",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/nhan-qua-nghiep-bao-luan-hoi/33978-cong-nghiep-biet-nghiep.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Hãy Thường Trực Thấy Vô Ngã",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/vo-thuong-kho-vo-nga/35141-hay-thuong-truc-thay-vo-nga.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Một vài vấn đề về Phật giáo, Kitô giáo và khoa học",
+          "url": "https://daophatngaynay.com/vn/pg-cac-nganh/pg-khoa-hoc/34248-mot-vai-van-de-ve-phat-giao-kito-giao-va-khoa-hoc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Ưng vô sở trụ nhi sinh kỳ tâm",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/tam-tanh/33979-ung-vo-so-tru-nhi-sinh-ky-tam.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bụt và Chúa sống mãi",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/but-va-chua-song-mai/",
+          "source": "langmai"
+        },
+        {
+          "title": "Chúng ta có phải là tri kỷ của Bụt không?",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/chung-ta-co-phai-la-tri-ky-cua-but-khong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Con đường thánh thiện",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/con-duong-thanh-thien/",
+          "source": "langmai"
+        },
+        {
+          "title": "Cơ Hội Lớn Cho Tất Cả Chúng Ta",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/co-hoi-lon-cho-tat-ca-chung-ta/",
+          "source": "langmai"
+        },
+        {
+          "title": "Nhà khoa học nắm tay nhà đạo học",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/nha-khoa-hoc-nam-tay-dao-hoc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Quán chiếu về tương quan sẽ dẫn tới cái thấy vô ngã",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/quan-chieu-ve-tuong-quan-se-dan-toi-cai-thay-vo-nga/",
+          "source": "langmai"
+        },
+        {
+          "title": "Ta từ đâu tới? Ta đi về đâu?",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/ta-tu-dau-toi-ta-di-ve-dau-2/",
+          "source": "langmai"
+        },
+        {
+          "title": "Trăng sao là tâm thức – ta là trăng sao",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/trang-sao-la-tam-thuc-ta-la-trang-sao/",
+          "source": "langmai"
+        },
+        {
+          "title": "Từ điển Làng Mai",
+          "url": "https://langmai.org/tang-kinh-cac/tu-dien-lang-mai/",
+          "source": "langmai"
+        },
+        {
+          "title": "Đối tượng cầu nguyện",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/doi-tuong-cau-nguyen/",
+          "source": "langmai"
+        },
+        {
+          "title": "Đừng bỏ gốc rễ",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/dung-bo-goc-re/",
+          "source": "langmai"
+        },
+        {
+          "title": "Ba ngôi báu và ý nghĩa của sự nương tựa",
+          "url": "https://phatgiao.org.vn/ba-ngoi-bau-va-y-nghia-cua-su-nuong-tua-d106210.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Bản lai diện mục là gì?",
+          "url": "https://phatgiao.org.vn/ban-lai-dien-muc-la-gi-d105812.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Chúng sinh nào cũng có Phật tánh?",
+          "url": "https://phatgiao.org.vn/chung-sinh-nao-cung-co-phat-tanh-d105932.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Cuộc đời có được định sẵn hay vẫn có thể thay đổi?",
+          "url": "https://phatgiao.org.vn/cuoc-doi-co-duoc-dinh-san-hay-van-co-the-thay-doi-d106283.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Cầu an có thay đổi nghiệp không?",
+          "url": "https://phatgiao.org.vn/cau-an-co-thay-doi-nghiep-khong-d105017.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Hiến tạng, hiến xác có ảnh hưởng đến tái sinh, vãng sinh?",
+          "url": "https://phatgiao.org.vn/hien-tang-hien-xac-co-anh-huong-den-tai-sinh-vang-sinh-d106304.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Hiểu thế nào về câu “gặp Phật giết Phật, gặp ma giết ma”?",
+          "url": "https://phatgiao.org.vn/hieu-the-nao-ve-cau-gap-phat-giet-phat-gap-ma-giet-ma-d106233.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Phật là báu vật",
+          "url": "https://phatgiao.org.vn/kinh-phat-la-bau-vat-d47445.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kiết sử trao cử là gì?",
+          "url": "https://phatgiao.org.vn/kiet-su-trao-cu-la-gi-d61028.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Nguyện “phong điều vũ thuận” mang ý nghĩa gì?",
+          "url": "https://phatgiao.org.vn/nguyen-phong-dieu-vu-thuan-mang-y-nghia-gi-d106063.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Nhân quả của sống thọ và chết yểu",
+          "url": "https://phatgiao.org.vn/nhan-qua-cua-song-tho-va-chet-yeu-d105746.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Những lời dạy cốt lõi trong kinh Phước Đức (Maṅgala Sutta)",
+          "url": "https://phatgiao.org.vn/nhung-loi-day-cot-loi-trong-kinh-phuoc-duc-magala-sutta-d106321.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Nước mắt chúng sinh nhiều hơn nước bốn biển là thật hay chỉ ước lệ?",
+          "url": "https://phatgiao.org.vn/nuoc-mat-chung-sinh-nhieu-hon-nuoc-bon-bien-la-that-hay-chi-uoc-le-d104739.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật tử sơ cơ nên biết: Sự khác nhau giữa Phật giáo Nguyên thủy và Phật giáo Đại thừa",
+          "url": "https://phatgiao.org.vn/phat-tu-so-co-nen-biet-su-khac-nhau-giua-phat-giao-nguyen-thuy-va-phat-giao-dai-thua-d105061.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Trạo cử là gì?",
+          "url": "https://phatgiao.org.vn/trao-cu-la-gi-d103570.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Trạo cử là gì? Vì sao tâm bất an?",
+          "url": "https://phatgiao.org.vn/trao-cu-la-gi-vi-sao-tam-bat-an-d105841.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tư tưởng Trung đạo qua Bát bất",
+          "url": "https://phatgiao.org.vn/tu-tuong-trung-dao-qua-bat-bat-d56773.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tưởng niệm người đã khuất theo góc nhìn Phật giáo",
+          "url": "https://phatgiao.org.vn/tuong-niem-nguoi-da-khuat-theo-goc-nhin-phat-giao-d106046.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tại sao kinh điển Phật giáo Nguyên thủy và kinh điển Đại thừa khác nhau?",
+          "url": "https://phatgiao.org.vn/tai-sao-kinh-dien-phat-giao-nguyen-thuy-va-kinh-dien-dai-thua-khac-nhau-d105075.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tản mạn chuyện sắc không",
+          "url": "https://phatgiao.org.vn/tan-man-chuyen-sac-khong-d56812.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Tầm và tứ là gì?",
+          "url": "https://phatgiao.org.vn/tam-va-tu-la-gi-d106237.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Ý nghĩa câu nói ghét của nào trời trao của ấy",
+          "url": "https://phatgiao.org.vn/y-nghia-cau-noi-ghet-cua-nao-troi-trao-cua-ay-d77451.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Đi đâu, khổ cũng theo ta",
+          "url": "https://phatgiao.org.vn/di-dau-kho-cung-theo-ta-d105511.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Đừng biến pháp thành phi pháp, đừng biến phi pháp thành pháp",
+          "url": "https://phatgiao.org.vn/dung-bien-phap-thanh-phi-phap-dung-bien-phi-phap-thanh-phap-d106066.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "“Chúng sinh dị độ” là gì?",
+          "url": "https://phatgiao.org.vn/chung-sinh-di-do-la-gi-d105786.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật học khái lược 1 - 1. Đạo Phật",
+          "url": "https://vbeta.vn/phap-bao/1-dao-phat/4/312/12739",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 1 - 4. Quy Y Tam Bảo",
+          "url": "https://vbeta.vn/phap-bao/4-quy-y-tam-bao/4/312/12718",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 1 - Lời Giới Thiệu",
+          "url": "https://vbeta.vn/phap-bao/loi-gioi-thieu/4/312/12740",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 2 - Lời Giới Thiệu",
+          "url": "https://vbeta.vn/phap-bao/loi-gioi-thieu/4/311/12716",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Thiền và tu tập",
+      "group": "Giáo lý và thực hành",
+      "description": "Thiền định, chánh niệm, quán niệm hơi thở, công án thiền và cách đưa sự tu tập vào đời sống.",
+      "docs": 23,
+      "chunks": 352,
+      "chars": 237420,
+      "by_source": {
+        "langmai": 9,
+        "daophatngaynay": 7,
+        "vbeta": 4,
+        "phatgiao": 3
+      },
+      "questions": [
+        {
+          "question": "Chánh niệm là gì?",
+          "relevant": [
+            "Bài học đầu tiên về thực tập chánh niệm",
+            "Hạnh phúc mỗi ngày",
+            "Chánh niệm là nền tảng cho những hành động"
+          ],
+          "doc_title": "Bài học đầu tiên về thực tập chánh niệm",
+          "rank": 1
+        },
+        {
+          "question": "Người mới bắt đầu nên ngồi thiền với tư thế thế nào?",
+          "relevant": [
+            "Hướng dẫn Thiền căn bản",
+            "Quán Sổ Tức"
+          ],
+          "doc_title": "Hướng dẫn Thiền căn bản",
+          "rank": 3
+        },
+        {
+          "question": "Thiền hành là gì?",
+          "relevant": [
+            "Phép lạ là đi trên mặt đất"
+          ],
+          "doc_title": "Phép lạ là đi trên mặt đất",
+          "rank": 1
+        },
+        {
+          "question": "Quán sổ tức là gì?",
+          "relevant": [
+            "Quán Sổ Tức"
+          ],
+          "doc_title": "Phật học khái lược 2 - 1. Quán Sổ Tức",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao nên tu tập quán từ bi?",
+          "relevant": [
+            "Quán Từ Bi"
+          ],
+          "doc_title": "Phật học khái lược 2 - 3. Quán Từ Bi",
+          "rank": 1
+        },
+        {
+          "question": "Công án thiền là gì?",
+          "relevant": [
+            "Vì sao thiền sư sử dụng công án"
+          ],
+          "doc_title": "Vì sao thiền sư sử dụng công án?",
+          "rank": 1
+        },
+        {
+          "question": "Có cần đợi tâm bình lặng rồi mới tu tập không?",
+          "relevant": [
+            "Hãy thực hành chánh niệm ngay khi tâm đang bất an"
+          ],
+          "doc_title": "Hãy thực hành chánh niệm ngay khi tâm đang bất an",
+          "rank": 1
+        },
+        {
+          "question": "Mới thức dậy buổi sáng nên thực tập chánh niệm thế nào?",
+          "relevant": [
+            "Hạnh phúc mỗi ngày"
+          ],
+          "doc_title": "Hạnh phúc mỗi ngày",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Bổn Thiện, Bổn Ác",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/nghe-phap-thuc-hanh-phap/33950-bon-thien-bon-ac.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Hướng dẫn Thiền căn bản",
+          "url": "https://daophatngaynay.com/vn/phap-mon/thien-dinh/thien-nguyen-thuy/5825-huong-dan-thien-can-ban.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Nghĩ Về Biết Vọng Không Theo",
+          "url": "https://daophatngaynay.com/vn/phap-mon/thien-dinh/35145-nghi-ve-biet-vong-khong-theo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Người Con Của Đức Phật",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/nghe-phap-thuc-hanh-phap/35046-nguoi-con-cua-duc-phat.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Pháp nào dạy cho người bệnh cùi?",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/nghe-phap-thuc-hanh-phap/35137-phap-nao-day-cho-nguoi-benh-cui.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Video Thuyết Giảng Của Sư Bà Hải Triều Âm",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/nghe-phap-thuc-hanh-phap/34290-video-thuyet-giang-cua-su-ba-hai-trieu-am.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Vượt lên trên sự học",
+          "url": "https://daophatngaynay.com/vn/phat-phap/giao-phap/nghe-phap-thuc-hanh-phap/35124-vuot-len-tren-su-hoc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bài học đầu tiên về thực tập chánh niệm",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/thuc-tap-chanh-niem/",
+          "source": "langmai"
+        },
+        {
+          "title": "Bát Nhã là một công án thiền",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/thay-nhat-hanh-len-tieng-bat-nha-la-mot-cong-an-thien/",
+          "source": "langmai"
+        },
+        {
+          "title": "Chánh niệm là nền tảng cho những hành động phản ảnh quyền lực đích thực",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/chanh-niem-la-nen-tang-cho-nhung-hanh-dong-phan-anh-quyen-luc-dich-thuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Cắt đứt con đường ngôn ngữ",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/cat-dut-con-duong-ngon-ngu/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hạnh nguyện",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/hanh-nguyen/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hạnh phúc mỗi ngày",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/hanh-phuc-moi-ngay/",
+          "source": "langmai"
+        },
+        {
+          "title": "Phép lạ là đi trên mặt đất",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/phep-la-la-di-tren-mat-dat/",
+          "source": "langmai"
+        },
+        {
+          "title": "Trái tim thiền tập",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/trai-tim-thien-tap/",
+          "source": "langmai"
+        },
+        {
+          "title": "Để có hạnh phúc",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/de-co-hanh-phuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Chia sẻ của nữ tiến sĩ Văn học sau một tuần tu tập tại Làng Mai",
+          "url": "https://phatgiao.org.vn/chia-se-cua-nu-tien-si-van-hoc-sau-mot-tuan-tu-tap-tai-lang-mai-d88581.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Hãy thực hành chánh niệm ngay khi tâm đang bất an",
+          "url": "https://phatgiao.org.vn/hay-thuc-hanh-chanh-niem-ngay-khi-tam-dang-bat-an-d106201.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Vì sao thiền sư sử dụng công án?",
+          "url": "https://phatgiao.org.vn/vi-sao-thien-su-su-dung-cong-an-d105962.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật học khái lược 2 - 1. Quán Sổ Tức",
+          "url": "https://vbeta.vn/phap-bao/1-quan-so-tuc/4/311/12709",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 2 - 2. Quán Bất Tịnh",
+          "url": "https://vbeta.vn/phap-bao/2-quan-bat-tinh/4/311/12707",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 2 - 3. Quán Từ Bi",
+          "url": "https://vbeta.vn/phap-bao/3-quan-tu-bi/4/311/12706",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 2 - 4. Quán Nhân Duyên",
+          "url": "https://vbeta.vn/phap-bao/4-quan-nhan-duyen/4/311/12705",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Tụng niệm và nghi lễ",
+      "group": "Giáo lý và thực hành",
+      "description": "Bài tụng, sám nguyện, kệ thực tập của Làng Mai; cách tụng kinh, trì chú, chép kinh, văn khấn, văn tác bạch và các nghi thức ở chùa, tại gia.",
+      "docs": 31,
+      "chunks": 174,
+      "chars": 117167,
+      "by_source": {
+        "langmai": 20,
+        "phatgiao": 11
+      },
+      "questions": [
+        {
+          "question": "Trì niệm là gì?",
+          "relevant": [
+            "Trì niệm là gì"
+          ],
+          "doc_title": "Trì niệm là gì?",
+          "rank": 1
+        },
+        {
+          "question": "Tụng kinh là gì?",
+          "relevant": [
+            "Kinh Phật gồm những kinh, chú nào"
+          ],
+          "doc_title": "Kinh Phật gồm những kinh, chú nào?",
+          "rank": 1
+        },
+        {
+          "question": "Cầu siêu là gì?",
+          "relevant": [
+            "Cách tụng kinh cầu siêu tại nhà"
+          ],
+          "doc_title": "Cách tụng kinh cầu siêu tại nhà các Phật tử cần biết",
+          "rank": 1
+        },
+        {
+          "question": "Ngày thập trai là những ngày nào?",
+          "relevant": [
+            "Ngày thập trai"
+          ],
+          "doc_title": "Ngày thập trai tụng kinh được phước",
+          "rank": 1
+        },
+        {
+          "question": "Kinh Phổ Môn thường được tụng vào những dịp nào?",
+          "relevant": [
+            "cách tụng và tải Kinh Phổ Môn"
+          ],
+          "doc_title": "Hướng dẫn cách tụng và tải Kinh Phổ Môn",
+          "rank": 1
+        },
+        {
+          "question": "Chép kinh Vu Lan tại nhà cần chuẩn bị những gì?",
+          "relevant": [
+            "Cách chép kinh Vu lan"
+          ],
+          "doc_title": "Cách chép kinh Vu lan báo hiếu tại nhà",
+          "rank": 1
+        },
+        {
+          "question": "Trì chú Dược Sư có lợi ích gì?",
+          "relevant": [
+            "Chú Dược Sư"
+          ],
+          "doc_title": "Những công năng khi trì niệm Chú Dược Sư",
+          "rank": 1
+        },
+        {
+          "question": "Khi cơn giận nổi lên, nên làm gì để điều phục?",
+          "relevant": [
+            "phục cơn giận"
+          ],
+          "doc_title": "Ðiều phục cơn giận",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Bài kinh ca ngợi Bụt Amitabha",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/bai-kinh-ca-ngoi-but-amitabha/",
+          "source": "langmai"
+        },
+        {
+          "title": "Bài kinh ca tụng Đất Mẹ",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/bai-kinh-ca-tung-dat-me/",
+          "source": "langmai"
+        },
+        {
+          "title": "Bài tụng hạnh phúc",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/bai-tung-hanh-phuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Bốn Phép Tùy Niệm",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/bon-phep-tuy-niem/",
+          "source": "langmai"
+        },
+        {
+          "title": "Chuyển Niệm",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/chuyen-niem/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hiện pháp lạc trú",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/hien-phap-lac-tru/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hướng về Tam Bảo",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/huong-ve-tam-bao/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hướng về kính lạy",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/huong-ve-kinh-lay/",
+          "source": "langmai"
+        },
+        {
+          "title": "Khơi suối yêu thương",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/khoi-suoi-yeu-thuong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Ngày Đêm An Lành",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/ngay-dem-an-lanh/",
+          "source": "langmai"
+        },
+        {
+          "title": "Phát nguyện",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/phat-nguyen/",
+          "source": "langmai"
+        },
+        {
+          "title": "Phòng hộ chuyển hóa",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/phong-ho-chuyen-hoa/",
+          "source": "langmai"
+        },
+        {
+          "title": "Quy nguyện",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/quy-nguyen/",
+          "source": "langmai"
+        },
+        {
+          "title": "Sám nguyện",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/sam-nguyen/",
+          "source": "langmai"
+        },
+        {
+          "title": "Sám quy mạng",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/sam-quy-mang/",
+          "source": "langmai"
+        },
+        {
+          "title": "Thiên Long Hộ Pháp",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/thien-long-ho-phap/",
+          "source": "langmai"
+        },
+        {
+          "title": "Tùy hỷ hồi hướng",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/tuy-hy-hoi-huong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Tưới tẩm hạt giống tốt",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/tuoi-tam-hat-giong-tot/",
+          "source": "langmai"
+        },
+        {
+          "title": "Ái ngữ lắng nghe",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/ai-ngu-lang-nghe/",
+          "source": "langmai"
+        },
+        {
+          "title": "Ðiều phục cơn giận",
+          "url": "https://langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/dieu-phuc-con-gian/",
+          "source": "langmai"
+        },
+        {
+          "title": "Bài văn phát nguyện sám hối với tất cả oan gia trái chủ",
+          "url": "https://phatgiao.org.vn/bai-van-phat-nguyen-sam-hoi-voi-tat-ca-oan-gia-trai-chu-d76019.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Cách chép kinh Vu lan báo hiếu tại nhà",
+          "url": "https://phatgiao.org.vn/cach-chep-kinh-vu-lan-bao-hieu-tai-nha-d85500.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Cách tụng kinh cầu siêu tại nhà các Phật tử cần biết",
+          "url": "https://phatgiao.org.vn/cach-tung-kinh-cau-sieu-tai-nha-cac-phat-tu-can-biet-d50492.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Hướng dẫn cách tụng và tải Kinh Phổ Môn",
+          "url": "https://phatgiao.org.vn/huong-dan-cach-tung-va-tai-kinh-pho-mon-d39590.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Kinh Phật gồm những kinh, chú nào?",
+          "url": "https://phatgiao.org.vn/kinh-phat-gom-nhung-kinh-chu-nao-d45287.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Ngày thập trai tụng kinh được phước",
+          "url": "https://phatgiao.org.vn/ngay-thap-trai-tung-kinh-duoc-phuoc-d50926.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Những công năng khi trì niệm Chú Dược Sư",
+          "url": "https://phatgiao.org.vn/nhung-cong-nang-khi-tri-niem-chu-duoc-su-d53480.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Sự mầu nhiệm của câu niệm “Nam mô Quan Thế Âm Bồ tát” giữa cuộc sống đời thường",
+          "url": "https://phatgiao.org.vn/su-mau-nhiem-cua-cau-niem-nam-mo-quan-the-am-bo-tat-giua-cuoc-song-doi-thuong-d106149.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Trì niệm là gì?",
+          "url": "https://phatgiao.org.vn/tri-niem-la-gi-d105703.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Văn khấn giải trừ oan gia trái chủ",
+          "url": "https://phatgiao.org.vn/van-khan-giai-tru-oan-gia-trai-chu-d72759.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Văn tác bạch cúng dường trường hạ",
+          "url": "https://phatgiao.org.vn/van-tac-bach-cung-duong-truong-ha-d76287.html",
+          "source": "phatgiao"
+        }
+      ]
+    },
+    {
+      "label": "Đức Phật và chư Tổ",
+      "group": "Lịch sử – Văn hóa – Đời sống",
+      "description": "Cuộc đời Đức Phật Thích Ca (đản sinh, xuất gia, thành đạo, nhập Niết-bàn), Bồ tát, các vị Tổ sư và cao tăng.",
+      "docs": 9,
+      "chunks": 154,
+      "chars": 102724,
+      "by_source": {
+        "daophatngaynay": 3,
+        "langmai": 3,
+        "vbeta": 2,
+        "phatgiao": 1
+      },
+      "questions": [
+        {
+          "question": "Đức Phật Thích Ca đản sinh ở đâu?",
+          "relevant": [
+            "Từ Đản Sinh Đến Thành Đạo",
+            "Câu chuyện về cuộc đời Đức Phật"
+          ],
+          "doc_title": "Phật học khái lược 1 - 2. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ Đản Sinh Đến Thành Đạo)",
+          "rank": 1
+        },
+        {
+          "question": "Cha mẹ của Đức Phật là ai?",
+          "relevant": [
+            "Từ Đản Sinh Đến Thành Đạo"
+          ],
+          "doc_title": "Phật học khái lược 1 - 2. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ Đản Sinh Đến Thành Đạo)",
+          "rank": null
+        },
+        {
+          "question": "Vì sao Thái tử Tất-đạt-đa quyết định xuất gia?",
+          "relevant": [
+            "Từ Đản Sinh Đến Thành Đạo",
+            "Câu chuyện về cuộc đời Đức Phật"
+          ],
+          "doc_title": "Phật học khái lược 1 - 2. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ Đản Sinh Đến Thành Đạo)",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao Đức Phật từ bỏ tu khổ hạnh và chọn con đường trung đạo?",
+          "relevant": [
+            "Câu chuyện về cuộc đời Đức Phật",
+            "Từ Đản Sinh Đến Thành Đạo"
+          ],
+          "doc_title": "Câu chuyện về cuộc đời Đức Phật",
+          "rank": 1
+        },
+        {
+          "question": "Đức Phật thành đạo dưới gốc cây gì?",
+          "relevant": [
+            "Từ Đản Sinh Đến Thành Đạo",
+            "Câu chuyện về cuộc đời Đức Phật"
+          ],
+          "doc_title": "Phật học khái lược 1 - 2. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ Đản Sinh Đến Thành Đạo)",
+          "rank": 3
+        },
+        {
+          "question": "Bài pháp đầu tiên của Đức Phật được giảng cho ai?",
+          "relevant": [
+            "Từ ThànhĐạo Đến Niết-Bàn",
+            "Câu chuyện về cuộc đời Đức Phật"
+          ],
+          "doc_title": "Phật học khái lược 1 - 3. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ ThànhĐạo Đến Niết-Bàn)",
+          "rank": 1
+        },
+        {
+          "question": "Đức Phật nhập Niết-bàn ở đâu?",
+          "relevant": [
+            "Từ ThànhĐạo Đến Niết-Bàn",
+            "Câu chuyện về cuộc đời Đức Phật",
+            "Đại Thiện Kiến Vương"
+          ],
+          "doc_title": "Phật học khái lược 1 - 3. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ ThànhĐạo Đến Niết-Bàn)",
+          "rank": 1
+        },
+        {
+          "question": "Thiền sư Khương Tăng Hội là ai?",
+          "relevant": [
+            "Khương Tăng Hội"
+          ],
+          "doc_title": "Sơ Tổ Thiền tông Việt Nam – Thiền sư Khương Tăng Hội",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Câu chuyện về cuộc đời Đức Phật",
+          "url": "https://daophatngaynay.com/vn/phat-phap/buoc-dau-hoc-phat/duc-phat-ngai-la-ai/32517-cau-chuyen-ve-cuoc-doi-duc-phat.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Từ hiện sinh đến đản sinh",
+          "url": "https://daophatngaynay.com/vn/duc-phat/phat-dan/31310-tu-hien-sinh-den-dan-sinh.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Đại Y Dược Vương",
+          "url": "https://daophatngaynay.com/vn/phat-phap/buoc-dau-hoc-phat/duc-phat-ngai-la-ai/33986-dai-y-duoc-vuong.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bồ tát vô úy",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/bo-tat-vo-uy/",
+          "source": "langmai"
+        },
+        {
+          "title": "Sơ Tổ Thiền tông Việt Nam – Thiền sư Khương Tăng Hội",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/so-to-thien-tong-viet-nam-thien-su-khuong-tang-hoi1/",
+          "source": "langmai"
+        },
+        {
+          "title": "Sư cố Thanh Quý Chân Thật",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/su-co-thanh-quy-chan-that/",
+          "source": "langmai"
+        },
+        {
+          "title": "Đức Phật không độ được chúng sinh nào?",
+          "url": "https://phatgiao.org.vn/duc-phat-khong-do-duoc-chung-sinh-nao-d104952.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật học khái lược 1 - 2. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ Đản Sinh Đến Thành Đạo)",
+          "url": "https://vbeta.vn/phap-bao/2-luoc-su-duc-phat-thich-ca-mau-ni-tu-dan-sinh-den-thanh-dao/4/312/12738",
+          "source": "vbeta"
+        },
+        {
+          "title": "Phật học khái lược 1 - 3. Lược Sử Đức Phật Thích-Ca-Mâu-Ni (Từ ThànhĐạo Đến Niết-Bàn)",
+          "url": "https://vbeta.vn/phap-bao/3-luoc-su-duc-phat-thich-ca-mau-ni-tu-thanhdao-den-niet-ban/4/312/12719",
+          "source": "vbeta"
+        }
+      ]
+    },
+    {
+      "label": "Lịch sử và văn hóa",
+      "group": "Lịch sử – Văn hóa – Đời sống",
+      "description": "Lịch sử Phật giáo Việt Nam và thế giới, chùa chiền, lễ hội, nghệ thuật; văn học Phật giáo (thơ, truyện, điểm sách).",
+      "docs": 41,
+      "chunks": 648,
+      "chars": 441934,
+      "by_source": {
+        "daophatngaynay": 23,
+        "langmai": 14,
+        "phatgiao": 4
+      },
+      "questions": [
+        {
+          "question": "Ai có công phục hưng Thiền phái Trúc Lâm vào thế kỷ XX?",
+          "relevant": [
+            "Thiền phái Trúc Lâm"
+          ],
+          "doc_title": "Sự phát triển của Thiền phái Trúc Lâm từ thời Hậu Lê đến nửa cuối thế kỷ XX",
+          "rank": 1
+        },
+        {
+          "question": "Chùa làng có vai trò gì đối với người dân?",
+          "relevant": [
+            "Chùa làng"
+          ],
+          "doc_title": "Chùa làng chùa thị",
+          "rank": 1
+        },
+        {
+          "question": "Phật giáo có những ngày lễ lớn nào trong năm?",
+          "relevant": [
+            "Những ngày lễ Phật giáo"
+          ],
+          "doc_title": "Những ngày lễ Phật giáo bạn nên nhớ",
+          "rank": 1
+        },
+        {
+          "question": "Trà có vai trò gì trong nghi lễ của chùa Thiền tông?",
+          "relevant": [
+            "Văn hóa trà trong sinh hoạt thiền môn"
+          ],
+          "doc_title": "Văn hóa trà trong sinh hoạt thiền môn qua tác phẩm Sắc tu Bách Trượng thanh quy",
+          "rank": 1
+        },
+        {
+          "question": "Năm giọt mật trong truyện cổ Phật giáo tượng trưng cho gì?",
+          "relevant": [
+            "Năm giọt Mật"
+          ],
+          "doc_title": "Năm giọt Mật",
+          "rank": 1
+        },
+        {
+          "question": "Trong truyện Nắm Hạt Trai, vì sao đạo sĩ A La im lặng chịu đòn?",
+          "relevant": [
+            "Nắm Hạt Trai"
+          ],
+          "doc_title": "Nắm Hạt Trai",
+          "rank": 1
+        },
+        {
+          "question": "Truyện Quỷ La Sát muốn nhắn nhủ điều gì?",
+          "relevant": [
+            "Quỷ La Sát"
+          ],
+          "doc_title": "Quỷ La Sát",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao người Việt tổ chức giỗ Tổ Hùng Vương?",
+          "relevant": [
+            "Giỗ tổ Hùng Vương"
+          ],
+          "doc_title": "Giỗ tổ Hùng Vương",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "50 Năm Phật Giáo Việt Nam: Bài Học Trải Nghiệm",
+          "url": "https://daophatngaynay.com/vn/pg-viet-nam/su-kien-van-de/13387-50-nam-phat-giao-viet-nam-bai-hoc-trai-nghiem.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Chân Lý & Sự Thật",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/33971-chan-ly-su-that.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Chùa Làng, Chùa Thị",
+          "url": "https://daophatngaynay.com/vn/pg-viet-nam/su-kien-van-de/8427-chua-lang-chua-thi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Chùa làng chùa thị",
+          "url": "https://daophatngaynay.com/vn/tap-chi-dao-phat-ngay-nay/bai-viet-chon-loc/9026-chua-lang-chua-thi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Cỡi Tâm vào cõi lời",
+          "url": "https://daophatngaynay.com/vn/tai-lieu/diem-sach/32521-coi-tam-vao-coi-loi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Hư Tâm",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/33989-hu-tam.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Hồ Ly Mót Vàng",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34325-ho-ly-mot-vang.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Mãnh lực đồng tiền",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/33960-manh-luc-dong-tien.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Mất Mẹ",
+          "url": "https://daophatngaynay.com/vn/van-hoa/vu-lan-bon/32796-mat-me.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Nai Trốn Học",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/34345-nai-tron-hoc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Người Yêu Muôn Thuở",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34299-nguoi-yeu-muon-thuo.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Năm giọt Mật",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34298-nam-giot-mat.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Nắm Hạt Trai",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34326-nam-hat-trai.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Quả Cam Oan Nghiệt",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34300-qua-cam-oan-nghiet.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Quỷ La Sát",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34327-quy-la-sat.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Quỷ Trong Sa Mạc",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/34346-quy-trong-sa-mac.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Sáng Tạo",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/34032-sang-tao.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Tìm Con Suối Mới",
+          "url": "https://daophatngaynay.com/vn/van-hoc/tho/34347-tim-con-suoi-moi.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Viết để mời gọi tỉnh thức",
+          "url": "https://daophatngaynay.com/vn/tai-lieu/diem-sach/35136-viet-de-moi-goi-tinh-thuc.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Vua Rắn Núi Phổ Đà",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34311-vua-ran-nui-pho-da.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Văn Phong và Kinh Phật",
+          "url": "https://daophatngaynay.com/vn/kinh-dien/35109-van-phong-va-kinh-phat.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Ân Oán",
+          "url": "https://daophatngaynay.com/vn/van-hoc/truyen/34310-an-oan.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Đạo Phật cuối thế kỷ 20",
+          "url": "https://daophatngaynay.com/vn/pg-cac-nganh/xa-hoi-hoc/phat-giao-thoi-dai/32903-dao-phat-cuoi-the-ky-20.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bút nở hoa đàm – Vũ Hoàng Chương",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/but-no-hoa-dam/",
+          "source": "langmai"
+        },
+        {
+          "title": "Chân dung",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/chan-dung/",
+          "source": "langmai"
+        },
+        {
+          "title": "Chương 03: Hạnh phúc chân thật",
+          "url": "https://langmai.org/tang-kinh-cac/vien-sach/tap-truyen/tha-mot-be-lau/chuong-03-hanh-phuc-chan-that",
+          "source": "langmai"
+        },
+        {
+          "title": "Giỗ tổ Hùng Vương",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/gio-to-hung-vuong/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hai quyến rũ lớn trong lịch sử tư tưởng Phật giáo",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/hai-quyen-ru-lon-trong-lich-su-tu-tuong-phat-giao/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hội họa",
+          "url": "https://langmai.org/dai-may-tim/hoi-hoa/",
+          "source": "langmai"
+        },
+        {
+          "title": "Lễ hội hoa đào",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/le-hoi-hoa-dao/",
+          "source": "langmai"
+        },
+        {
+          "title": "Phật giáo trong biến đổi xã hội ở Trung Quốc",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/phat-giao-trong-bien-doi-xa-hoi-o-trung-quoc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Thông điệp lửa – Tưởng niệm Nhất Chi Mai",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/thong-diep-lua/",
+          "source": "langmai"
+        },
+        {
+          "title": "Tinh thần cứu thế của thanh niên tăng",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/tinh-than-cuu-the-cua-thanh-nien-tang/",
+          "source": "langmai"
+        },
+        {
+          "title": "Trường ca Hòn vọng phu của nhạc sĩ Lê Thương",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/hon-vong-phu-ns-le-thuong/hoan-canh-sang-tac-hon-vong-phu",
+          "source": "langmai"
+        },
+        {
+          "title": "Trịnh Công Sơn với thông điệp của tình thương yêu",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/trinh-cong-son-voi-thong-diep-cua-tinh-thuong-yeu/",
+          "source": "langmai"
+        },
+        {
+          "title": "Trời Phương Ngoại",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/troi-phuong-ngoai/",
+          "source": "langmai"
+        },
+        {
+          "title": "Ông già Noel",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/ong-gia-noel/",
+          "source": "langmai"
+        },
+        {
+          "title": "Những ngày lễ Phật giáo bạn nên nhớ",
+          "url": "https://phatgiao.org.vn/nhung-ngay-le-phat-giao-ban-nen-nho-d104781.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Ra mắt sách lịch sử Phật giáo Trung Quốc",
+          "url": "https://phatgiao.org.vn/ra-mat-sach-lich-su-phat-giao-trung-quoc-d106186.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Sự phát triển của Thiền phái Trúc Lâm từ thời Hậu Lê đến nửa cuối thế kỷ XX",
+          "url": "https://phatgiao.org.vn/su-phat-trien-cua-thien-phai-truc-lam-tu-thoi-hau-le-den-nua-cuoi-the-ky-xx-d56221.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Văn hóa trà trong sinh hoạt thiền môn qua tác phẩm Sắc tu Bách Trượng thanh quy",
+          "url": "https://phatgiao.org.vn/van-hoa-tra-trong-sinh-hoat-thien-mon-qua-tac-pham-sac-tu-bach-truong-thanh-quy-d55400.html",
+          "source": "phatgiao"
+        }
+      ]
+    },
+    {
+      "label": "Đời sống",
+      "group": "Lịch sử – Văn hóa – Đời sống",
+      "description": "Ứng dụng lời Phật dạy vào gia đình, công việc, xã hội: hiếu hạnh, hôn nhân, nuôi dạy con, bảo vệ sự sống và môi trường.",
+      "docs": 28,
+      "chunks": 385,
+      "chars": 261136,
+      "by_source": {
+        "langmai": 12,
+        "phatgiao": 12,
+        "daophatngaynay": 4
+      },
+      "questions": [
+        {
+          "question": "Hai chữ \"hằng thuận\" trong lễ cưới ở chùa nghĩa là gì?",
+          "relevant": [
+            "Lễ Hằng thuận"
+          ],
+          "doc_title": "Lễ Hằng thuận: Khi tình yêu được soi sáng bởi trí tuệ và từ bi",
+          "rank": 1
+        },
+        {
+          "question": "Có nên giết gà, heo để cúng cầu an không?",
+          "relevant": [
+            "Cầu an cho mình bằng"
+          ],
+          "doc_title": "Nghịch lý: Cầu an cho mình bằng... mạng chúng sinh khác!",
+          "rank": 1
+        },
+        {
+          "question": "Con cái chưa ngoan, cầu Phật gia hộ có giúp được không?",
+          "relevant": [
+            "Con cái chưa ngoan"
+          ],
+          "doc_title": "Con cái chưa ngoan, cầu Phật gia hộ có giúp ích gì không?",
+          "rank": 1
+        },
+        {
+          "question": "Làm sao bớt trạo cử khi dùng điện thoại, mạng xã hội?",
+          "relevant": [
+            "Trạo cử trong đời sống số"
+          ],
+          "doc_title": "Trạo cử trong đời sống số",
+          "rank": 2
+        },
+        {
+          "question": "Giới không sát sinh liên quan gì đến bảo vệ môi trường?",
+          "relevant": [
+            "Tôn trọng sự sống"
+          ],
+          "doc_title": "Tôn trọng sự sống",
+          "rank": 1
+        },
+        {
+          "question": "Cha mẹ già cần gì nhất ở con cái?",
+          "relevant": [
+            "Vu lan nghĩ về tình mẫu tử"
+          ],
+          "doc_title": "Vu lan nghĩ về tình mẫu tử",
+          "rank": 1
+        },
+        {
+          "question": "Vì sao Đức Phật khuyên đệ tử chấm dứt tranh cãi?",
+          "relevant": [
+            "Lời khuyên đừng tranh cãi"
+          ],
+          "doc_title": "Lời khuyên đừng tranh cãi",
+          "rank": 1
+        },
+        {
+          "question": "Đức Phật dạy gì về việc đánh giá người qua vẻ bề ngoài?",
+          "relevant": [
+            "Khi vẻ ngoài đánh lừa"
+          ],
+          "doc_title": "Khi vẻ ngoài đánh lừa chúng ta",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Kẻ đi trộm mùi hương",
+          "url": "https://daophatngaynay.com/vn/cuoc-song/35061-ke-di-trom-mui-huong.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Lời khuyên đừng tranh cãi",
+          "url": "https://daophatngaynay.com/vn/cuoc-song/35097-loi-khuyen-dung-tranh-cai.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Thần Chú Để Hộ Thân",
+          "url": "https://daophatngaynay.com/vn/cuoc-song/35057-than-chu-de-ho-than.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Vu lan nghĩ về tình mẫu tử",
+          "url": "https://daophatngaynay.com/vn/tap-chi-dao-phat-ngay-nay/bai-viet-chon-loc/8710-vu-lan-nghi-ve-tinh-mau-tu.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Bí quyết của những doanh nhân hạnh phúc",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/bi-quyet-cua-nhung-doanh-nhan-hanh-phuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Hạt dưa đỏ",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/hat-dua-do/",
+          "source": "langmai"
+        },
+        {
+          "title": "Kẻ thù ta",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/ke-thu-ta/",
+          "source": "langmai"
+        },
+        {
+          "title": "Lá cũng là mẹ của cây",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/la-cung-la-me-cua-cay/",
+          "source": "langmai"
+        },
+        {
+          "title": "Lời chúc đầu năm của Sư Ông Làng Mai",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/loi-chuc-dau-nam-cua-su-ong-lang-mai/",
+          "source": "langmai"
+        },
+        {
+          "title": "Lời nguyện cầu hướng về Đất Mẹ",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/loi-nguyen-cau-huong-ve-dat-me/",
+          "source": "langmai"
+        },
+        {
+          "title": "Quyền lực tâm linh – tự do, an ninh và hạnh phúc",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/quyen-luc-tam-linh-tu-do-an-ninh-va-hanh-phuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Thiên nhiên và tuệ giác tương tức",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/thien-nhien-va-tue-giac-tuong-tuc/",
+          "source": "langmai"
+        },
+        {
+          "title": "Trả về cho non sông",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/tra-ve-cho-non-song/",
+          "source": "langmai"
+        },
+        {
+          "title": "Tôn trọng sự sống",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/ton-trong-su-song/",
+          "source": "langmai"
+        },
+        {
+          "title": "Đoạn đức, Ân đức và Trí đức – Quyền lực của nhà lãnh đạo",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/doan-duc-an-duc-va-tri-duc-2013-quyen-luc-cua-nha-lanh-dao/",
+          "source": "langmai"
+        },
+        {
+          "title": "Địa cầu vừa tỉnh thức, lòng đất bỗng đơm hoa",
+          "url": "https://langmai.org/tang-kinh-cac/bai-viet/dia-cau-vua-tinh-thuc-long-dat-bong-dom-hoa/",
+          "source": "langmai"
+        },
+        {
+          "title": "Biết chồng có quan hệ bất chính, là Phật tử, tôi nên làm gì?",
+          "url": "https://phatgiao.org.vn/biet-chong-co-quan-he-bat-chinh-la-phat-tu-toi-nen-lam-gi-d106184.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Chuyện một phụ nữ xinh đẹp",
+          "url": "https://phatgiao.org.vn/chuyen-mot-phu-nu-xinh-dep-d106202.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Chú rùa khổng lồ 192 tuổi, cung cấp những hiểu biết về lão hóa khỏe mạnh",
+          "url": "https://phatgiao.org.vn/chu-rua-khong-lo-192-tuoi-cung-cap-nhung-hieu-biet-ve-lao-hoa-khoe-manh-d105760.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Con cái chưa ngoan, cầu Phật gia hộ có giúp ích gì không?",
+          "url": "https://phatgiao.org.vn/con-cai-chua-ngoan-cau-phat-gia-ho-co-giup-ich-gi-khong-d105989.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Khi vẻ ngoài đánh lừa chúng ta",
+          "url": "https://phatgiao.org.vn/khi-ve-ngoai-danh-lua-chung-ta-d104886.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Làm thế nào khi trẻ bị cuồng loạn và có khuynh hướng tự sát?",
+          "url": "https://phatgiao.org.vn/lam-the-nao-khi-tre-bi-cuong-loan-va-co-khuynh-huong-tu-sat-d106007.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Lễ Hằng thuận: Khi tình yêu được soi sáng bởi trí tuệ và từ bi",
+          "url": "https://phatgiao.org.vn/le-hang-thuan-khi-tinh-yeu-duoc-soi-sang-boi-tri-tue-va-tu-bi-d106167.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Nghịch lý: Cầu an cho mình bằng... mạng chúng sinh khác!",
+          "url": "https://phatgiao.org.vn/nghich-ly-cau-an-cho-minh-bang-mang-chung-sinh-khac-d105024.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Niềm tin của một sinh viên và một buổi chiều ấm lòng ở chùa Phước Long",
+          "url": "https://phatgiao.org.vn/niem-tin-cua-mot-sinh-vien-va-mot-buoi-chieu-am-long-o-chua-phuoc-long-d101272.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Thần lực của lời di chúc",
+          "url": "https://phatgiao.org.vn/than-luc-cua-loi-di-chuc-d89326.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Trạo cử trong đời sống số",
+          "url": "https://phatgiao.org.vn/trao-cu-trong-doi-song-so-d104197.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "“Già tám mươi chưa chắc đã làm xong”",
+          "url": "https://phatgiao.org.vn/gia-tam-muoi-chua-chac-da-lam-xong-d52302.html",
+          "source": "phatgiao"
+        }
+      ]
+    },
+    {
+      "label": "Tin tức Phật sự",
+      "group": "Lịch sử – Văn hóa – Đời sống",
+      "description": "Tin hoạt động của Giáo hội Phật giáo Việt Nam, đại hội, sự kiện, thông báo, nhân vật.",
+      "docs": 10,
+      "chunks": 91,
+      "chars": 63876,
+      "by_source": {
+        "phatgiao": 7,
+        "daophatngaynay": 2,
+        "langmai": 1
+      },
+      "questions": [
+        {
+          "question": "Đại hội Phật giáo toàn quốc lần thứ X tổ chức ở đâu?",
+          "relevant": [
+            "Đại hội Phật giáo toàn quốc lần thứ X"
+          ],
+          "doc_title": "Đại hội Phật giáo toàn quốc lần thứ X có những hoạt động gì?",
+          "rank": 1
+        },
+        {
+          "question": "Giáo hội đề nghị tổ chức lễ Vu Lan như thế nào?",
+          "relevant": [
+            "lễ Vu Lan trang nghiêm"
+          ],
+          "doc_title": "Giáo hội đề nghị tổ chức lễ Vu Lan trang nghiêm, tiết kiệm",
+          "rank": 1
+        },
+        {
+          "question": "Hòa thượng Thích Thị Quả là ai?",
+          "relevant": [
+            "Thích Thị Quả"
+          ],
+          "doc_title": "Hòa thượng Thích Thị Quả viên tịch",
+          "rank": 1
+        },
+        {
+          "question": "Living Gems của Làng Mai là gì?",
+          "relevant": [
+            "Living Gems"
+          ],
+          "doc_title": "Living Gems – Kho tàng pháp thoại Sư Ông Làng Mai",
+          "rank": 1
+        },
+        {
+          "question": "Tượng Phật của Tuấn Andrew Nguyễn ở New York tưởng nhớ điều gì?",
+          "relevant": [
+            "Tượng Đức Phật cao gần 8 mét"
+          ],
+          "doc_title": "Tượng Đức Phật cao gần 8 mét của Tuấn Nguyễn ra mắt giữa New York.",
+          "rank": 1
+        },
+        {
+          "question": "Các nữ tu Công giáo đến Pháp viện Minh Đăng Quang để làm gì?",
+          "relevant": [
+            "Gần 100 nữ tu"
+          ],
+          "doc_title": "Gần 100 nữ tu Học viện Thần học Liên dòng Mến Thánh Giá trải nghiệm thiền Phật giáo",
+          "rank": 1
+        },
+        {
+          "question": "Phật tử nên làm gì khi gặp tin sai lệch về Phật giáo trên mạng?",
+          "relevant": [
+            "Phật tử Sơn Nam"
+          ],
+          "doc_title": "Phật tử Sơn Nam: Bảo vệ chính pháp là bảo vệ sự thật",
+          "rank": 1
+        },
+        {
+          "question": "Ai là Chủ tịch Hội đồng Trị sự Giáo hội Phật giáo Việt Nam?",
+          "relevant": [
+            "Trung ương Giáo hội họp triển khai",
+            "lễ Vu Lan trang nghiêm"
+          ],
+          "doc_title": "Trung ương Giáo hội họp triển khai công tác tổ chức Đại hội Phật giáo Toàn quốc",
+          "rank": 1
+        }
+      ],
+      "documents": [
+        {
+          "title": "Chiêu sinh khóa Phạn ngữ sơ cấp trực tuyến tháng 10, 2022",
+          "url": "https://daophatngaynay.com/vn/tin-tuc/thong-bao/32797-chieu-sinh-khoa-phan-ngu-so-cap-truc-tuyen-thang-10-2022.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Tượng Đức Phật cao gần 8 mét của Tuấn Nguyễn ra mắt giữa New York.",
+          "url": "https://daophatngaynay.com/vn/tin-tuc/quoc-te/34713-tuong-duc-phat-cao-gan-8-met-cua-tuan-nguyen-ra-mat-giua-new-york.html",
+          "source": "daophatngaynay"
+        },
+        {
+          "title": "Living Gems – Kho tàng pháp thoại Sư Ông Làng Mai",
+          "url": "https://langmai.org/tang-kinh-cac/living-gems-kho-tang-phap-thoai-su-ong-lang-mai/",
+          "source": "langmai"
+        },
+        {
+          "title": "Giáo hội cần xây dựng cơ chế kỷ luật Tăng Ni phạm giới, phạm luật minh bạch",
+          "url": "https://phatgiao.org.vn/giao-hoi-can-xay-dung-co-che-ky-luat-tang-ni-pham-gioi-pham-luat-minh-bach-d106252.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Giáo hội đề nghị tổ chức lễ Vu Lan trang nghiêm, tiết kiệm",
+          "url": "https://phatgiao.org.vn/giao-hoi-de-nghi-to-chuc-le-vu-lan-trang-nghiem-tiet-kiem-d103834.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Gần 100 nữ tu Học viện Thần học Liên dòng Mến Thánh Giá trải nghiệm thiền Phật giáo",
+          "url": "https://phatgiao.org.vn/gan-100-nu-tu-hoc-vien-than-hoc-lien-dong-men-thanh-gia-trai-nghiem-thien-phat-giao-d106178.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Hòa thượng Thích Thị Quả viên tịch",
+          "url": "https://phatgiao.org.vn/hoa-thuong-thich-thi-qua-vien-tich-d106098.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Phật tử Sơn Nam: Bảo vệ chính pháp là bảo vệ sự thật",
+          "url": "https://phatgiao.org.vn/phat-tu-son-nam-bao-ve-chinh-phap-la-bao-ve-su-that-d106154.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Trung ương Giáo hội họp triển khai công tác tổ chức Đại hội Phật giáo Toàn quốc",
+          "url": "https://phatgiao.org.vn/trung-uong-giao-hoi-hop-trien-khai-cong-tac-to-chuc-dai-hoi-phat-giao-toan-quoc-d99592.html",
+          "source": "phatgiao"
+        },
+        {
+          "title": "Đại hội Phật giáo toàn quốc lần thứ X có những hoạt động gì?",
+          "url": "https://phatgiao.org.vn/dai-hoi-phat-giao-toan-quoc-lan-thu-x-co-nhung-hoat-dong-gi-d105945.html",
+          "source": "phatgiao"
+        }
+      ]
+    }
+  ],
+  "eval": {
+    "method": "Hybrid (RRF)",
+    "num_questions": 88,
+    "overall": {
+      "BM25": {
+        "hit@1": 0.67,
+        "hit@3": 0.864,
+        "hit@5": 0.909,
+        "mrr@10": 0.773,
+        "ms": 54.1
+      },
+      "Dense": {
+        "hit@1": 0.841,
+        "hit@3": 0.943,
+        "hit@5": 0.955,
+        "mrr@10": 0.892,
+        "ms": 1.1
+      },
+      "Hybrid (RRF)": {
+        "hit@1": 0.852,
+        "hit@3": 0.932,
+        "hit@5": 0.955,
+        "mrr@10": 0.892,
+        "ms": 56.0
+      }
+    },
+    "by_topic": {
+      "Kinh Nguyên thủy": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Kinh Đại thừa": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Luật tạng": {
+        "n": 8,
+        "hit@1": 0.625,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.708
+      },
+      "Luận tạng": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 0.875,
+        "hit@5": 1.0,
+        "mrr@10": 0.906
+      },
+      "Giáo lý căn bản": {
+        "n": 8,
+        "hit@1": 0.5,
+        "hit@3": 0.625,
+        "hit@5": 0.75,
+        "mrr@10": 0.612
+      },
+      "Thiền và tu tập": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.917
+      },
+      "Tụng niệm và nghi lễ": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Đức Phật và chư Tổ": {
+        "n": 8,
+        "hit@1": 0.75,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.792
+      },
+      "Lịch sử và văn hóa": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Đời sống": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Tin tức Phật sự": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      }
+    }
+  }
+}

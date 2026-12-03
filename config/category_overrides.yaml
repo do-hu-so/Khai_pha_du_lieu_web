@@ -1,0 +1,171 @@
+# =============================================================================
+# HIỆU CHỈNH CHỦ ĐỀ THỦ CÔNG
+# -----------------------------------------------------------------------------
+# Sau khi chạy luật trong categories.yaml, toàn bộ kho được rà soát bằng tay. Các văn bản dưới đây
+# được gán lại chủ đề vì: (a) nguồn không có chuyên mục con (bài viết Làng Mai), hoặc (b) chuyên mục
+# gốc chung chung/lẫn lộn khiến luật xếp chưa đúng. Khóa = URL; `title` chỉ để dễ đọc.
+# =============================================================================
+
+overrides:
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/bi-quyet-cua-nhung-doanh-nhan-hanh-phuc/
+    title: "Bí quyết của những doanh nhân hạnh phúc"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/but-no-hoa-dam/
+    title: "Bút nở hoa đàm – Vũ Hoàng Chương"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/but-va-chua-song-mai/
+    title: "Bụt và Chúa sống mãi"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/chan-dung/
+    title: "Chân dung"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/chung-ta-co-phai-la-tri-ky-cua-but-khong/
+    title: "Chúng ta có phải là tri kỷ của Bụt không?"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/vien-sach/tap-truyen/tha-mot-be-lau/chuong-03-hanh-phuc-chan-that
+    title: "Chương 03: Hạnh phúc chân thật"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/con-duong-thanh-thien/
+    title: "Con đường thánh thiện"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/co-hoi-lon-cho-tat-ca-chung-ta/
+    title: "Cơ Hội Lớn Cho Tất Cả Chúng Ta"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/cat-dut-con-duong-ngon-ngu/
+    title: "Cắt đứt con đường ngôn ngữ"
+    label: Thiền và tu tập
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/gio-to-hung-vuong/
+    title: "Giỗ tổ Hùng Vương"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/hanh-nguyen/
+    title: "Hạnh nguyện"
+    label: Thiền và tu tập
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/hanh-phuc-moi-ngay/
+    title: "Hạnh phúc mỗi ngày"
+    label: Thiền và tu tập
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/hat-dua-do/
+    title: "Hạt dưa đỏ"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/ke-thu-ta/
+    title: "Kẻ thù ta"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/living-gems-kho-tang-phap-thoai-su-ong-lang-mai/
+    title: "Living Gems – Kho tàng pháp thoại Sư Ông Làng Mai"
+    label: Tin tức Phật sự
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/la-cung-la-me-cua-cay/
+    title: "Lá cũng là mẹ của cây"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/loi-chuc-dau-nam-cua-su-ong-lang-mai/
+    title: "Lời chúc đầu năm của Sư Ông Làng Mai"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/loi-nguyen-cau-huong-ve-dat-me/
+    title: "Lời nguyện cầu hướng về Đất Mẹ"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/nha-khoa-hoc-nam-tay-dao-hoc/
+    title: "Nhà khoa học nắm tay nhà đạo học"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/phep-la-la-di-tren-mat-dat/
+    title: "Phép lạ là đi trên mặt đất"
+    label: Thiền và tu tập
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/phat-giao-trong-bien-doi-xa-hoi-o-trung-quoc/
+    title: "Phật giáo trong biến đổi xã hội ở Trung Quốc"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/quyen-luc-tam-linh-tu-do-an-ninh-va-hanh-phuc/
+    title: "Quyền lực tâm linh – tự do, an ninh và hạnh phúc"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/quan-chieu-ve-tuong-quan-se-dan-toi-cai-thay-vo-nga/
+    title: "Quán chiếu về tương quan sẽ dẫn tới cái thấy vô ngã"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/su-co-thanh-quy-chan-that/
+    title: "Sư cố Thanh Quý Chân Thật"
+    label: Đức Phật và chư Tổ
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/ta-tu-dau-toi-ta-di-ve-dau-2/
+    title: "Ta từ đâu tới? Ta đi về đâu?"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/thien-nhien-va-tue-giac-tuong-tuc/
+    title: "Thiên nhiên và tuệ giác tương tức"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/thong-diep-lua/
+    title: "Thông điệp lửa – Tưởng niệm Nhất Chi Mai"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/tinh-than-cuu-the-cua-thanh-nien-tang/
+    title: "Tinh thần cứu thế của thanh niên tăng"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/trang-sao-la-tam-thuc-ta-la-trang-sao/
+    title: "Trăng sao là tâm thức – ta là trăng sao"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/hon-vong-phu-ns-le-thuong/hoan-canh-sang-tac-hon-vong-phu
+    title: "Trường ca Hòn vọng phu của nhạc sĩ Lê Thương"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/tra-ve-cho-non-song/
+    title: "Trả về cho non sông"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/trinh-cong-son-voi-thong-diep-cua-tinh-thuong-yeu/
+    title: "Trịnh Công Sơn với thông điệp của tình thương yêu"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/troi-phuong-ngoai/
+    title: "Trời Phương Ngoại"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/ton-trong-su-song/
+    title: "Tôn trọng sự sống"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/ong-gia-noel/
+    title: "Ông già Noel"
+    label: Lịch sử và văn hóa
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/doan-duc-an-duc-va-tri-duc-2013-quyen-luc-cua-nha-lanh-dao/
+    title: "Đoạn đức, Ân đức và Trí đức – Quyền lực của nhà lãnh đạo"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/de-co-hanh-phuc/
+    title: "Để có hạnh phúc"
+    label: Thiền và tu tập
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/dia-cau-vua-tinh-thuc-long-dat-bong-dom-hoa/
+    title: "Địa cầu vừa tỉnh thức, lòng đất bỗng đơm hoa"
+    label: Đời sống
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/doi-tuong-cau-nguyen/
+    title: "Đối tượng cầu nguyện"
+    label: Giáo lý căn bản
+  - url: https://langmai.org/tang-kinh-cac/bai-viet/dung-bo-goc-re/
+    title: "Đừng bỏ gốc rễ"
+    label: Giáo lý căn bản
+  - url: https://phatgiao.org.vn/su-mau-nhiem-cua-cau-niem-nam-mo-quan-the-am-bo-tat-giua-cuoc-song-doi-thuong-d106149.html
+    title: "Sự mầu nhiệm của câu niệm “Nam mô Quan Thế Âm Bồ tát” giữa cuộc sống đời thường"
+    label: Tụng niệm và nghi lễ
+  - url: https://daophatngaynay.com/vn/tap-chi-dao-phat-ngay-nay/bai-viet-chon-loc/9026-chua-lang-chua-thi.html
+    title: "Chùa làng chùa thị"
+    label: Lịch sử và văn hóa
+  - url: https://phatgiao.org.vn/chia-se-cua-nu-tien-si-van-hoc-sau-mot-tuan-tu-tap-tai-lang-mai-d88581.html
+    title: "Chia sẻ của nữ tiến sĩ Văn học sau một tuần tu tập tại Làng Mai"
+    label: Thiền và tu tập
+  - url: https://daophatngaynay.com/vn/kinh-dien/35109-van-phong-va-kinh-phat.html
+    title: "Văn Phong và Kinh Phật"
+    label: Lịch sử và văn hóa
+  - url: https://phatgiao.org.vn/kinh-phat-gom-nhung-kinh-chu-nao-d45287.html
+    title: "Kinh Phật gồm những kinh, chú nào?"
+    label: Tụng niệm và nghi lễ
+  - url: https://phatgiao.org.vn/tai-sao-kinh-dien-phat-giao-nguyen-thuy-va-kinh-dien-dai-thua-khac-nhau-d105075.html
+    title: "Tại sao kinh điển Phật giáo Nguyên thủy và kinh điển Đại thừa khác nhau?"
+    label: Giáo lý căn bản
+  - url: https://phatgiao.org.vn/phat-day-muoi-an-duc-cha-me-d54936.html
+    title: "Phật dạy mười ân đức cha mẹ"
+    label: Kinh Đại thừa
+  - url: https://phatgiao.org.vn/kinh-phat-la-bau-vat-d47445.html
+    title: "Kinh Phật là báu vật"
+    label: Giáo lý căn bản
+  - url: https://phatgiao.org.vn/chuyen-mot-phu-nu-xinh-dep-d106202.html
+    title: "Chuyện một phụ nữ xinh đẹp"
+    label: Đời sống
+  - url: https://phatgiao.org.vn/chu-rua-khong-lo-192-tuoi-cung-cap-nhung-hieu-biet-ve-lao-hoa-khoe-manh-d105760.html
+    title: "Chú rùa khổng lồ 192 tuổi, cung cấp những hiểu biết về lão hóa khỏe mạnh"
+    label: Đời sống
+  - url: https://phatgiao.org.vn/khi-ve-ngoai-danh-lua-chung-ta-d104886.html
+    title: "Khi vẻ ngoài đánh lừa chúng ta"
+    label: Đời sống
+  - url: https://phatgiao.org.vn/lam-the-nao-khi-tre-bi-cuong-loan-va-co-khuynh-huong-tu-sat-d106007.html
+    title: "Làm thế nào khi trẻ bị cuồng loạn và có khuynh hướng tự sát?"
+    label: Đời sống
+  - url: https://phatgiao.org.vn/le-hang-thuan-khi-tinh-yeu-duoc-soi-sang-boi-tri-tue-va-tu-bi-d106167.html
+    title: "Lễ Hằng thuận: Khi tình yêu được soi sáng bởi trí tuệ và từ bi"
+    label: Đời sống
+  - url: https://phatgiao.org.vn/nhung-ngay-le-phat-giao-ban-nen-nho-d104781.html
+    title: "Những ngày lễ Phật giáo bạn nên nhớ"
+    label: Lịch sử và văn hóa

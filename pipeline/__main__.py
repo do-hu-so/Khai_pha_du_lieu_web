@@ -6,8 +6,9 @@
     python -m pipeline chunk
     python -m pipeline embed
     python -m pipeline search "câu hỏi" [--mode hybrid|dense|bm25] [-k 5]
-    python -m pipeline evaluate     # đánh giá truy hồi trên data/eval/retrieval_questions.jsonl
-    python -m pipeline all          # crawl -> preprocess -> mine -> chunk -> embed
+    python -m pipeline evaluate     # đánh giá truy hồi trên bộ câu hỏi theo chủ đề (data/eval/questions_by_topic.jsonl)
+    python -m pipeline overview     # tổng quan kho + bộ câu hỏi -> reports/CORPUS.md, web/data/overview.json
+    python -m pipeline all          # crawl -> preprocess -> mine -> chunk -> embed -> evaluate (+ overview)
 """
 from __future__ import annotations
 
@@ -43,8 +44,9 @@ def main(argv: list[str] | None = None) -> None:
     s.add_argument("query")
     s.add_argument("--mode", default="hybrid", choices=["hybrid", "dense", "bm25"])
     s.add_argument("-k", type=int, default=5)
-    sub.add_parser("evaluate", help="đánh giá truy hồi BM25 / Dense / Hybrid (Hit@k, MRR)")
-    sub.add_parser("all", help="chạy toàn bộ các bước 1-5")
+    sub.add_parser("evaluate", help="đánh giá truy hồi BM25 / Dense / Hybrid (Hit@k, MRR), chung và theo chủ đề")
+    sub.add_parser("overview", help="tổng quan kho + bộ câu hỏi theo chủ đề -> reports/CORPUS.md, web/data/overview.json")
+    sub.add_parser("all", help="chạy toàn bộ các bước 1-5 + đánh giá")
     args = p.parse_args(argv)
 
     if args.cmd in ("crawl", "all"):
@@ -68,9 +70,12 @@ def main(argv: list[str] | None = None) -> None:
     if args.cmd == "search":
         from .retrieval import search
         search.run(args.query, args.mode, args.k)
-    if args.cmd == "evaluate":
+    if args.cmd in ("evaluate", "all"):
         from .retrieval import evaluate
-        evaluate.run()
+        evaluate.run()          # tự cập nhật overview sau khi đánh giá
+    if args.cmd == "overview":
+        from .overview import run as overview
+        overview()
 
 
 if __name__ == "__main__":

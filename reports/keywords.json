@@ -1,615 +1,877 @@
 {
   "by_category": {
-    "Khác": [
+    "Giáo lý căn bản": [
       [
-        "living",
-        0.1048
+        "phật giáo",
+        0.0437
       ],
       [
-        "pháp thoại",
-        0.0901
-      ],
-      [
-        "kiều",
-        0.0892
-      ],
-      [
-        "sư ông",
-        0.085
-      ],
-      [
-        "lưu trữ",
-        0.0716
-      ],
-      [
-        "thực tập",
-        0.0702
-      ],
-      [
-        "kho tàng",
-        0.0678
-      ],
-      [
-        "ngôn ngữ",
-        0.0676
-      ],
-      [
-        "sưu tập",
-        0.0645
-      ],
-      [
-        "thúy kiều",
-        0.0632
-      ],
-      [
-        "sống động",
-        0.062
-      ],
-      [
-        "yểm trợ",
-        0.0594
-      ],
-      [
-        "thương",
-        0.0582
-      ],
-      [
-        "phụ đề",
-        0.0576
-      ],
-      [
-        "ghen",
-        0.0562
-      ],
-      [
-        "tình thương",
-        0.0557
-      ],
-      [
-        "kho",
-        0.0556
-      ],
-      [
-        "chiều",
-        0.0537
-      ],
-      [
-        "phát hành",
-        0.0526
-      ],
-      [
-        "việt ngữ",
-        0.0526
-      ]
-    ],
-    "Kinh điển": [
-      [
-        "kinh",
-        0.0282
-      ],
-      [
-        "phật",
-        0.0239
-      ],
-      [
-        "đức phật",
-        0.0204
-      ],
-      [
-        "ngài",
-        0.0199
-      ],
-      [
-        "bậc",
-        0.0189
-      ],
-      [
-        "thành",
-        0.0189
-      ],
-      [
-        "bồ tát",
-        0.0187
-      ],
-      [
-        "loại",
-        0.0186
-      ],
-      [
-        "dịch",
-        0.0185
-      ],
-      [
-        "kia",
-        0.0184
-      ],
-      [
-        "hỏi",
-        0.018
-      ],
-      [
-        "bụt",
-        0.0176
-      ],
-      [
-        "xin",
-        0.0172
-      ],
-      [
-        "sanh",
-        0.0172
-      ],
-      [
-        "thức ăn",
-        0.0172
-      ],
-      [
-        "thầy",
-        0.0172
+        "tài liệu",
+        0.0369
       ],
       [
         "tâm",
-        0.017
+        0.0309
       ],
       [
-        "đời",
-        0.0165
+        "tứ",
+        0.0301
       ],
       [
-        "lớn",
-        0.0164
+        "hiểu",
+        0.0294
       ],
       [
-        "đường",
-        0.0163
+        "trạo cử",
+        0.029
+      ],
+      [
+        "truyền thống",
+        0.0284
+      ],
+      [
+        "giáo lý",
+        0.0277
+      ],
+      [
+        "cách",
+        0.0271
+      ],
+      [
+        "tu tập",
+        0.0267
+      ],
+      [
+        "giúp",
+        0.0261
+      ],
+      [
+        "thuật ngữ",
+        0.0259
+      ],
+      [
+        "con người",
+        0.0258
+      ],
+      [
+        "phật",
+        0.0257
+      ],
+      [
+        "kinh",
+        0.0254
+      ],
+      [
+        "khả năng",
+        0.0253
+      ],
+      [
+        "tầm",
+        0.025
+      ],
+      [
+        "sử dụng",
+        0.0248
+      ],
+      [
+        "kiến thức",
+        0.0242
+      ],
+      [
+        "đức phật",
+        0.0237
+      ]
+    ],
+    "Kinh Nguyên thủy": [
+      [
+        "kinh",
+        0.0392
+      ],
+      [
+        "đức phật",
+        0.0284
+      ],
+      [
+        "dịch",
+        0.0238
+      ],
+      [
+        "sợ hãi",
+        0.0235
+      ],
+      [
+        "nuôi dưỡng",
+        0.0235
+      ],
+      [
+        "thức ăn",
+        0.0234
+      ],
+      [
+        "loại",
+        0.023
+      ],
+      [
+        "khất sĩ",
+        0.0228
+      ],
+      [
+        "phổ môn",
+        0.0212
+      ],
+      [
+        "kinh bốn",
+        0.0209
+      ],
+      [
+        "video",
+        0.0202
+      ],
+      [
+        "hấp hối",
+        0.0201
+      ],
+      [
+        "kinh độ người",
+        0.0201
+      ],
+      [
+        "thầy",
+        0.02
+      ],
+      [
+        "tên",
+        0.0198
+      ],
+      [
+        "khiếp",
+        0.0198
+      ],
+      [
+        "kể",
+        0.019
+      ],
+      [
+        "bỏ",
+        0.019
+      ],
+      [
+        "hãy",
+        0.019
+      ],
+      [
+        "cuộc",
+        0.019
+      ]
+    ],
+    "Kinh Đại thừa": [
+      [
+        "bồ tát",
+        0.0512
+      ],
+      [
+        "kinh",
+        0.0367
+      ],
+      [
+        "chúng sanh",
+        0.0364
+      ],
+      [
+        "phật",
+        0.0326
+      ],
+      [
+        "vô lượng",
+        0.0305
+      ],
+      [
+        "thế giới",
+        0.0301
+      ],
+      [
+        "chư phật",
+        0.029
+      ],
+      [
+        "như lai",
+        0.0282
+      ],
+      [
+        "cõi",
+        0.0277
+      ],
+      [
+        "tướng",
+        0.0275
+      ],
+      [
+        "thanh tịnh",
+        0.0262
+      ],
+      [
+        "hoa",
+        0.0258
+      ],
+      [
+        "thân",
+        0.0255
+      ],
+      [
+        "công đức",
+        0.0248
+      ],
+      [
+        "tên",
+        0.0248
+      ],
+      [
+        "tâm",
+        0.0232
+      ],
+      [
+        "nước",
+        0.0229
+      ],
+      [
+        "sanh",
+        0.0227
+      ],
+      [
+        "khắp",
+        0.0223
+      ],
+      [
+        "liên hoa",
+        0.0219
+      ]
+    ],
+    "Luận tạng": [
+      [
+        "ngài",
+        0.0407
+      ],
+      [
+        "tướng",
+        0.0389
+      ],
+      [
+        "luận",
+        0.0351
+      ],
+      [
+        "đáp",
+        0.0348
+      ],
+      [
+        "chúng sanh",
+        0.0331
+      ],
+      [
+        "phật",
+        0.033
+      ],
+      [
+        "kệ",
+        0.0297
+      ],
+      [
+        "phá",
+        0.0292
+      ],
+      [
+        "phân biệt",
+        0.029
+      ],
+      [
+        "vô",
+        0.0289
+      ],
+      [
+        "hỏi",
+        0.0288
+      ],
+      [
+        "thức",
+        0.0287
+      ],
+      [
+        "sắc",
+        0.0287
+      ],
+      [
+        "sanh",
+        0.0287
+      ],
+      [
+        "thành",
+        0.0285
+      ],
+      [
+        "tánh",
+        0.0281
+      ],
+      [
+        "nhân duyên",
+        0.028
+      ],
+      [
+        "quán",
+        0.0278
+      ],
+      [
+        "duy thức",
+        0.0269
+      ],
+      [
+        "diệt",
+        0.0268
+      ]
+    ],
+    "Luật tạng": [
+      [
+        "phạm tội",
+        0.0867
+      ],
+      [
+        "tỳ khưu",
+        0.0603
+      ],
+      [
+        "ngươi",
+        0.0445
+      ],
+      [
+        "bèn",
+        0.0427
+      ],
+      [
+        "tội",
+        0.0404
+      ],
+      [
+        "bấy giờ",
+        0.0398
+      ],
+      [
+        "tăng",
+        0.0385
+      ],
+      [
+        "sự việc",
+        0.0383
+      ],
+      [
+        "pãcittiya",
+        0.0377
+      ],
+      [
+        "bảo",
+        0.0371
+      ],
+      [
+        "chế giới",
+        0.0347
+      ],
+      [
+        "phật",
+        0.0333
+      ],
+      [
+        "đem",
+        0.0333
+      ],
+      [
+        "bạch thế tôn",
+        0.0328
+      ],
+      [
+        "thầy",
+        0.0323
+      ],
+      [
+        "liền",
+        0.0322
+      ],
+      [
+        "thành",
+        0.0319
+      ],
+      [
+        "điều học",
+        0.0317
+      ],
+      [
+        "chỗ",
+        0.0316
+      ],
+      [
+        "bậc",
+        0.0309
       ]
     ],
     "Lịch sử và văn hóa": [
       [
-        "chợt",
-        0.0339
-      ],
-      [
-        "bản văn xuôi",
-        0.0301
-      ],
-      [
-        "phỏng",
-        0.0295
-      ],
-      [
-        "sáng tạo",
-        0.0293
-      ],
-      [
         "đầu",
-        0.0292
-      ],
-      [
-        "ngô tằng giao",
-        0.0286
-      ],
-      [
-        "chi",
-        0.028
-      ],
-      [
-        "thi hóa",
-        0.0279
-      ],
-      [
-        "đường",
-        0.0271
-      ],
-      [
-        "thay",
-        0.027
-      ],
-      [
-        "tâm minh",
-        0.027
-      ],
-      [
-        "vội",
-        0.0256
-      ],
-      [
-        "nhanh",
-        0.0254
-      ],
-      [
-        "đoàn",
         0.0237
       ],
       [
-        "bề",
-        0.023
-      ],
-      [
         "phật giáo",
-        0.0227
-      ],
-      [
-        "trăng",
-        0.0226
-      ],
-      [
-        "vô",
-        0.0226
-      ],
-      [
-        "vàng",
-        0.0225
-      ],
-      [
-        "truyện cổ",
-        0.0224
-      ]
-    ],
-    "Phật học và triết học": [
-      [
-        "phật giáo",
-        0.0322
-      ],
-      [
-        "tứ",
-        0.0269
-      ],
-      [
-        "giúp",
-        0.0264
-      ],
-      [
-        "tâm",
-        0.0262
-      ],
-      [
-        "tài liệu",
-        0.0258
-      ],
-      [
-        "con người",
-        0.0242
-      ],
-      [
-        "tầm",
         0.0235
       ],
       [
-        "cách",
-        0.0233
+        "chùa",
+        0.0227
       ],
       [
-        "khả năng",
-        0.0231
-      ],
-      [
-        "hiểu",
-        0.0223
-      ],
-      [
-        "phật",
-        0.0223
-      ],
-      [
-        "thuật ngữ",
+        "đường",
         0.0222
       ],
       [
         "việt nam",
-        0.0216
+        0.0208
       ],
       [
-        "học",
-        0.0212
+        "thôi",
+        0.0206
       ],
       [
-        "sử dụng",
-        0.0211
+        "thơ",
+        0.0197
       ],
       [
         "thầy",
-        0.021
+        0.0196
       ],
       [
-        "tu tập",
-        0.0207
+        "nước",
+        0.0196
       ],
       [
-        "kinh",
-        0.0207
+        "sáng tạo",
+        0.0193
       ],
       [
-        "kiến thức",
-        0.0205
+        "chợt",
+        0.019
       ],
       [
-        "thiền",
-        0.0205
+        "mất",
+        0.0189
+      ],
+      [
+        "mẹ",
+        0.0188
+      ],
+      [
+        "nhà",
+        0.0188
+      ],
+      [
+        "viết",
+        0.0187
+      ],
+      [
+        "nhìn",
+        0.0186
+      ],
+      [
+        "đầy",
+        0.0186
+      ],
+      [
+        "miền",
+        0.0184
+      ],
+      [
+        "sư",
+        0.0183
+      ],
+      [
+        "đêm",
+        0.0182
       ]
     ],
     "Thiền và tu tập": [
       [
-        "thiền",
-        0.0399
+        "thở",
+        0.0427
       ],
       [
-        "nhận biết",
+        "thiền",
+        0.037
+      ],
+      [
+        "hơi",
         0.0344
       ],
       [
-        "cơ thể",
+        "chánh niệm",
         0.0324
       ],
       [
-        "cuộc sống",
-        0.0301
+        "thực tập",
+        0.0322
       ],
       [
-        "hãy",
-        0.0292
+        "quán",
+        0.0317
       ],
       [
-        "khả năng",
-        0.0291
-      ],
-      [
-        "phật giáo",
-        0.0289
-      ],
-      [
-        "nỗi",
-        0.0285
-      ],
-      [
-        "thở",
-        0.0277
-      ],
-      [
-        "chánh niệm",
-        0.0273
-      ],
-      [
-        "trở thành",
-        0.0272
-      ],
-      [
-        "mọi",
-        0.0272
-      ],
-      [
-        "giúp",
-        0.026
-      ],
-      [
-        "lòng",
-        0.0253
-      ],
-      [
-        "tinh thần",
-        0.0249
-      ],
-      [
-        "tài liệu",
-        0.0243
-      ],
-      [
-        "phật pháp",
-        0.0233
+        "ý thức",
+        0.0293
       ],
       [
         "tâm",
-        0.0233
+        0.0287
       ],
       [
-        "thực tập",
+        "phương pháp",
+        0.0278
+      ],
+      [
+        "khả năng",
+        0.0265
+      ],
+      [
+        "bước",
+        0.0263
+      ],
+      [
+        "ngồi thiền",
+        0.0262
+      ],
+      [
+        "hãy",
+        0.0261
+      ],
+      [
+        "mọi",
+        0.0258
+      ],
+      [
+        "xã hội",
+        0.0257
+      ],
+      [
+        "ghi",
+        0.0252
+      ],
+      [
+        "đừng",
+        0.0241
+      ],
+      [
+        "hành giả",
         0.0232
       ],
       [
-        "tìm",
-        0.0229
+        "thầy",
+        0.0232
+      ],
+      [
+        "giúp",
+        0.023
       ]
     ],
-    "Tin tức Giáo hội": [
+    "Tin tức Phật sự": [
       [
         "giáo hội",
-        0.1046
+        0.0809
       ],
       [
         "đại biểu",
-        0.0915
+        0.0735
       ],
       [
         "hội đồng trị sự",
-        0.088
+        0.0637
       ],
       [
         "trung ương",
-        0.0794
-      ],
-      [
-        "tổ chức",
-        0.0736
-      ],
-      [
-        "đại hội",
-        0.0709
-      ],
-      [
-        "toàn quốc",
-        0.0661
-      ],
-      [
-        "chương trình",
-        0.0648
-      ],
-      [
-        "chùa",
-        0.0646
+        0.0574
       ],
       [
         "phật giáo",
-        0.0634
-      ],
-      [
-        "công tác",
-        0.0625
+        0.0547
       ],
       [
         "việt nam",
-        0.0617
+        0.0533
       ],
       [
-        "ban",
-        0.0603
+        "đại hội",
+        0.0515
+      ],
+      [
+        "toàn quốc",
+        0.0497
+      ],
+      [
+        "tổ chức",
+        0.0489
+      ],
+      [
+        "chùa",
+        0.0487
+      ],
+      [
+        "công tác",
+        0.0486
       ],
       [
         "đề nghị",
-        0.06
+        0.0482
+      ],
+      [
+        "phúc trí",
+        0.0478
+      ],
+      [
+        "chương trình",
+        0.0475
       ],
       [
         "ban trị sự",
-        0.0586
+        0.0464
+      ],
+      [
+        "học viện",
+        0.0462
       ],
       [
         "hoằng pháp",
-        0.0583
+        0.0454
       ],
       [
-        "đại lễ",
-        0.0559
+        "ban",
+        0.0452
       ],
       [
-        "kỷ niệm",
-        0.0543
+        "bảo tồn",
+        0.0426
       ],
       [
-        "dân tộc",
-        0.0524
+        "ủy viên",
+        0.041
+      ]
+    ],
+    "Tụng niệm và nghi lễ": [
+      [
+        "nguyện",
+        0.051
       ],
       [
-        "chào mừng",
-        0.0516
+        "xin",
+        0.0488
+      ],
+      [
+        "bụt",
+        0.0484
+      ],
+      [
+        "nguyền",
+        0.0478
+      ],
+      [
+        "tam bảo",
+        0.0312
+      ],
+      [
+        "chiếu",
+        0.03
+      ],
+      [
+        "lạy",
+        0.0299
+      ],
+      [
+        "bi",
+        0.0297
+      ],
+      [
+        "mọi",
+        0.0281
+      ],
+      [
+        "lòng",
+        0.0279
+      ],
+      [
+        "tịnh độ",
+        0.0275
+      ],
+      [
+        "nam mô",
+        0.0268
+      ],
+      [
+        "an lành",
+        0.0267
+      ],
+      [
+        "loài",
+        0.0265
+      ],
+      [
+        "hạt giống",
+        0.0265
+      ],
+      [
+        "cc",
+        0.0258
+      ],
+      [
+        "hướng",
+        0.0257
+      ],
+      [
+        "nhìn",
+        0.0252
+      ],
+      [
+        "hóa",
+        0.0243
+      ],
+      [
+        "khổ",
+        0.024
       ]
     ],
     "Đời sống": [
       [
-        "viết",
-        0.0464
+        "giúp",
+        0.0346
       ],
       [
-        "giữ",
-        0.0367
-      ],
-      [
-        "chùa",
-        0.0343
-      ],
-      [
-        "đức phật",
-        0.0338
+        "cách",
+        0.0292
       ],
       [
         "nhìn",
-        0.0335
+        0.0292
       ],
       [
-        "chuyện",
-        0.0327
+        "hạnh phúc",
+        0.0278
       ],
       [
-        "chúng sinh",
-        0.0326
+        "gia đình",
+        0.0273
       ],
       [
         "lòng",
-        0.0311
+        0.0272
       ],
       [
-        "kể",
-        0.0305
+        "cuộc sống",
+        0.0266
       ],
       [
-        "bản",
-        0.0303
+        "chuyện",
+        0.0264
       ],
       [
-        "phật",
-        0.0301
+        "khả năng",
+        0.0264
       ],
       [
-        "đọc",
-        0.0296
-      ],
-      [
-        "sư",
-        0.0296
-      ],
-      [
-        "tin",
-        0.0296
-      ],
-      [
-        "phật giáo",
-        0.0289
-      ],
-      [
-        "dạy",
-        0.0285
-      ],
-      [
-        "di chúc",
-        0.028
+        "bảo vệ",
+        0.0255
       ],
       [
         "nhận",
-        0.027
+        0.0251
       ],
       [
-        "nhóm",
-        0.027
+        "gặp",
+        0.0248
       ],
       [
-        "đời",
-        0.0268
+        "tìm",
+        0.0248
+      ],
+      [
+        "tin",
+        0.0241
+      ],
+      [
+        "quan trọng",
+        0.0238
+      ],
+      [
+        "hàng",
+        0.0235
+      ],
+      [
+        "tài liệu",
+        0.0234
+      ],
+      [
+        "mọi",
+        0.0234
+      ],
+      [
+        "con người",
+        0.0231
+      ],
+      [
+        "phật giáo",
+        0.0231
       ]
     ],
     "Đức Phật và chư Tổ": [
       [
-        "đức phật",
-        0.0428
+        "phật",
+        0.0423
       ],
       [
-        "phật",
-        0.039
+        "vua",
+        0.0398
+      ],
+      [
+        "ngài",
+        0.0394
       ],
       [
         "đản sinh",
         0.0383
       ],
       [
-        "ngài",
+        "đức phật",
         0.038
+      ],
+      [
+        "thầy",
+        0.0372
       ],
       [
         "điên",
         0.0336
       ],
       [
-        "lịch sử",
-        0.032
+        "giáo pháp",
+        0.0324
       ],
       [
-        "tìm",
-        0.0301
+        "đức",
+        0.0317
+      ],
+      [
+        "tiếp tục",
+        0.0314
+      ],
+      [
+        "bệnh",
+        0.0308
+      ],
+      [
+        "ấn độ",
+        0.0302
       ],
       [
         "chúng sinh",
         0.03
-      ],
-      [
-        "giáo pháp",
-        0.0299
       ],
       [
         "thái tử",
@@ -617,183 +879,170 @@
       ],
       [
         "hiện hữu",
-        0.0296
-      ],
-      [
-        "đức",
-        0.0294
-      ],
-      [
-        "vũ trụ",
         0.0292
       ],
       [
-        "con người",
-        0.0288
+        "học",
+        0.0291
       ],
       [
-        "ấn độ",
-        0.0285
-      ],
-      [
-        "thuốc",
-        0.0273
-      ],
-      [
-        "nghĩ",
-        0.0273
+        "chùa",
+        0.029
       ],
       [
         "từ bỏ",
         0.0271
       ],
       [
-        "bệnh",
-        0.0271
+        "tìm",
+        0.0269
       ],
       [
-        "tin",
-        0.0258
+        "lịch sử",
+        0.0268
       ]
     ]
   },
   "doc_examples": [
     {
-      "doc_id": "b63efccba22d9464",
-      "title": "Angulimala: từ kẻ sát nhân hàng loạt trờ thành vị thánh",
+      "doc_id": "4002be45cdd250ca",
+      "title": "Bátnhã bala mậtđa",
       "keywords": [
-        "angulimala",
-        "vũ khí",
-        "ngón",
-        "nhà sư",
-        "lấp lánh",
-        "dừng",
-        "khóa học",
-        "phụ nữ",
-        "cậu",
-        "giết"
+        "loa",
+        "sa",
+        "tự tính",
+        "hoại diệt",
+        "loạn",
+        "thực lục",
+        "zh",
+        "trần thái tông",
+        "xúc giác",
+        "tam tổ"
       ]
     },
     {
-      "doc_id": "7828e555214b1468",
-      "title": "Đại Tỳ-bà-sa luận (大毗婆沙论 Abhidharma-mahavibhasa-sastra)",
+      "doc_id": "71bf481e0bb2801c",
+      "title": "Luận Tỳ Bà Sa",
       "keywords": [
-        "túc luận",
-        "kiền độ",
-        "phát trí luận",
-        "nhất thiết hữu bộ",
-        "quyển",
-        "tâm luận",
-        "dị thuyết",
-        "luận",
-        "trí luận",
-        "nhật bản"
+        "phật hiệu",
+        "quy mạng",
+        "hà sa",
+        "lui sụt",
+        "chiên đàn",
+        "cõi phật",
+        "hoa đức",
+        "bất thối",
+        "danh hiệu",
+        "vô biên"
       ]
     },
     {
-      "doc_id": "2a02911e66ae412b",
-      "title": "Bài kinh ca ngợi Bụt Amitabha",
+      "doc_id": "c05eb4a1e6913deb",
+      "title": "Con đường thánh thiện",
       "keywords": [
-        "mô bụt",
-        "amitabha",
-        "tịnh độ",
-        "cam",
-        "an lành",
-        "làm nên",
-        "đại địa",
-        "như lai",
-        "quang",
-        "con nguyện"
+        "vô sinh",
+        "tự tính",
+        "chánh kiến",
+        "tương tức",
+        "tờ",
+        "thèm khát",
+        "giấy",
+        "bùn",
+        "đợt",
+        "tế bào"
       ]
     },
     {
-      "doc_id": "c442362c9b9de97a",
-      "title": "Ái ngữ lắng nghe",
+      "doc_id": "fec73baf187b003e",
+      "title": "Tinh thần cứu thế của thanh niên tăng",
       "keywords": [
-        "mau chóng",
-        "truyền thông",
-        "ái ngữ",
-        "bực bội",
-        "lắng nghe",
-        "con nguyện",
-        "thực tập",
-        "hàm ý",
-        "dùng ngôn",
-        "đợi chờ"
+        "anan",
+        "thanh niên",
+        "thiện tài",
+        "bi nguyện",
+        "vận động",
+        "chính nghĩa",
+        "nhân quần",
+        "đức văn thù",
+        "nhiệt huyết",
+        "đại thừa phật giáo"
       ]
     },
     {
-      "doc_id": "4faf56b51805bdd7",
-      "title": "Bồ tát vô úy",
+      "doc_id": "6503c1a30d7ff5bc",
+      "title": "Sơ Tổ Thiền tông Việt Nam – Thiền sư Khương Tăng Hội",
       "keywords": [
-        "quảng độ",
-        "tử thần",
-        "sống chết",
-        "nhà nước",
-        "hèn nhát",
-        "tiên",
-        "vô úy",
-        "độc tài",
-        "tù",
-        "chế độ"
+        "giao châu",
+        "kinh đô",
+        "tăng sĩ",
+        "đông ngô",
+        "trung tâm",
+        "pháp vân",
+        "thiền phái",
+        "lạc dương",
+        "thủ ý",
+        "lão học"
       ]
     },
     {
-      "doc_id": "f2eab048467094d6",
-      "title": "Cách chép kinh Vu lan báo hiếu tại nhà",
+      "doc_id": "cfe821dde9b0a068",
+      "title": "Kinh Bát Nhã (giải nghĩa tiếng Việt từng câu, dễ hiểu nhất)",
       "keywords": [
-        "chép kinh",
-        "kinh vu lan",
-        "chép",
-        "báo hiếu",
-        "kinh văn",
-        "sạch sẽ",
-        "hiếu",
-        "bút",
-        "biết ơn",
-        "cẩn thận"
+        "ba la",
+        "bát nhã",
+        "mật đa",
+        "yết đế",
+        "y bát nhã",
+        "diệc",
+        "đa cố",
+        "bồ đề tát",
+        "ba la mật",
+        "thị"
       ]
     },
     {
-      "doc_id": "16a61eab5b7bef7a",
-      "title": "Đại hội Phật giáo toàn quốc lần thứ X có những hoạt động gì?",
+      "doc_id": "507d9db10dc4d5e2",
+      "title": "Niềm tin của một sinh viên và một buổi chiều ấm lòng ở chùa Phước Long",
       "keywords": [
-        "giáo hội",
-        "triển lãm",
-        "chào mừng",
-        "đại hội",
-        "toàn quốc",
-        "văn phòng",
-        "đại biểu",
-        "dự kiến",
-        "tiến độ",
-        "hội đồng trị sự"
+        "sư cô",
+        "sinh viên",
+        "tượng",
+        "phước long",
+        "cầu nối",
+        "thỉnh",
+        "lựa chọn",
+        "nắng",
+        "trẻ",
+        "quãng"
       ]
     },
     {
-      "doc_id": "vbeta-331-13108",
-      "title": "Luật Ma Ha Tăng Kỳ - Tập 1 - Quyển Thứ Ba : Phần Còn lại Của Giới Trộm Cắp",
+      "doc_id": "vbeta-377-15779",
+      "title": "Luận Đại Trí Độ Tập II - Quyển 21. Phẩm thứ nhất Tiếp theo - 8 Bối Xả - 8 Thắng Xứ - 10 Nhất Thiết Nhập- 9 Thứ Đệ Định. Phẩm thứ nhất Tiếp theo - Cửu Tưởng (9 Quán tưởng về thây người chết). Phẩm thứ nhất Tiếp theo - Bát Niệm Tiếp theo (8 Niệm)",
       "keywords": [
-        "ăn trộm",
-        "xóm làng",
-        "mỡ",
-        "trục xuất",
-        "sữa",
-        "ranh giới",
-        "ngu",
-        "tử hình",
-        "phạm tội",
-        "giam"
+        "ngoại sắc",
+        "tưởng định",
+        "quán sắc",
+        "nhiếp tâm",
+        "bất tịnh",
+        "tứ thiền",
+        "sắc tướng",
+        "xương",
+        "giả quán",
+        "tu quán"
       ]
     }
   ],
   "figures": {
-    "Khác": "figures/wordcloud_Khác.png",
-    "Kinh điển": "figures/wordcloud_Kinh_điển.png",
+    "Giáo lý căn bản": "figures/wordcloud_Giáo_lý_căn_bản.png",
+    "Kinh Nguyên thủy": "figures/wordcloud_Kinh_Nguyên_thủy.png",
+    "Kinh Đại thừa": "figures/wordcloud_Kinh_Đại_thừa.png",
+    "Luận tạng": "figures/wordcloud_Luận_tạng.png",
+    "Luật tạng": "figures/wordcloud_Luật_tạng.png",
     "Lịch sử và văn hóa": "figures/wordcloud_Lịch_sử_và_văn_hóa.png",
-    "Phật học và triết học": "figures/wordcloud_Phật_học_và_triết_học.png",
     "Thiền và tu tập": "figures/wordcloud_Thiền_và_tu_tập.png",
-    "Tin tức Giáo hội": "figures/wordcloud_Tin_tức_Giáo_hội.png",
+    "Tin tức Phật sự": "figures/wordcloud_Tin_tức_Phật_sự.png",
+    "Tụng niệm và nghi lễ": "figures/wordcloud_Tụng_niệm_và_nghi_lễ.png",
     "Đời sống": "figures/wordcloud_Đời_sống.png",
     "Đức Phật và chư Tổ": "figures/wordcloud_Đức_Phật_và_chư_Tổ.png"
   },

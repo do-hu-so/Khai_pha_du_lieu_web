@@ -31,7 +31,8 @@ khai_pha_du_lieu_web/
 ├── config/                         # ⚙️ MỌI THAM SỐ ĐIỀU CHỈNH NẰM Ở ĐÂY
 │   ├── sources.yaml                #   nguồn crawl: URL bắt đầu, regex bài viết, số bài tối đa...
 │   ├── pipeline.yaml               #   tiền xử lý, chunking, mô hình embedding, khai phá
-│   └── categories.yaml             #   luật gán nhãn chủ đề thống nhất
+│   ├── categories.yaml             #   11 chủ đề (nhóm, mô tả) + luật gán chủ đề 3 lượt
+│   └── category_overrides.yaml     #   hiệu chỉnh chủ đề thủ công (theo URL) sau khi rà soát
 │
 ├── data/                           # 📦 TOÀN BỘ DỮ LIỆU
 │   ├── raw/<nguồn>/documents.jsonl #   (1) dữ liệu thô sau khi crawl, mỗi nguồn 1 thư mục
@@ -41,11 +42,12 @@ khai_pha_du_lieu_web/
 │   ├── processed/doc_keywords.jsonl#       từ khóa TF-IDF từng văn bản (do bước mine sinh)
 │   ├── chunks/chunks.jsonl         #   (4) các đoạn (chunk) cho RAG
 │   ├── index/                      #   (5) VECTOR INDEX: manifest.json, chunks.json, embeddings.f32
-│   └── eval/retrieval_questions.jsonl  # bộ câu hỏi đánh giá truy hồi
+│   └── eval/questions_by_topic.jsonl   # BỘ CÂU HỎI CƠ BẢN THEO CHỦ ĐỀ (gợi ý trên web + đánh giá truy hồi)
 │
 ├── pipeline/                       # 🐍 MÃ NGUỒN PYTHON - mỗi bước 1 package
 │   ├── __main__.py                 #   CLI: python -m pipeline <bước>
 │   ├── config.py                   #   đường dẫn + đọc file cấu hình
+│   ├── overview.py                 #   tổng quan kho + bộ câu hỏi -> reports/CORPUS.md, web/data/overview.json
 │   ├── crawling/                   #   BƯỚC 1 - THU THẬP
 │   │   ├── http.py                 #     HTTP lịch sự: robots.txt, giãn cách, retry
 │   │   ├── html_crawler.py         #     focused crawler (danh mục -> bài viết), chạy tiếp được
@@ -55,7 +57,7 @@ khai_pha_du_lieu_web/
 │   ├── preprocessing/              #   BƯỚC 2 - TIỀN XỬ LÝ & SẮP XẾP
 │   │   ├── cleaner.py              #     Unicode NFC, chuẩn hóa dấu thanh, xóa boilerplate
 │   │   ├── dedup.py                #     khử trùng lặp: fingerprint + MinHash/LSH
-│   │   └── categorizer.py          #     gán chủ đề theo luật
+│   │   └── categorizer.py          #     gán chủ đề: luật 3 lượt + hiệu chỉnh thủ công
 │   ├── nlp/                        #   công cụ XLNNTN dùng chung
 │   │   ├── normalize.py            #     chuẩn hóa tiếng Việt, token hóa BM25
 │   │   ├── segmenter.py            #     tách từ (underthesea)
@@ -75,12 +77,14 @@ khai_pha_du_lieu_web/
 │   └── retrieval/                  #   thử truy hồi offline (cùng thuật toán với web)
 │       ├── bm25.py, hybrid.py
 │       ├── search.py               #     python -m pipeline search "câu hỏi"
-│       └── evaluate.py             #     python -m pipeline evaluate  (Hit@k, MRR)
+│       └── evaluate.py             #     python -m pipeline evaluate  (Hit@k, MRR - chung và theo chủ đề)
 │
-├── reports/                        # 📊 KẾT QUẢ KHAI PHÁ: REPORT.md, *.json, figures/*.png
+├── reports/                        # 📊 KẾT QUẢ: CORPUS.md (kho + chủ đề + bộ câu hỏi), REPORT.md (khai phá),
+│                                   #    retrieval_eval.json, *.json, figures/*.png
 │
 └── web/                            # 🌐 CHATBOT (Next.js) - thư mục gốc khi deploy Vercel
     ├── data/index/                 #   bản copy của data/index (được đóng gói khi deploy)
+    ├── data/overview.json          #   số liệu kho, chủ đề, bộ câu hỏi (trang /kho + câu hỏi gợi ý)
     ├── lib/rag/                    #   ⭐ LÕI RAG - mỗi bước 1 thư mục
     │   ├── config.ts               #     ⚙️ tham số RAG (top-k, trọng số RRF, reranker, model...)
     │   ├── types.ts
@@ -99,11 +103,13 @@ khai_pha_du_lieu_web/
     │   │   └── index.ts            #         chọn chiến lược + chọn ngữ cảnh
     │   └── generation/             #     [5] SINH CÂU TRẢ LỜI
     │       ├── prompt.ts           #         system prompt + định dạng ngữ cảnh có trích dẫn
-    │       └── groq.ts             #         client Groq (stream)
+    │       ├── groq.ts             #         client Groq (stream)
+    │       └── suggestions.ts      #         [6] tách câu hỏi gợi ý tiếp theo khỏi luồng trả lời
     ├── app/api/chat/route.ts       #   POST /api/chat   - hỏi đáp (stream NDJSON)
     ├── app/api/search/route.ts     #   POST /api/search - chỉ truy hồi (để kiểm tra)
     ├── app/api/health/route.ts     #   GET  /api/health - thông tin index
-    ├── components/                 #   giao diện chat, nguồn trích dẫn, bảng chi tiết truy hồi
+    ├── app/kho/page.tsx            #   trang /kho: số lượng văn bản, chủ đề, bộ câu hỏi từng chủ đề
+    ├── components/                 #   giao diện chat, chọn chủ đề (TopicPicker), nguồn trích dẫn, bảng truy hồi
     └── scripts/check-index.mjs     #   kiểm tra index + độ khớp embedding Python ↔ web
 ```
 
@@ -120,6 +126,40 @@ khai_pha_du_lieu_web/
 
 Crawler tôn trọng `robots.txt`, giãn cách 1 giây/request cho mỗi host và chạy tiếp được khi bị ngắt.
 Dữ liệu chỉ dùng cho mục đích học tập/nghiên cứu, chatbot luôn trích dẫn link bài gốc.
+
+### Số lượng văn bản và chủ đề
+
+Kho gồm **384 văn bản** (khoảng 6 triệu ký tự, chia thành 8.698 đoạn cho RAG) từ 4 nguồn, xếp vào
+**11 chủ đề thuộc 3 nhóm** (mô tả từng chủ đề trong `config/categories.yaml`):
+
+| Nhóm | Chủ đề | Văn bản | Nội dung chính |
+|---|---|---:|---|
+| Kinh – Luật – Luận | Kinh Nguyên thủy | 94 | Trung Bộ, Trường Bộ, Tăng Chi, Tương Ưng, Pháp Cú, Bản Sanh, Bách Dụ, kinh Làng Mai dịch |
+| | Kinh Đại thừa | 35 | A Di Đà, Kim Cương, Bát Nhã, Pháp Hoa, Hoa Nghiêm, Phổ Môn, Địa Tạng, Vu Lan |
+| | Luật tạng | 27 | Luật Ma Ha Tăng Kỳ, Phân tích giới Tỳ khưu, Cương yếu giới luật |
+| | Luận tạng | 40 | Thành Duy Thức, Đại Trí Độ, Trung Luận, Câu Xá, Tỳ Bà Sa, Thắng Pháp |
+| Giáo lý và thực hành | Giáo lý căn bản | 46 | Tam bảo, nghiệp, nhân quả, vô ngã, Phật tánh, năm giới, hỏi – đáp Phật học |
+| | Thiền và tu tập | 23 | thiền định, chánh niệm, thiền hành, quán niệm, công án |
+| | Tụng niệm và nghi lễ | 31 | bài tụng, sám nguyện, cách tụng kinh, trì chú, chép kinh, văn khấn |
+| Lịch sử – Văn hóa – Đời sống | Đức Phật và chư Tổ | 9 | cuộc đời Đức Phật, Tổ sư, cao tăng |
+| | Lịch sử và văn hóa | 41 | lịch sử Phật giáo, chùa, lễ hội, thơ – truyện Phật giáo |
+| | Đời sống | 28 | Phật pháp trong gia đình, công việc, xã hội, môi trường |
+| | Tin tức Phật sự | 10 | hoạt động Giáo hội, đại hội, sự kiện |
+
+**Cách gán chủ đề** (`pipeline/preprocessing/categorizer.py`): luật xét 3 lượt, gồm chuyên mục gốc của website và URL,
+rồi tiêu đề, rồi chuyên mục chung chung. Cách này gán được 330 văn bản. Sau đó toàn bộ kho được rà soát bằng tay;
+54 văn bản (chủ yếu bài viết Làng Mai không có chuyên mục con) được gán lại trong `config/category_overrides.yaml`.
+Trường `category_by` trong `corpus.jsonl` cho biết văn bản được gán theo cách nào.
+
+**Bộ câu hỏi theo chủ đề**: mỗi chủ đề có **8 câu hỏi cơ bản** (tổng 88 câu, `data/eval/questions_by_topic.jsonl`).
+Mỗi câu kèm văn bản chứa câu trả lời, đoạn trích làm bằng chứng và đáp án tham khảo. Bộ câu hỏi được dùng để:
+(1) gợi ý câu hỏi theo chủ đề trên màn hình chào của web và trang `/kho`; (2) đánh giá truy hồi theo từng chủ đề.
+Báo cáo đầy đủ (số liệu, bảng chủ đề × nguồn, câu hỏi, kết quả truy hồi): **`reports/CORPUS.md`**.
+
+Kết quả truy hồi trên bộ 88 câu (`python -m pipeline evaluate`, truy hồi lai Dense + BM25 + RRF, chưa rerank):
+Hit@1 = 85,2%, **Hit@5 = 95,5%** (84/88 câu), MRR@10 = 0,892. Theo chủ đề, Hit@5 đạt 100% ở 8 chủ đề, 87,5% ở
+Luật tạng và Đức Phật và chư Tổ, 75% ở Giáo lý căn bản. Các khái niệm chung như "Tứ diệu đế", "năm giới" xuất hiện
+trong rất nhiều bài, nên văn bản được gán làm đáp án dễ bị bài khác vượt lên.
 
 ## 3. Cài đặt
 
@@ -151,6 +191,8 @@ python -m pipeline preprocess       # 2. làm sạch, sắp xếp -> data/proces
 python -m pipeline mine             # 3. khai phá          -> reports/REPORT.md
 python -m pipeline chunk            # 4. chia đoạn         -> data/chunks/chunks.jsonl
 python -m pipeline embed            # 5. embedding         -> data/index/ + web/data/index/
+python -m pipeline evaluate         # 6. đánh giá truy hồi trên bộ câu hỏi theo chủ đề
+                                    #    (tự cập nhật reports/CORPUS.md + web/data/overview.json)
 # hoặc chạy tất cả:  python -m pipeline all
 ```
 
@@ -162,11 +204,13 @@ python -m pipeline crawl --fresh                                   # xóa dữ l
 python -m pipeline mine --tasks stats keywords topics              # chỉ chạy vài tác vụ
 python -m pipeline search "Tứ diệu đế là gì?" --mode hybrid -k 5   # thử truy hồi không cần web
 python -m pipeline evaluate                                        # so sánh BM25 / Dense / Hybrid
+python -m pipeline overview                                        # chỉ sinh lại CORPUS.md + overview.json
 ```
 
-`evaluate` chạy bộ câu hỏi trong `data/eval/retrieval_questions.jsonl` (mỗi câu kèm chuỗi con của tiêu đề
-văn bản đúng) và tính **Hit@1/3/5, MRR@10** cho từng phương pháp → `reports/retrieval_eval.json`.
-Khi mở rộng kho, hãy bổ sung câu hỏi vào file này để theo dõi chất lượng truy hồi.
+`evaluate` chạy bộ câu hỏi trong `data/eval/questions_by_topic.jsonl` (mỗi câu kèm chủ đề, chuỗi con của tiêu đề
+văn bản chứa câu trả lời, đoạn trích làm bằng chứng và đáp án tham khảo) và tính **Hit@1/3/5, MRR@10** cho từng
+phương pháp, chung và theo từng chủ đề → `reports/retrieval_eval.json`, `reports/CORPUS.md`.
+Khi mở rộng kho, hãy bổ sung câu hỏi vào file này: câu hỏi mới tự xuất hiện trên web (màn hình chào và trang `/kho`).
 
 **Mở rộng kho văn bản:** tăng `max_articles` trong `config/sources.yaml`, thêm `start_urls`, hoặc thêm nguồn mới
 (chỉ cần khai báo regex bài viết/danh mục — không phải viết code). Sau đó chạy lại các bước 1→5.
@@ -198,10 +242,17 @@ Tiền xử lý (bước 2) cũng là các tác vụ XLNNTN: chuẩn hóa Unicod
 | [3] Truy hồi | `retrieval/` | **Dense** (cosine, top 30) + **BM25** (âm tiết + bigram, top 30) → **RRF** → tối đa 2 chunk/văn bản → 20 ứng viên |
 | [4] Xếp hạng lại | `reranking/` | `llm`: Groq chấm điểm liên quan 0–10, loại < 3 · `mmr`: đa dạng hóa · `none` |
 | [5] Sinh câu trả lời | `generation/` | 6 chunk tốt nhất làm ngữ cảnh, prompt bắt buộc trích dẫn `[n]`, stream từ Groq `openai/gpt-oss-120b` |
+| [6] Câu hỏi gợi ý tiếp theo | `generation/suggestions.ts` | cùng lời gọi ở bước [5], model kết thúc câu trả lời bằng khối `<goi_y>` gồm 3 câu hỏi bám sát câu trả lời; server tách khối này khỏi luồng stream và gửi riêng (sự kiện `suggestions`) |
 
 Model Groq mặc định (đã kiểm tra có trên tài khoản, 11/2026): `openai/gpt-oss-120b` để sinh câu trả lời,
 `qwen/qwen3.8-27b` để viết lại câu hỏi và rerank. `groq.ts` tự thêm tham số suy luận phù hợp
 (`reasoning_effort`) cho từng họ model. Đổi model bằng biến `GROQ_MODEL` / `GROQ_FAST_MODEL`.
+
+**Câu hỏi gợi ý tiếp theo.** Sau mỗi câu trả lời, giao diện hiện mục *"Bạn có thể hỏi tiếp"* với 3 câu hỏi hỏi
+phần tiếp theo của vấn đề vừa trả lời (vd hỏi "Đức Phật là ai?" → gợi ý "Đức Phật xuất gia như thế nào?",
+"Trước khi xuất gia, Đức Phật đã trải qua những gì?"). Prompt yêu cầu ưu tiên những ý tài liệu tham khảo có nói tới
+nhưng câu trả lời chưa trình bày, nên các câu gợi ý thường trả lời được từ kho. Gợi ý được sinh trong cùng lời gọi
+Groq với câu trả lời (thêm khoảng 60–100 token), không tốn thêm request.
 
 Mọi tham số nằm trong `web/lib/rag/config.ts` và ghi đè được bằng biến môi trường (`.env.example`).
 Bật **"Chi tiết truy hồi"** trên giao diện để xem thứ hạng Dense/BM25/RRF/Rerank của từng ứng viên,
@@ -234,6 +285,10 @@ npm run dev              # http://localhost:3000
 ```
 
 Lần hỏi đầu tiên server tải mô hình ONNX (~118MB) vào `web/.cache/`, các lần sau dùng lại.
+
+- Màn hình chào: chọn 1 trong 11 chủ đề để xem bộ câu hỏi cơ bản của chủ đề đó, bấm vào câu hỏi để hỏi.
+- Trang `/kho` (nút *Kho văn bản* trên thanh trên): số lượng văn bản, bảng chủ đề × nguồn, bộ câu hỏi và danh sách
+  văn bản của từng chủ đề. Dữ liệu lấy từ `web/data/overview.json`, sinh bởi `python -m pipeline overview`.
 
 ## 8. Deploy lên Vercel
 

@@ -1,6 +1,6 @@
 {
   "n_topics": 10,
-  "perplexity": 2132.57,
+  "perplexity": 2122.15,
   "topics": [
     {
       "topic": 0,
@@ -11,14 +11,14 @@
         "phổ môn",
         "yếu tố",
         "nhận thức",
-        "cha mẹ",
         "trưởng",
+        "cha mẹ",
         "giả",
         "mở",
-        "nước",
+        "bản",
         "cuộc"
       ],
-      "share": 0.0685
+      "share": 0.0637
     },
     {
       "topic": 1,
@@ -26,53 +26,53 @@
         "ngài",
         "bất khả thuyết",
         "dịch",
-        "đức phật",
         "bộ",
+        "đức phật",
         "bản",
-        "câu",
+        "thời",
         "hoa",
-        "đệ tử",
-        "chữ",
+        "câu",
         "kệ",
-        "đại thừa"
+        "sắc",
+        "chữ"
       ],
-      "share": 0.0935
+      "share": 0.0917
     },
     {
       "topic": 2,
       "words": [
-        "tăng",
         "tầm",
         "tứ",
+        "phật giáo",
         "gặp",
+        "tu tập",
         "ngồi",
-        "cúng",
         "suy nghĩ",
-        "bà",
+        "thanh niên",
+        "thực hành",
+        "tài liệu",
         "lễ",
-        "dường",
-        "đọc",
         "chư thiên"
       ],
-      "share": 0.1085
+      "share": 0.0953
     },
     {
       "topic": 3,
       "words": [
+        "nước",
         "sư",
         "trà",
-        "nước",
         "viết",
         "thầy",
-        "chùa",
-        "cây",
-        "đọc",
         "nhà",
-        "đưa",
-        "dùng",
-        "điệu"
+        "cây",
+        "chùa",
+        "đọc",
+        "chuyện",
+        "ăn",
+        "đưa"
       ],
-      "share": 0.0944
+      "share": 0.1052
     },
     {
       "topic": 4,
@@ -82,41 +82,41 @@
         "ngài",
         "tu",
         "rõ",
-        "vô",
         "ba la mật",
-        "tướng",
+        "vô",
         "vô lượng",
         "dẫn",
+        "tướng",
         "bồ đề",
         "thân"
       ],
-      "share": 0.1123
+      "share": 0.1095
     },
     {
       "topic": 5,
       "words": [
         "tỳ khưu",
+        "quán",
         "phạm tội",
         "tu",
-        "quán",
         "bậc",
-        "ngươi",
         "bỏ",
+        "ngươi",
         "sanh",
         "ngã",
         "lìa",
         "tuyên bố",
         "ý định"
       ],
-      "share": 0.0466
+      "share": 0.0477
     },
     {
       "topic": 6,
       "words": [
         "đức phật",
         "ngài",
-        "vua",
         "nhà vua",
+        "vua",
         "câu chuyện",
         "nhận",
         "kể",
@@ -126,83 +126,83 @@
         "rừng",
         "giải thích"
       ],
-      "share": 0.0978
+      "share": 0.0959
     },
     {
       "topic": 7,
       "words": [
         "bạch thế tôn",
-        "thời",
-        "thế tôn",
-        "loại",
-        "vua",
-        "hỏi",
         "thầy",
-        "diệt",
-        "chánh",
+        "thế tôn",
+        "vua",
+        "loại",
+        "hỏi",
+        "chỗ",
+        "bậc",
+        "liền",
         "đại đức",
-        "đoạn",
-        "bậc"
+        "thời",
+        "chánh"
       ],
-      "share": 0.0785
+      "share": 0.0915
     },
     {
       "topic": 8,
       "words": [
         "phật giáo",
-        "con người",
-        "chùa",
-        "việt nam",
         "đức phật",
-        "xã hội",
+        "chùa",
+        "con người",
+        "việt nam",
         "học",
+        "xã hội",
         "đạo phật",
         "giáo hội",
+        "ngài",
         "giác ngộ",
-        "phật tử",
-        "truyền thống"
+        "phát triển"
       ],
-      "share": 0.0915
+      "share": 0.0927
     },
     {
       "topic": 9,
       "words": [
         "thầy",
         "thực tập",
-        "thở",
         "mẹ",
+        "thở",
         "bụt",
         "giúp",
-        "chánh niệm",
         "hạnh phúc",
+        "chánh niệm",
         "bước",
         "ý thức",
         "có mặt",
         "khả năng"
       ],
-      "share": 0.2083
+      "share": 0.2067
     }
   ],
   "examples": {
     "0": [
+      "Kinh Bách Dụ: Trộm trâu",
       "Kinh Bách Dụ: Thay mũi cho vợ",
-      "Quỷ Trong Sa Mạc",
       "Kinh Bách Dụ: Vợ chồng đánh cuộc để ăn bánh"
     ],
     "1": [
+      "Ưng vô sở trụ nhi sinh kỳ tâm",
       "Đại Tỳ-bà-sa luận (大毗婆沙论 Abhidharma-mahavibhasa-sastra)",
-      "Lược giải Kinh Pháp Hoa - 2. Lịch Sử Kinh Pháp Hoa",
-      "Đại cương về Luận Câu Xá"
+      "Trung Luận - Phần 1: Dịch & Chú Thích 4. Phẩm III Quán Về Sáu Tình"
     ],
     "2": [
       "Những công năng khi trì niệm Chú Dược Sư",
-      "Kiết sử trao cử là gì?",
-      "Những ngày lễ Phật giáo bạn nên nhớ"
+      "Những ngày lễ Phật giáo bạn nên nhớ",
+      "Kiết sử trao cử là gì?"
     ],
     "3": [
+      "Sư cố Thanh Quý Chân Thật",
       "Kinh Tăng Chi Bộ 1 - Chương I Một Pháp IV. Phẩm Không Điều Phục",
-      "Video books Kinh Tiểu Bộ_Tập (4,5)/10",
-      "Video Books Kinh Tương ưng Bộ"
+      "Video books Kinh Tiểu Bộ_Tập (4,5)/10"
     ],
     "4": [
       "Kinh Lương Hoàng Sám (Quyển 9)",
@@ -217,7 +217,7 @@
     "6": [
       "Bản Sanh: truyện 501 tới 510 / Jataka Tales: Stories 501–510",
       "Bản Sanh: truyện 471 tới 480 / Jataka Tales: Stories 471–480",
-      "Bản Sanh: truyện 441 tới 450 / Jataka Tales: Stories 441–450"
+      "Bản Sanh: truyện 531 tới 540 / Jataka Tales: Stories 531–540"
     ],
     "7": [
       "Kinh Trường Bộ 2 - 17. Kinh Đại Thiện Kiến Vương",
@@ -232,7 +232,7 @@
     "9": [
       "Chánh niệm là nền tảng cho những hành động phản ảnh quyền lực đích thực",
       "Bài học đầu tiên về thực tập chánh niệm",
-      "Đoạn đức, Ân đức và Trí đức – Quyền lực của nhà lãnh đạo"
+      "Tôn trọng sự sống"
     ]
   },
   "figures": {

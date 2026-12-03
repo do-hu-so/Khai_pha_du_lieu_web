@@ -1,37 +1,128 @@
 # =============================================================================
-# BẢNG ÁNH XẠ CHỦ ĐỀ THỐNG NHẤT
+# CHỦ ĐỀ CỦA KHO VĂN BẢN
 # -----------------------------------------------------------------------------
-# Mỗi nguồn có cách phân mục riêng. Để khai phá/phân loại trên toàn kho, mỗi văn bản
-# được gán 1 nhãn chủ đề thống nhất dựa trên: chuyên mục gốc (breadcrumb) + URL, sau đó
-# mới đến tiêu đề. Luật được xét theo thứ tự từ trên xuống, luật khớp đầu tiên được chọn.
+# Mỗi nguồn có cách phân mục riêng. Để khai phá/hỏi đáp trên toàn kho, mỗi văn bản được gán
+# đúng 1 chủ đề thống nhất trong danh sách `topics` (11 chủ đề, chia 3 nhóm).
+#
+# Cách gán (pipeline/preprocessing/categorizer.py), xét lần lượt 3 LƯỢT, mỗi lượt duyệt `rules`
+# từ trên xuống, luật khớp đầu tiên được chọn:
+#   Lượt 1 - `path`    : chuyên mục gốc (breadcrumb) + URL  -> tín hiệu mạnh nhất
+#   Lượt 2 - `title`   : tiêu đề văn bản (tên bộ kinh, "cách tụng", "văn khấn"...)
+#   Lượt 3 - `fallback`: chuyên mục chung chung (vd "Kinh Phật", "Kiến thức") khi tiêu đề không giúp được
+# Sau đó config/category_overrides.yaml hiệu chỉnh thủ công các văn bản luật xếp chưa đúng.
+#
 # Từ khóa được so khớp TRỌN TOKEN trên chuỗi đã bỏ dấu, chữ thường, khoảng trắng -> "-"
-#   vd "Kinh điển Đại Thừa" -> "kinh-dien-dai-thua" khớp từ khóa "kinh-dien".
+#   vd "Kinh điển Pali" -> "kinh-dien-pali" khớp từ khóa "kinh-dien-pali".
+# LƯU Ý khi bỏ dấu: "thiền" và "thiện" đều thành "thien" -> không dùng "thien" đứng một mình.
 # =============================================================================
 
 default: Khác
 
-rules:
-  # Lưu ý: KHÔNG dùng "tang-kinh" vì sẽ khớp "tang-kinh-cac" (Tàng Kinh Các = thư viện Làng Mai,
-  # chứa cả bài viết, từ điển, thơ) -> các mục con của Tàng Kinh Các được khai báo riêng bên dưới.
-  - label: Kinh điển
-    keywords: [kinh-dien, kinh-van, "category: kinh", "category: luat", "category: luan",
-               luat-tang, luan-tang, dai-tang, kinh-moi-dich, tung-kinh, gioi-luat,
-               kinh-phat, kinh-phap-cu, kinh-bach-du, sam-nguyen]
+# Thứ tự hiển thị trong báo cáo / web. `group` = nhóm chủ đề.
+topics:
+  - label: Kinh Nguyên thủy
+    group: Kinh – Luật – Luận
+    description: >-
+      Kinh tạng Pāli (Nikāya) và A-hàm: Kinh Trung Bộ, Trường Bộ, Tăng Chi, Tương Ưng, Kinh Pháp Cú,
+      truyện Bản Sanh (Jātaka), Kinh Bách Dụ và các bài kinh ngắn Làng Mai dịch từ Pāli/Hán tạng.
+  - label: Kinh Đại thừa
+    group: Kinh – Luật – Luận
+    description: >-
+      Kinh A Di Đà, Kim Cương, Bát Nhã Tâm Kinh, Pháp Hoa, Hoa Nghiêm, Duy Ma Cật, Phổ Môn, Địa Tạng,
+      Vu Lan, Lăng Già… cùng các bài lược giải những bộ kinh này.
+  - label: Luật tạng
+    group: Kinh – Luật – Luận
+    description: >-
+      Giới luật của người xuất gia: Luật Ma Ha Tăng Kỳ, Phân tích giới Tỳ khưu, Cương yếu giới luật.
+  - label: Luận tạng
+    group: Kinh – Luật – Luận
+    description: >-
+      Các bộ luận và tác giả luận: Thành Duy Thức, Đại Trí Độ, Trung Luận, Câu Xá, Tỳ Bà Sa,
+      Thành Thật, Thắng Pháp (Abhidhamma), ngài Long Thọ, Thế Thân, Atisha.
+  - label: Giáo lý căn bản
+    group: Giáo lý và thực hành
+    description: >-
+      Khái niệm Phật học nền tảng: Tam bảo và quy y, nghiệp và nhân quả, vô thường – vô ngã,
+      Phật tánh, Trung đạo, năm giới; các bài hỏi – đáp kiến thức Phật học.
   - label: Thiền và tu tập
-    keywords: [thien, thien-dinh, phap-mon, phat-duong, tu-tap, niem-phat, tinh-do, sam-phap,
-               khoa-tu, chanh-niem, nghi-thuc, mat-tong, thuc-hanh-phap, tham-van-duong,
-               loi-quan-nguyen]
+    group: Giáo lý và thực hành
+    description: >-
+      Thiền định, chánh niệm, quán niệm hơi thở, công án thiền và cách đưa sự tu tập vào đời sống.
+  - label: Tụng niệm và nghi lễ
+    group: Giáo lý và thực hành
+    description: >-
+      Bài tụng, sám nguyện, kệ thực tập của Làng Mai; cách tụng kinh, trì chú, chép kinh, văn khấn,
+      văn tác bạch và các nghi thức ở chùa, tại gia.
   - label: Đức Phật và chư Tổ
-    keywords: [duc-phat, bo-tat, to-su, thap-dai-de-tu, chan-dung, cao-tang]
-  - label: Phật học và triết học
-    keywords: [kien-thuc, triet-hoc, giao-ly, giao-phap, phat-hoc, hoc-phat, hoi-dap, tu-dien,
-               tai-sinh, nhan-qua, goc-quan-niem, loi-phat-day, tu-lieu, tam-tanh,
-               vo-thuong-kho-vo-nga, pg-cac-nganh, "category: sach", tang-kinh-cac/bai-viet]
+    group: Lịch sử – Văn hóa – Đời sống
+    description: >-
+      Cuộc đời Đức Phật Thích Ca (đản sinh, xuất gia, thành đạo, nhập Niết-bàn), Bồ tát,
+      các vị Tổ sư và cao tăng.
   - label: Lịch sử và văn hóa
-    keywords: [lich-su, chua-viet, danh-lam, van-hoc, van-hoa, pg-viet-nam, pg-quoc-te, kien-truc,
-               tho, diem-sach, hoi-hoa, thu-phap, gieng-nuoc-thom-trong, dai-may-tim]
-  - label: Tin tức Giáo hội
-    keywords: [giao-hoi, tin-tuc, su-kien, dai-hoi, thong-bach, phat-su, phong-van]
+    group: Lịch sử – Văn hóa – Đời sống
+    description: >-
+      Lịch sử Phật giáo Việt Nam và thế giới, chùa chiền, lễ hội, nghệ thuật; văn học Phật giáo
+      (thơ, truyện, điểm sách).
   - label: Đời sống
-    keywords: [cuoc-song, doi-song, gia-dinh, an-chay, goc-nhin, tam-tinh, tap-chi,
-               bai-viet-chon-loc, dao-phat-trong-trai-tim-toi]
+    group: Lịch sử – Văn hóa – Đời sống
+    description: >-
+      Ứng dụng lời Phật dạy vào gia đình, công việc, xã hội: hiếu hạnh, hôn nhân, nuôi dạy con,
+      bảo vệ sự sống và môi trường.
+  - label: Tin tức Phật sự
+    group: Lịch sử – Văn hóa – Đời sống
+    description: >-
+      Tin hoạt động của Giáo hội Phật giáo Việt Nam, đại hội, sự kiện, thông báo, nhân vật.
+
+# Luật gán nhãn, xếp theo ĐỘ ƯU TIÊN (không phải thứ tự hiển thị).
+rules:
+  # ---------- Lượt 1: chuyên mục gốc + URL ----------
+  - label: Tụng niệm và nghi lễ
+    path: [sam-nguyen]                       # langmai.org/tang-kinh-cac/kinh-van/sam-nguyen/...
+  - label: Luật tạng
+    path: ["category: luat"]                 # vbeta: thể loại Luật
+  - label: Luận tạng
+    path: ["category: luan", luan-tang]      # vbeta: Luận; daophatngaynay: Kinh điển > Luận Tạng
+  - label: Kinh Nguyên thủy
+    path: [kinh-dien-pali]
+  - label: Tin tức Phật sự
+    path: [tin-tuc, giao-hoi, thong-bao, thong-bach, phat-su, phong-van]
+  - label: Đời sống
+    path: [cuoc-song, doi-song, goc-nhin-phat-tu, gieo-mam-thien, bai-viet-chon-loc,
+           dao-phat-trong-trai-tim-toi, gia-dinh, an-chay]
+  - label: Thiền và tu tập
+    path: [thien-dinh, thien-nguyen-thuy, phap-mon, thuc-hanh-phap, nghe-phap, tu-tap,
+           niem-phat, chanh-niem, khoa-tu]
+  - label: Đức Phật và chư Tổ
+    path: [duc-phat, phat-dan, to-su, cao-tang, thap-dai-de-tu]
+  - label: Lịch sử và văn hóa
+    path: [pg-viet-nam, pg-quoc-te, van-hoc, van-hoa, diem-sach, xa-hoi-hoc,
+           chua-viet, danh-lam, dai-may-tim, hoi-hoa, thu-phap]
+  - label: Giáo lý căn bản
+    path: [giao-phap, giao-ly, buoc-dau-hoc-phat, pg-khoa-hoc, tu-dien-lang-mai]
+
+  # ---------- Lượt 2: tiêu đề ----------
+  - label: Tụng niệm và nghi lễ
+    title: [cach-tung, tung-kinh, van-khan, tac-bach, chep-kinh, tri-niem, phat-nguyen, sam-hoi,
+            cau-niem, nghi-thuc]
+  - label: Luật tạng
+    title: [gioi-luat, luat-ma-ha-tang-ky, phan-tich-gioi]
+  - label: Đức Phật và chư Tổ
+    title: [duc-phat, luoc-su-duc-phat, bo-tat-vo-uy, so-to, to-thien-tong]
+  - label: Thiền và tu tập
+    title: [cong-an, thien-tap, thien-hanh, chanh-niem, quan-so-tuc, quan-bat-tinh, quan-tu-bi,
+            quan-nhan-duyen]
+  - label: Kinh Đại thừa
+    title: [a-di-da, amitabha, kim-cuong, bat-nha, tam-kinh, phap-hoa, hoa-nghiem, duy-ma-cat,
+            pho-mon, dia-tang, vu-lan, lang-gia, luong-hoang-sam, pho-hien, quan-am, bao-tich,
+            bat-phat-danh-hieu, dai-phuong-quang, tam-phat]
+  - label: Kinh Nguyên thủy
+    title: [trung-bo, truong-bo, tang-chi, tuong-ung, tieu-bo, phap-cu, ban-sanh, jataka, bach-du,
+            nikaya, a-ham, dhammapada]
+  - label: Lịch sử và văn hóa
+    title: [lich-su, truc-lam, chua-lang, le-hoi, van-hoa]
+
+  # ---------- Lượt 3: chuyên mục chung chung ----------
+  - label: Kinh Nguyên thủy
+    fallback: [kinh-phat, kinh-van, "category: kinh", kinh-dien]
+  - label: Giáo lý căn bản
+    fallback: [kien-thuc, hoi-dap, loi-phat-day, "category: sach", tu-lieu, tam-linh-viet]

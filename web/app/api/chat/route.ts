@@ -2,11 +2,13 @@
  * POST /api/chat  - hỏi đáp RAG, trả về luồng NDJSON (mỗi dòng 1 sự kiện JSON):
  *   {"type":"meta","sources":[...],"trace":{...}}   nguồn trích dẫn + chi tiết truy hồi
  *   {"type":"delta","text":"..."}                   từng mẩu câu trả lời
+ *   {"type":"suggestions","items":["...", ...]}     câu hỏi gợi ý tiếp theo (bám sát câu trả lời)
  *   {"type":"error","message":"..."}
  *   {"type":"done"}
  * Body: { "messages": [{ "role": "user" | "assistant", "content": "..." }, ...] }
  */
 import { chatStream } from "@/lib/rag/generation/groq";
+import { SuggestionSplitter } from "@/lib/rag/generation/suggestions";
 import { prepareAnswer } from "@/lib/rag/pipeline";
 import type { ChatMessage } from "@/lib/rag/types";
 
@@ -48,9 +50,15 @@ export async function POST(req: Request) {
         const { sources, trace, llmMessages } = await prepareAnswer(question, history);
         send({ type: "meta", sources, trace });
         let model = "";
+        // Câu trả lời kết thúc bằng khối <goi_y>...</goi_y>: không hiển thị khối này, gửi riêng thành gợi ý
+        const splitter = new SuggestionSplitter();
         for await (const text of chatStream(llmMessages, { signal: req.signal, onModel: (m) => (model = m) })) {
-          send({ type: "delta", text });
+          const visible = splitter.push(text);
+          if (visible) send({ type: "delta", text: visible });
         }
+        const { rest, suggestions } = splitter.finish([question]);
+        if (rest) send({ type: "delta", text: rest });
+        if (suggestions.length) send({ type: "suggestions", items: suggestions });
         trace.timingsMs.total = Date.now() - t0;
         send({ type: "done", timingsMs: trace.timingsMs, model });
       } catch (e) {

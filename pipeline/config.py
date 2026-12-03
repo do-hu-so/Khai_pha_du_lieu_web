@@ -19,13 +19,15 @@ SEGMENTED_FILE = PROCESSED_DIR / "corpus_segmented.jsonl"
 CHUNKS_DIR = DATA_DIR / "chunks"
 CHUNKS_FILE = CHUNKS_DIR / "chunks.jsonl"
 INDEX_DIR = DATA_DIR / "index"              # vector index (embedding) - bản gốc
+QA_FILE = DATA_DIR / "eval" / "questions_by_topic.jsonl"  # bộ câu hỏi cơ bản theo chủ đề (demo + đánh giá)
 
 # ---- Kết quả khai phá ----
 REPORTS_DIR = ROOT / "reports"
 FIGURES_DIR = REPORTS_DIR / "figures"
 
 # ---- Ứng dụng web đọc index tại đây (được copy từ data/index khi build) ----
-WEB_INDEX_DIR = ROOT / "web" / "data" / "index"
+WEB_DATA_DIR = ROOT / "web" / "data"
+WEB_INDEX_DIR = WEB_DATA_DIR / "index"
 
 
 def _load_yaml(name: str) -> dict:
@@ -46,6 +48,12 @@ def pipeline_config() -> dict:
 @lru_cache
 def categories_config() -> dict:
     return _load_yaml("categories.yaml")
+
+
+@lru_cache
+def category_overrides() -> dict:
+    """Hiệu chỉnh nhãn chủ đề thủ công (có thể không tồn tại)."""
+    return _load_yaml("category_overrides.yaml") if (CONFIG_DIR / "category_overrides.yaml").exists() else {}
 
 
 def ensure_dirs() -> None:

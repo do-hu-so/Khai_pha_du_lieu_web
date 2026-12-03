@@ -1,6 +1,7 @@
 "use client";
 
 import ReactMarkdown from "react-markdown";
+import { stripTrailingRule } from "@/lib/rag/generation/suggestions";
 import SourceList from "./SourceList";
 import TraceTable from "./TraceTable";
 import type { UIMessage } from "./types";
@@ -10,7 +11,14 @@ function linkCitations(text: string, count: number): string {
   return text.replace(/\[(\d{1,2})\](?!\()/g, (m, n) => (+n >= 1 && +n <= count ? `[\\[${n}\\]](#cite-${n})` : m));
 }
 
-export default function MessageBubble({ message, showTrace }: { message: UIMessage; showTrace: boolean }) {
+interface Props {
+  message: UIMessage;
+  showTrace: boolean;
+  /** có giá trị -> hiện các câu hỏi gợi ý tiếp theo, bấm vào để hỏi luôn */
+  onAsk?: (q: string) => void;
+}
+
+export default function MessageBubble({ message, showTrace, onAsk }: Props) {
   if (message.role === "user") {
     return (
       <div className="msg user">
@@ -50,11 +58,23 @@ export default function MessageBubble({ message, showTrace }: { message: UIMessa
                 },
               }}
             >
-              {linkCitations(message.content, sources.length)}
+              {linkCitations(stripTrailingRule(message.content), sources.length)}
             </ReactMarkdown>
           </div>
         )}
         {message.error && <p className="error">Lỗi: {message.error}</p>}
+        {onAsk && !message.pending && message.suggestions && message.suggestions.length > 0 && (
+          <div className="followups">
+            <p className="followups-title">Bạn có thể hỏi tiếp</p>
+            <div className="followup-list">
+              {message.suggestions.map((q) => (
+                <button key={q} onClick={() => onAsk(q)}>
+                  {q}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
         {sources.length > 0 && !message.pending && <SourceList sources={sources} />}
         {showTrace && message.trace && <TraceTable trace={message.trace} />}
       </div>

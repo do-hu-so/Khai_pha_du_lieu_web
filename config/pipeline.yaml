@@ -34,7 +34,7 @@ mining:
   segmenter: underthesea    # underthesea | syllable (tách theo âm tiết, nhanh hơn)
   max_chars_per_doc: 20000  # chỉ dùng N ký tự đầu mỗi văn bản cho khai phá (tăng tốc)
   lda_topics: 10
-  kmeans_k: 8
+  kmeans_k: 11              # = số chủ đề trong config/categories.yaml (để so sánh cụm với nhãn)
   ner_sample_docs: 150
   top_keywords: 20
   random_state: 42

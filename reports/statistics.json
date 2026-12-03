@@ -33,44 +33,59 @@
   ],
   "by_category": [
     {
-      "category": "Kinh điển",
-      "docs": 214,
-      "chars": 4167460
+      "category": "Kinh Nguyên thủy",
+      "docs": 94,
+      "chars": 1369741
     },
     {
-      "category": "Phật học và triết học",
-      "docs": 98,
-      "chars": 1139474
-    },
-    {
-      "category": "Thiền và tu tập",
-      "docs": 25,
-      "chars": 266086
+      "category": "Giáo lý căn bản",
+      "docs": 46,
+      "chars": 550035
     },
     {
       "category": "Lịch sử và văn hóa",
-      "docs": 22,
-      "chars": 124290
+      "docs": 41,
+      "chars": 441934
+    },
+    {
+      "category": "Luận tạng",
+      "docs": 40,
+      "chars": 1634011
+    },
+    {
+      "category": "Kinh Đại thừa",
+      "docs": 35,
+      "chars": 738239
+    },
+    {
+      "category": "Tụng niệm và nghi lễ",
+      "docs": 31,
+      "chars": 117167
+    },
+    {
+      "category": "Đời sống",
+      "docs": 28,
+      "chars": 261136
+    },
+    {
+      "category": "Luật tạng",
+      "docs": 27,
+      "chars": 490081
+    },
+    {
+      "category": "Thiền và tu tập",
+      "docs": 23,
+      "chars": 237420
+    },
+    {
+      "category": "Tin tức Phật sự",
+      "docs": 10,
+      "chars": 63876
     },
     {
       "category": "Đức Phật và chư Tổ",
       "docs": 9,
-      "chars": 87800
-    },
-    {
-      "category": "Đời sống",
-      "docs": 8,
-      "chars": 85418
-    },
-    {
-      "category": "Tin tức Giáo hội",
-      "docs": 6,
-      "chars": 33296
-    },
-    {
-      "category": "Khác",
-      "docs": 2,
-      "chars": 102540
+      "chars": 102724
     }
   ],
   "top_words": [
@@ -151,11 +166,11 @@
       765
     ],
     [
-      "đường",
+      "quán",
       753
     ],
     [
-      "quán",
+      "đường",
       753
     ],
     [
@@ -163,15 +178,15 @@
       721
     ],
     [
+      "chúng_sanh",
+      719
+    ],
+    [
       "vua",
       719
     ],
     [
       "mọi",
-      719
-    ],
-    [
-      "chúng_sanh",
       719
     ],
     [
@@ -243,19 +258,19 @@
       570
     ],
     [
-      "mẹ",
-      568
-    ],
-    [
       "đời",
       568
     ],
     [
-      "lòng",
-      557
+      "mẹ",
+      568
     ],
     [
       "chỗ",
+      557
+    ],
+    [
+      "lòng",
       557
     ],
     [
@@ -267,11 +282,11 @@
       519
     ],
     [
-      "nhận",
+      "kia",
       512
     ],
     [
-      "kia",
+      "nhận",
       512
     ]
   ],
@@ -415,11 +430,11 @@
       177
     ],
     [
-      "con trai",
+      "người con",
       164
     ],
     [
-      "người con",
+      "con trai",
       164
     ],
     [

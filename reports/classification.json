@@ -1,118 +1,232 @@
 {
   "category": {
     "label": "category",
-    "num_docs": 359,
+    "num_docs": 375,
     "class_counts": {
-      "Kinh điển": 214,
-      "Lịch sử và văn hóa": 22,
-      "Phật học và triết học": 98,
-      "Thiền và tu tập": 25
+      "Giáo lý căn bản": 46,
+      "Kinh Nguyên thủy": 94,
+      "Kinh Đại thừa": 35,
+      "Luận tạng": 40,
+      "Lịch sử và văn hóa": 41,
+      "Thiền và tu tập": 23,
+      "Tin tức Phật sự": 10,
+      "Đời sống": 28,
+      "Tụng niệm và nghi lễ": 31,
+      "Luật tạng": 27
     },
     "models": {
       "Naive Bayes": {
-        "cv_f1_macro": 0.3619,
-        "cv_std": 0.0533,
-        "test_f1_macro": 0.3353
+        "cv_f1_macro": 0.5684,
+        "cv_std": 0.1064,
+        "test_f1_macro": 0.6206
       },
       "Logistic Regression": {
-        "cv_f1_macro": 0.6383,
-        "cv_std": 0.0923,
-        "test_f1_macro": 0.7327
+        "cv_f1_macro": 0.6359,
+        "cv_std": 0.0622,
+        "test_f1_macro": 0.6939
       },
       "Linear SVM": {
-        "cv_f1_macro": 0.6254,
-        "cv_std": 0.0911,
-        "test_f1_macro": 0.7229
+        "cv_f1_macro": 0.6574,
+        "cv_std": 0.0419,
+        "test_f1_macro": 0.7324
       }
     },
-    "best_model": "Logistic Regression",
+    "best_model": "Linear SVM",
     "report": {
-      "Kinh điển": {
-        "precision": 0.8723404255319149,
-        "recall": 0.9534883720930233,
-        "f1-score": 0.9111111111111111,
-        "support": 43.0
+      "Giáo lý căn bản": {
+        "precision": 0.6363636363636364,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.7,
+        "support": 9.0
       },
-      "Lịch sử và văn hóa": {
+      "Kinh Nguyên thủy": {
+        "precision": 0.8260869565217391,
+        "recall": 1.0,
+        "f1-score": 0.9047619047619048,
+        "support": 19.0
+      },
+      "Kinh Đại thừa": {
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1-score": 0.8,
+        "support": 7.0
+      },
+      "Luận tạng": {
         "precision": 1.0,
         "recall": 0.75,
         "f1-score": 0.8571428571428571,
-        "support": 4.0
+        "support": 8.0
       },
-      "Phật học và triết học": {
-        "precision": 0.8095238095238095,
-        "recall": 0.85,
-        "f1-score": 0.8292682926829268,
-        "support": 20.0
+      "Luật tạng": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "Lịch sử và văn hóa": {
+        "precision": 0.7777777777777778,
+        "recall": 0.875,
+        "f1-score": 0.8235294117647058,
+        "support": 8.0
       },
       "Thiền và tu tập": {
         "precision": 1.0,
-        "recall": 0.2,
-        "f1-score": 0.3333333333333333,
+        "recall": 0.6,
+        "f1-score": 0.75,
         "support": 5.0
       },
-      "accuracy": 0.8611111111111112,
+      "Tin tức Phật sự": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 2.0
+      },
+      "Tụng niệm và nghi lễ": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 6.0
+      },
+      "Đời sống": {
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.4,
+        "support": 6.0
+      },
+      "accuracy": 0.7733333333333333,
       "macro avg": {
-        "precision": 0.9204660587639311,
-        "recall": 0.6883720930232559,
-        "f1-score": 0.7327138985675571,
-        "support": 72.0
+        "precision": 0.765689503732982,
+        "recall": 0.7326587301587301,
+        "f1-score": 0.7324323062558358,
+        "support": 75.0
       },
       "weighted avg": {
-        "precision": 0.870848812338174,
-        "recall": 0.8611111111111112,
-        "f1-score": 0.8452553017593668,
-        "support": 72.0
+        "precision": 0.7763797394232177,
+        "recall": 0.7733333333333333,
+        "f1-score": 0.7617373171490818,
+        "support": 75.0
       }
     },
     "top_features": {
-      "Kinh điển": [
-        "vị",
-        "bậc",
-        "dịch",
-        "loại",
+      "Giáo lý căn bản": [
+        "giáo lý",
+        "trạo cử",
+        "hiện tượng",
+        "vô ngã",
+        "sử",
+        "quy y",
+        "thượng đế",
+        "chủ nhật",
+        "bản chất",
+        "kiết"
+      ],
+      "Kinh Nguyên thủy": [
         "khất sĩ",
-        "kệ",
-        "bạch thế tôn",
-        "thế tôn",
+        "vị + khất sĩ",
+        "video",
         "kinh",
-        "quán niệm"
+        "vị",
+        "phạm hạnh",
+        "nhà sư",
+        "thế tôn",
+        "đức phật",
+        "thích minh châu"
+      ],
+      "Kinh Đại thừa": [
+        "bồ tát",
+        "dơ + sạch",
+        "liên hoa",
+        "chư phật",
+        "dơ",
+        "sạch",
+        "thế giới + cõi",
+        "quán niệm",
+        "pháp hoa",
+        "pháp + hoa"
+      ],
+      "Luận tạng": [
+        "luận",
+        "duy thức",
+        "tướng",
+        "bộ luận",
+        "đáp",
+        "ngài",
+        "phá",
+        "kệ",
+        "thuyết",
+        "hết thảy"
+      ],
+      "Luật tạng": [
+        "phạm tội",
+        "tỳ khưu",
+        "tu + bậc",
+        "chế giới",
+        "vị + tỳ khưu",
+        "tội",
+        "pãcittiya",
+        "phạm tội + pãcittiya",
+        "sự việc",
+        "bèn"
       ],
       "Lịch sử và văn hóa": [
         "sáng tạo",
-        "tuyết hoa",
+        "thơ",
         "trăng",
+        "bút",
+        "tuyết hoa",
+        "miền",
+        "trà",
         "lượt",
-        "bản văn xuôi",
-        "phỏng",
-        "ngô tằng giao + thi hóa",
-        "thi hóa",
-        "tâm minh + ngô tằng giao",
-        "ngô tằng giao"
-      ],
-      "Phật học và triết học": [
-        "làm sao",
-        "giúp",
-        "ý nghĩa",
-        "tứ",
-        "nhớ",
-        "nhất là",
-        "tầm + tứ",
-        "sư ông",
-        "phật giáo + thức",
-        "tết"
+        "khách",
+        "phật giáo + trung quốc"
       ],
       "Thiền và tu tập": [
         "thiền",
-        "nhận biết",
-        "cơ thể",
+        "thở",
+        "phương pháp",
+        "ngồi thiền",
+        "bước + bước",
+        "phép + quán",
+        "ý thức",
+        "xã hội",
+        "khái niệm",
+        "con + chó"
+      ],
+      "Tin tức Phật sự": [
+        "đại biểu",
+        "hội đồng trị sự",
+        "chương trình",
+        "lưu trữ",
+        "học viên",
+        "living",
+        "trung ương",
+        "phật giáo + việt nam",
+        "giáo hội",
+        "giáo hội + phật giáo"
+      ],
+      "Tụng niệm và nghi lễ": [
+        "nguyền",
+        "nguyện",
+        "con + xin",
+        "xin",
+        "bụt",
+        "con + nguyền",
+        "tam bảo",
+        "an lành",
+        "ngày đêm",
+        "mọi + loài"
+      ],
+      "Đời sống": [
+        "bảo vệ",
+        "tìm + nguyên nhân",
         "phật pháp + cuộc sống",
-        "thiền sư",
-        "thiền phái",
-        "thực hành + chánh niệm",
-        "chạm",
-        "đừng + đợi",
-        "thiên nhiên"
+        "gia trì",
+        "trẻ",
+        "mẹ + mẹ",
+        "động vật",
+        "tự sát",
+        "hàng + triệu",
+        "giữ"
       ]
     },
     "figures": {
@@ -130,58 +244,58 @@
     },
     "models": {
       "Naive Bayes": {
-        "cv_f1_macro": 0.9203,
-        "cv_std": 0.0164,
-        "test_f1_macro": 0.9216
+        "cv_f1_macro": 0.9213,
+        "cv_std": 0.0305,
+        "test_f1_macro": 0.9084
       },
       "Logistic Regression": {
         "cv_f1_macro": 0.9345,
-        "cv_std": 0.0179,
-        "test_f1_macro": 0.9352
+        "cv_std": 0.0178,
+        "test_f1_macro": 0.9228
       },
       "Linear SVM": {
-        "cv_f1_macro": 0.9472,
-        "cv_std": 0.0166,
-        "test_f1_macro": 0.9352
+        "cv_f1_macro": 0.9411,
+        "cv_std": 0.0303,
+        "test_f1_macro": 0.9228
       }
     },
     "best_model": "Logistic Regression",
     "report": {
       "daophatngaynay": {
-        "precision": 0.9473684210526315,
-        "recall": 0.9473684210526315,
-        "f1-score": 0.9473684210526315,
+        "precision": 1.0,
+        "recall": 0.8947368421052632,
+        "f1-score": 0.9444444444444444,
         "support": 19.0
       },
       "langmai": {
-        "precision": 1.0,
+        "precision": 0.8636363636363636,
         "recall": 0.95,
-        "f1-score": 0.9743589743589743,
+        "f1-score": 0.9047619047619048,
         "support": 20.0
       },
       "phatgiao": {
         "precision": 1.0,
-        "recall": 0.85,
-        "f1-score": 0.918918918918919,
+        "recall": 0.9,
+        "f1-score": 0.9473684210526315,
         "support": 20.0
       },
       "vbeta": {
-        "precision": 0.8181818181818182,
-        "recall": 1.0,
-        "f1-score": 0.9,
+        "precision": 0.85,
+        "recall": 0.9444444444444444,
+        "f1-score": 0.8947368421052632,
         "support": 18.0
       },
-      "accuracy": 0.935064935064935,
+      "accuracy": 0.922077922077922,
       "macro avg": {
-        "precision": 0.9413875598086124,
-        "recall": 0.9368421052631579,
-        "f1-score": 0.9351615785826312,
+        "precision": 0.928409090909091,
+        "recall": 0.9222953216374268,
+        "f1-score": 0.922827903091061,
         "support": 77.0
       },
       "weighted avg": {
-        "precision": 0.9445100354191264,
-        "recall": 0.935064935064935,
-        "f1-score": 0.9359163359163359,
+        "precision": 0.9295159386068478,
+        "recall": 0.922077922077922,
+        "f1-score": 0.9232768067354532,
         "support": 77.0
       }
     },
@@ -189,50 +303,50 @@
       "daophatngaynay": [
         "đức phật",
         "video",
-        "ngài",
+        "mục",
         "bản",
+        "ngài",
         "nhà sư",
-        "dịch",
-        "nhân sinh",
-        "viết",
+        "chàng",
         "tâm minh",
-        "tâm minh + ngô tằng giao"
+        "tương tự",
+        "dịch"
       ],
       "langmai": [
         "bụt",
         "thực tập",
-        "có mặt",
-        "làng mai",
-        "thầy",
         "khất sĩ",
-        "đạo bụt",
-        "mọi + loài",
+        "có mặt",
         "vị + khất sĩ",
-        "tuệ giác"
+        "làng mai",
+        "chiếu",
+        "ccc",
+        "thương yêu",
+        "quán + chiếu"
       ],
       "phatgiao": [
         "tài liệu",
         "phật giáo",
         "hỗ trợ",
-        "truyền thống + phật giáo",
-        "quyên góp + hàng",
-        "dự án + hoàn toàn",
-        "duy trì + mở rộng",
-        "giáo dục + phật giáo phi",
+        "phật giáo + cung cấp",
+        "phật giáo phi + lợi nhuận",
         "ngân hàng + công thương",
-        "hãy + cân nhắc"
+        "phật giáo phi",
+        "duy trì + mở rộng",
+        "xiển dương đạo phật + tuân",
+        "stk"
       ],
       "vbeta": [
         "phạm tội",
-        "lợi ích",
         "bạch thế tôn",
-        "thế tôn",
-        "tỳ khưu",
+        "lợi ích",
         "ví như",
-        "nay",
         "sanh",
+        "tỳ khưu",
+        "nhân duyên",
         "bấy giờ",
-        "pháp + đưa"
+        "chỗ",
+        "nay"
       ]
     },
     "figures": {

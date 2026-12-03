@@ -1,176 +1,882 @@
 {
-  "num_questions": 25,
+  "num_questions": 88,
+  "index_created_at": "2026-12-03T07:18:00+00:00",
   "summary": {
     "BM25": {
-      "hit@1": 0.8,
-      "hit@3": 0.84,
-      "hit@5": 0.88,
-      "mrr@10": 0.834,
-      "ms": 34.5
+      "hit@1": 0.67,
+      "hit@3": 0.864,
+      "hit@5": 0.909,
+      "mrr@10": 0.773,
+      "ms": 54.1
     },
     "Dense": {
-      "hit@1": 0.8,
-      "hit@3": 0.96,
-      "hit@5": 0.96,
-      "mrr@10": 0.88,
-      "ms": 0.5
+      "hit@1": 0.841,
+      "hit@3": 0.943,
+      "hit@5": 0.955,
+      "mrr@10": 0.892,
+      "ms": 1.1
     },
     "Hybrid (RRF)": {
-      "hit@1": 0.84,
-      "hit@3": 0.88,
-      "hit@5": 0.96,
-      "mrr@10": 0.876,
-      "ms": 34.1
+      "hit@1": 0.852,
+      "hit@3": 0.932,
+      "hit@5": 0.955,
+      "mrr@10": 0.892,
+      "ms": 56.0
+    }
+  },
+  "by_topic": {
+    "BM25": {
+      "Kinh Nguyên thủy": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Kinh Đại thừa": {
+        "n": 8,
+        "hit@1": 0.625,
+        "hit@3": 0.875,
+        "hit@5": 1.0,
+        "mrr@10": 0.76
+      },
+      "Luật tạng": {
+        "n": 8,
+        "hit@1": 0.25,
+        "hit@3": 0.75,
+        "hit@5": 0.875,
+        "mrr@10": 0.504
+      },
+      "Luận tạng": {
+        "n": 8,
+        "hit@1": 0.625,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.747
+      },
+      "Giáo lý căn bản": {
+        "n": 8,
+        "hit@1": 0.25,
+        "hit@3": 0.5,
+        "hit@5": 0.625,
+        "mrr@10": 0.442
+      },
+      "Thiền và tu tập": {
+        "n": 8,
+        "hit@1": 0.75,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.812
+      },
+      "Tụng niệm và nghi lễ": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 0.875,
+        "hit@5": 1.0,
+        "mrr@10": 0.906
+      },
+      "Đức Phật và chư Tổ": {
+        "n": 8,
+        "hit@1": 0.5,
+        "hit@3": 0.75,
+        "hit@5": 0.75,
+        "mrr@10": 0.604
+      },
+      "Lịch sử và văn hóa": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Đời sống": {
+        "n": 8,
+        "hit@1": 0.625,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.792
+      },
+      "Tin tức Phật sự": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      }
+    },
+    "Dense": {
+      "Kinh Nguyên thủy": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Kinh Đại thừa": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Luật tạng": {
+        "n": 8,
+        "hit@1": 0.625,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.729
+      },
+      "Luận tạng": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.917
+      },
+      "Giáo lý căn bản": {
+        "n": 8,
+        "hit@1": 0.5,
+        "hit@3": 0.625,
+        "hit@5": 0.625,
+        "mrr@10": 0.583
+      },
+      "Thiền và tu tập": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Tụng niệm và nghi lễ": {
+        "n": 8,
+        "hit@1": 0.75,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.875
+      },
+      "Đức Phật và chư Tổ": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 0.875,
+        "hit@5": 1.0,
+        "mrr@10": 0.9
+      },
+      "Lịch sử và văn hóa": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Đời sống": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Tin tức Phật sự": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      }
+    },
+    "Hybrid (RRF)": {
+      "Kinh Nguyên thủy": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Kinh Đại thừa": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Luật tạng": {
+        "n": 8,
+        "hit@1": 0.625,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.708
+      },
+      "Luận tạng": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 0.875,
+        "hit@5": 1.0,
+        "mrr@10": 0.906
+      },
+      "Giáo lý căn bản": {
+        "n": 8,
+        "hit@1": 0.5,
+        "hit@3": 0.625,
+        "hit@5": 0.75,
+        "mrr@10": 0.612
+      },
+      "Thiền và tu tập": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.917
+      },
+      "Tụng niệm và nghi lễ": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Đức Phật và chư Tổ": {
+        "n": 8,
+        "hit@1": 0.75,
+        "hit@3": 0.875,
+        "hit@5": 0.875,
+        "mrr@10": 0.792
+      },
+      "Lịch sử và văn hóa": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      },
+      "Đời sống": {
+        "n": 8,
+        "hit@1": 0.875,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 0.938
+      },
+      "Tin tức Phật sự": {
+        "n": 8,
+        "hit@1": 1.0,
+        "hit@3": 1.0,
+        "hit@5": 1.0,
+        "mrr@10": 1.0
+      }
     }
   },
   "per_question": [
     {
-      "question": "Angulimala từ kẻ giết người trở thành bậc thánh như thế nào?",
+      "topic": "Kinh Nguyên thủy",
+      "question": "Kinh Pháp Cú là gì?",
       "BM25": 1,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Tạng Thắng Pháp (Abhidhamma) gồm những gì?",
+      "topic": "Kinh Nguyên thủy",
+      "question": "Ví dụ chiếc bè trong Kinh Người Bắt Rắn dạy điều gì?",
       "BM25": 1,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Ngài Thế Thân là ai và có đóng góp gì cho Duy Thức học?",
+      "topic": "Kinh Nguyên thủy",
+      "question": "Vì sao tổ chức kết tập kinh điển lần thứ nhất?",
       "BM25": 1,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Luận Câu Xá do ai soạn và nội dung chính là gì?",
+      "topic": "Kinh Nguyên thủy",
+      "question": "Phép quán niệm hơi thở mang lại lợi ích gì?",
       "BM25": 1,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Ngài Long Thọ giảng về tánh không như thế nào?",
+      "topic": "Kinh Nguyên thủy",
+      "question": "Angulimala là ai?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Nguyên thủy",
+      "question": "Truyện Trộm trâu trong Kinh Bách Dụ muốn nói điều gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Nguyên thủy",
+      "question": "Hải đảo tự thân nghĩa là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Nguyên thủy",
+      "question": "Chuyện tiền thân con voi hiếu thảo với mẹ kể về điều gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Đại thừa",
+      "question": "Bát Nhã Ba La Mật Đa nghĩa là gì?",
+      "BM25": 3,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Đại thừa",
+      "question": "Vì sao cõi nước của Phật A Di Đà gọi là Cực Lạc?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Đại thừa",
+      "question": "Vì sao Bồ Tát có tên là Quán Thế Âm?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Đại thừa",
+      "question": "Kinh Kim Cương dạy Bồ Tát nên bố thí như thế nào?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Đại thừa",
+      "question": "Vì sao Đức Phật nói kinh Vu Lan Bồn?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Kinh Đại thừa",
+      "question": "Kinh Địa Tạng dạy những điều cốt lõi nào?",
       "BM25": 4,
       "Dense": 2,
-      "Hybrid (RRF)": 4
+      "Hybrid (RRF)": 2
     },
     {
-      "question": "Nghiệp chung của cả cộng đồng khác nghiệp riêng của mỗi người ra sao?",
+      "topic": "Kinh Đại thừa",
+      "question": "Dụ đứa con bỏ nhà đi ăn xin trong kinh Pháp Hoa nói gì?",
       "BM25": 1,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Người mới bắt đầu nên tập ngồi thiền như thế nào?",
-      "BM25": null,
-      "Dense": 3,
-      "Hybrid (RRF)": 9
-    },
-    {
-      "question": "Ví dụ con rắn trong kinh dạy ta nắm giữ giáo pháp thế nào cho đúng?",
-      "BM25": 9,
-      "Dense": 2,
-      "Hybrid (RRF)": 3
-    },
-    {
-      "question": "Bốn lĩnh vực quán niệm là gì?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Làm sao để không nổi nóng và chuyển hóa sự tức giận?",
-      "BM25": null,
-      "Dense": 6,
-      "Hybrid (RRF)": 5
-    },
-    {
-      "question": "Các bậc đại nhân giác ngộ những điều gì?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Chuyện người chồng muốn thay mũi cho vợ trong kinh Bách Dụ",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Kinh Pháp Cú ra đời thế nào và nên trì tụng ra sao?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Tại sao các thiền sư lại dùng những câu hỏi khó hiểu để dạy học trò?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Vì sao tâm hay bất an, xao động?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Tỳ kheo lấy của không được cho thì phạm giới gì?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Quán thân thể là không sạch sẽ để đối trị tham dục",
-      "BM25": 1,
-      "Dense": 2,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Kinh Pháp Hoa được hình thành và truyền bá trong lịch sử ra sao?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Đức Phật Thích Ca đản sinh, xuất gia và thành đạo như thế nào?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Ý nghĩa câu Ưng vô sở trụ nhi sinh kỳ tâm",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Vì sao kinh điển Nguyên thủy và kinh điển Đại thừa lại khác nhau?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Thiền phái Trúc Lâm phát triển ra sao từ thời Hậu Lê?",
-      "BM25": 1,
-      "Dense": 1,
-      "Hybrid (RRF)": 1
-    },
-    {
-      "question": "Những điều mang lại phước lành cao thượng nhất theo lời Phật dạy",
+      "topic": "Kinh Đại thừa",
+      "question": "Mười hạnh nguyện của Bồ Tát Phổ Hiền gồm những gì?",
       "BM25": 2,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Câu 'gặp Phật giết Phật, gặp ma giết ma' nên hiểu thế nào?",
+      "topic": "Luật tạng",
+      "question": "Vì sao giới luật giúp Phật pháp tồn tại lâu dài?",
+      "BM25": 2,
+      "Dense": 3,
+      "Hybrid (RRF)": 3
+    },
+    {
+      "topic": "Luật tạng",
+      "question": "Vì sao Đức Phật không chế giới ngay từ đầu?",
+      "BM25": 3,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luật tạng",
+      "question": "Đức Phật chế giới nhằm những lợi ích gì?",
+      "BM25": null,
+      "Dense": null,
+      "Hybrid (RRF)": null
+    },
+    {
+      "topic": "Luật tạng",
+      "question": "Tội Ba-la-di nghĩa là gì?",
       "BM25": 1,
       "Dense": 1,
       "Hybrid (RRF)": 1
     },
     {
-      "question": "Trung Luận phân tích nhân duyên như thế nào?",
+      "topic": "Luật tạng",
+      "question": "Vì sao Đức Phật chế giới không trộm cắp?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luật tạng",
+      "question": "Vì sao Đức Phật chế giới cấm cố ý nói dối?",
+      "BM25": 5,
+      "Dense": 2,
+      "Hybrid (RRF)": 3
+    },
+    {
+      "topic": "Luật tạng",
+      "question": "Vì sao người xuất gia không được nói lời mắng nhiếc?",
       "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luật tạng",
+      "question": "Giới, Định, Tuệ liên quan với nhau như thế nào?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "A-tỳ-đạt-ma (Abhidharma) nghĩa là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Bồ Tát Long Thọ là ai?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Trung Luận của ngài Long Thọ nói về điều gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Ngài Thế Thân là ai?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Duy thức nghĩa là gì?",
+      "BM25": 3,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Ngài Atisha là ai?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Luận Đại Trí Độ giảng giải về điều gì?",
+      "BM25": 7,
+      "Dense": 3,
+      "Hybrid (RRF)": 4
+    },
+    {
+      "topic": "Luận tạng",
+      "question": "Pháp môn Tịnh độ dựa trên những kinh luận nào?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Đạo Phật là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Quy y Tam bảo là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Nghiệp là gì?",
+      "BM25": 7,
+      "Dense": 6,
+      "Hybrid (RRF)": 4
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Tứ diệu đế gồm những gì?",
+      "BM25": 7,
+      "Dense": null,
+      "Hybrid (RRF)": 7
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Bát chánh đạo gồm những gì?",
+      "BM25": 4,
+      "Dense": 2,
+      "Hybrid (RRF)": 2
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Năm giới của người Phật tử tại gia là gì?",
+      "BM25": null,
+      "Dense": null,
+      "Hybrid (RRF)": null
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Phật tánh là gì?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Giáo lý căn bản",
+      "question": "Phật giáo Nguyên thủy và Đại thừa khác nhau thế nào?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Chánh niệm là gì?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Người mới bắt đầu nên ngồi thiền với tư thế thế nào?",
+      "BM25": null,
+      "Dense": 1,
+      "Hybrid (RRF)": 3
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Thiền hành là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Quán sổ tức là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Vì sao nên tu tập quán từ bi?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Công án thiền là gì?",
+      "BM25": 1,
+      "Dense": 2,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Có cần đợi tâm bình lặng rồi mới tu tập không?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Thiền và tu tập",
+      "question": "Mới thức dậy buổi sáng nên thực tập chánh niệm thế nào?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Trì niệm là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Tụng kinh là gì?",
+      "BM25": 1,
+      "Dense": 2,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Cầu siêu là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Ngày thập trai là những ngày nào?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Kinh Phổ Môn thường được tụng vào những dịp nào?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Chép kinh Vu Lan tại nhà cần chuẩn bị những gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Trì chú Dược Sư có lợi ích gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tụng niệm và nghi lễ",
+      "question": "Khi cơn giận nổi lên, nên làm gì để điều phục?",
+      "BM25": 4,
+      "Dense": 2,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Đức Phật Thích Ca đản sinh ở đâu?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Cha mẹ của Đức Phật là ai?",
+      "BM25": null,
+      "Dense": 5,
+      "Hybrid (RRF)": null
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Vì sao Thái tử Tất-đạt-đa quyết định xuất gia?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Vì sao Đức Phật từ bỏ tu khổ hạnh và chọn con đường trung đạo?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Đức Phật thành đạo dưới gốc cây gì?",
+      "BM25": null,
+      "Dense": 1,
+      "Hybrid (RRF)": 3
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Bài pháp đầu tiên của Đức Phật được giảng cho ai?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Đức Phật nhập Niết-bàn ở đâu?",
+      "BM25": 3,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đức Phật và chư Tổ",
+      "question": "Thiền sư Khương Tăng Hội là ai?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Ai có công phục hưng Thiền phái Trúc Lâm vào thế kỷ XX?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Chùa làng có vai trò gì đối với người dân?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Phật giáo có những ngày lễ lớn nào trong năm?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Trà có vai trò gì trong nghi lễ của chùa Thiền tông?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Năm giọt mật trong truyện cổ Phật giáo tượng trưng cho gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Trong truyện Nắm Hạt Trai, vì sao đạo sĩ A La im lặng chịu đòn?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Truyện Quỷ La Sát muốn nhắn nhủ điều gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Lịch sử và văn hóa",
+      "question": "Vì sao người Việt tổ chức giỗ Tổ Hùng Vương?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Hai chữ \"hằng thuận\" trong lễ cưới ở chùa nghĩa là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Có nên giết gà, heo để cúng cầu an không?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Con cái chưa ngoan, cầu Phật gia hộ có giúp được không?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Làm sao bớt trạo cử khi dùng điện thoại, mạng xã hội?",
+      "BM25": 3,
+      "Dense": 1,
+      "Hybrid (RRF)": 2
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Giới không sát sinh liên quan gì đến bảo vệ môi trường?",
+      "BM25": 2,
+      "Dense": 2,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Cha mẹ già cần gì nhất ở con cái?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Vì sao Đức Phật khuyên đệ tử chấm dứt tranh cãi?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Đời sống",
+      "question": "Đức Phật dạy gì về việc đánh giá người qua vẻ bề ngoài?",
+      "BM25": 2,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Đại hội Phật giáo toàn quốc lần thứ X tổ chức ở đâu?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Giáo hội đề nghị tổ chức lễ Vu Lan như thế nào?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Hòa thượng Thích Thị Quả là ai?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Living Gems của Làng Mai là gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Tượng Phật của Tuấn Andrew Nguyễn ở New York tưởng nhớ điều gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Các nữ tu Công giáo đến Pháp viện Minh Đăng Quang để làm gì?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Phật tử nên làm gì khi gặp tin sai lệch về Phật giáo trên mạng?",
+      "BM25": 1,
+      "Dense": 1,
+      "Hybrid (RRF)": 1
+    },
+    {
+      "topic": "Tin tức Phật sự",
+      "question": "Ai là Chủ tịch Hội đồng Trị sự Giáo hội Phật giáo Việt Nam?",
+      "BM25": 2,
       "Dense": 1,
       "Hybrid (RRF)": 1
     }

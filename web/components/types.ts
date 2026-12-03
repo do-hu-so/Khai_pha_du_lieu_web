@@ -8,6 +8,8 @@ export interface UIMessage {
   trace?: RagTrace;
   error?: string;
   pending?: boolean;
+  /** câu hỏi gợi ý tiếp theo, bám sát câu trả lời (do LLM sinh cùng câu trả lời) */
+  suggestions?: string[];
 }
 
 export interface HealthInfo {

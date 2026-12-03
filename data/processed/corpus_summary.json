@@ -12,14 +12,23 @@
     "vbeta": 91
   },
   "by_category": {
-    "Kinh điển": 214,
-    "Lịch sử và văn hóa": 22,
-    "Phật học và triết học": 98,
-    "Thiền và tu tập": 25,
-    "Tin tức Giáo hội": 6,
-    "Đời sống": 8,
+    "Giáo lý căn bản": 46,
+    "Kinh Nguyên thủy": 94,
+    "Kinh Đại thừa": 35,
+    "Luận tạng": 40,
+    "Lịch sử và văn hóa": 41,
+    "Thiền và tu tập": 23,
+    "Tin tức Phật sự": 10,
+    "Đời sống": 28,
     "Đức Phật và chư Tổ": 9,
-    "Khác": 2
+    "Tụng niệm và nghi lễ": 31,
+    "Luật tạng": 27
+  },
+  "category_assigned_by": {
+    "path": 171,
+    "fallback": 69,
+    "title": 90,
+    "manual": 54
   },
   "total_chars": 6006364
 }

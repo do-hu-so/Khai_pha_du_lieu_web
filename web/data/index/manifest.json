@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-02T04:24:57+00:00",
+  "created_at": "2026-12-03T07:18:00+00:00",
   "model_name": "intfloat/multilingual-e5-small",
   "web_model_name": "Xenova/multilingual-e5-small",
   "passage_prefix": "passage: ",
@@ -21,14 +21,17 @@
     "vbeta": 3016
   },
   "by_category": {
-    "Kinh điển": 6012,
-    "Lịch sử và văn hóa": 183,
-    "Phật học và triết học": 1657,
-    "Thiền và tu tập": 387,
-    "Tin tức Giáo hội": 48,
-    "Đời sống": 130,
-    "Đức Phật và chư Tổ": 134,
-    "Khác": 147
+    "Giáo lý căn bản": 791,
+    "Kinh Nguyên thủy": 2035,
+    "Kinh Đại thừa": 1056,
+    "Luận tạng": 2317,
+    "Lịch sử và văn hóa": 648,
+    "Thiền và tu tập": 352,
+    "Tin tức Phật sự": 91,
+    "Đời sống": 385,
+    "Đức Phật và chư Tổ": 154,
+    "Tụng niệm và nghi lễ": 174,
+    "Luật tạng": 695
   },
   "sources": {
     "daophatngaynay": "Đạo Phật Ngày Nay (daophatngaynay.com)",

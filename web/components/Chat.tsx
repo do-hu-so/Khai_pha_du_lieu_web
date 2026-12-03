@@ -1,20 +1,21 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import type { TopicStarter } from "@/lib/overview";
 import MessageBubble from "./MessageBubble";
+import TopicPicker from "./TopicPicker";
 import type { HealthInfo, UIMessage } from "./types";
-
-const SUGGESTIONS = [
-  "Tứ diệu đế là gì?",
-  "Bát chánh đạo gồm những yếu tố nào?",
-  "Thực tập chánh niệm trong đời sống hằng ngày như thế nào?",
-  "Ý nghĩa của Bát Nhã Tâm Kinh?",
-  "Ngũ giới của người Phật tử là gì?",
-];
 
 const uid = () => Math.random().toString(36).slice(2, 10);
 
-export default function Chat() {
+interface ChatProps {
+  /** chủ đề của kho + bộ câu hỏi cơ bản của từng chủ đề (web/data/overview.json) */
+  topics: TopicStarter[];
+  totals: { docs: number; sources: number; topics: number };
+}
+
+export default function Chat({ topics, totals }: ChatProps) {
   const [messages, setMessages] = useState<UIMessage[]>([]);
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
@@ -22,6 +23,7 @@ export default function Chat() {
   const [health, setHealth] = useState<HealthInfo | null>(null);
   const bottomRef = useRef<HTMLDivElement>(null);
   const abortRef = useRef<AbortController | null>(null);
+  const askedFromUrl = useRef(false);
 
   useEffect(() => {
     fetch("/api/health")
@@ -33,6 +35,18 @@ export default function Chat() {
   useEffect(() => {
     bottomRef.current?.scrollIntoView({ behavior: "smooth", block: "end" });
   }, [messages]);
+
+  // Trang /kho mở "/?q=<câu hỏi>" khi bấm vào 1 câu hỏi mẫu -> hỏi luôn
+  useEffect(() => {
+    if (askedFromUrl.current) return;
+    askedFromUrl.current = true;
+    const q = new URLSearchParams(window.location.search).get("q");
+    if (q) {
+      window.history.replaceState(null, "", window.location.pathname);
+      send(q);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const patchLast = (fn: (m: UIMessage) => UIMessage) =>
     setMessages((ms) => ms.map((m, i) => (i === ms.length - 1 ? fn(m) : m)));
@@ -75,6 +89,7 @@ export default function Chat() {
           if (!line.trim()) continue;
           const ev = JSON.parse(line);
           if (ev.type === "meta") patchLast((m) => ({ ...m, sources: ev.sources, trace: ev.trace }));
+          else if (ev.type === "suggestions") patchLast((m) => ({ ...m, suggestions: ev.items }));
           else if (ev.type === "delta") patchLast((m) => ({ ...m, content: m.content + ev.text, pending: false }));
           else if (ev.type === "error") patchLast((m) => ({ ...m, error: ev.message, pending: false }));
           else if (ev.type === "done")
@@ -109,6 +124,9 @@ export default function Chat() {
           </div>
         </div>
         <div className="actions">
+          <Link className="ghost" href="/kho">
+            Kho văn bản
+          </Link>
           <label className="toggle">
             <input type="checkbox" checked={showTrace} onChange={(e) => setShowTrace(e.target.checked)} />
             Chi tiết truy hồi
@@ -124,19 +142,23 @@ export default function Chat() {
           <section className="welcome">
             <h2>Bạn muốn tìm hiểu điều gì?</h2>
             <p>
-              Câu trả lời được tổng hợp từ các bài viết, kinh sách trên những trang Phật giáo uy tín.
-              Mỗi ý đều kèm số trích dẫn để bạn đối chiếu với bản gốc.
+              Câu trả lời được tổng hợp từ <strong>{totals.docs.toLocaleString("vi-VN")} văn bản</strong> của{" "}
+              {totals.sources} trang Phật giáo uy tín, chia thành {totals.topics} chủ đề, mỗi ý đều kèm số trích dẫn
+              để bạn đối chiếu với bản gốc. Chọn một chủ đề để xem các câu hỏi gợi ý.{" "}
+              <Link href="/kho">Xem chi tiết kho văn bản →</Link>
             </p>
-            <div className="suggestions">
-              {SUGGESTIONS.map((s) => (
-                <button key={s} onClick={() => send(s)} disabled={busy}>
-                  {s}
-                </button>
-              ))}
-            </div>
+            <TopicPicker topics={topics} onAsk={send} disabled={busy} />
           </section>
         ) : (
-          messages.map((m) => <MessageBubble key={m.id} message={m} showTrace={showTrace} />)
+          messages.map((m, i) => (
+            <MessageBubble
+              key={m.id}
+              message={m}
+              showTrace={showTrace}
+              // chỉ câu trả lời mới nhất mới hiện câu hỏi gợi ý tiếp theo
+              onAsk={i === messages.length - 1 && !busy ? send : undefined}
+            />
+          ))
         )}
         <div ref={bottomRef} />
       </main>

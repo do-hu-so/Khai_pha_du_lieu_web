@@ -4,7 +4,7 @@ from __future__ import annotations
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-from ..config import PROCESSED_DIR
+from ..config import FIGURES_DIR, PROCESSED_DIR
 from ..utils.io import write_jsonl
 from .common import content_tokens, save_fig, vietnamese_font
 
@@ -36,6 +36,8 @@ def run(docs: list[dict], top_k: int = 20) -> dict:
         from wordcloud import WordCloud
     except ImportError:
         WordCloud = None
+    for old in FIGURES_DIR.glob("wordcloud_*.png"):  # xóa ảnh của các chủ đề cũ (khi đổi bảng chủ đề)
+        old.unlink()
     for cat in cats:
         mean = np.asarray(X[labels == cat].mean(axis=0)).ravel()
         top = np.argsort(-mean)[:top_k]

@@ -71,6 +71,9 @@ def run(limit: int | None = None) -> None:
     log.info("Index: %d vector x %d chiều, %.1f MB -> %s", len(chunks), vectors.shape[1], size_mb, INDEX_DIR)
     export_to_web()
 
+    from ..overview import run as overview   # cập nhật số liệu kho cho web (kết quả đánh giá cần chạy lại evaluate)
+    overview()
+
 
 def load_index(index_dir=INDEX_DIR) -> tuple[dict, list[dict], np.ndarray]:
     manifest = json.loads((index_dir / "manifest.json").read_text(encoding="utf-8"))
